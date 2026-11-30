@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep27",
-  "status": "assembled",
+  "status": "uploaded",
   "languages": [
     "ko"
   ],
@@ -85,7 +85,15 @@
     },
     "agent_approval": "2026-11-30 agent QA for public upload; standing content delegation 2026-11-16",
     "audio_verification": "music-review.json",
-    "shared_visuals": "Four approved ep06 source clips in both language editions; no new generation."
+    "shared_visuals": "Four approved ep06 source clips in both language editions; no new generation.",
+    "final_assets": {
+      "video_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_ko.mp4",
+      "thumbnail_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_ko_thumb.jpg",
+      "source_original_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_original.wav",
+      "instrumental_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/song_inst.flac",
+      "sha256": "e00397470db9f2faa6c18a721823580b90a00f8c4cbef06f95d8a59425a60ada",
+      "all_six_release_asset_digests_verified": true
+    }
   },
   "song": {
     "caption_mode": "keywords",

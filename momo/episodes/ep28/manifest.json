@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep28",
-  "status": "assembled",
+  "status": "uploaded",
   "languages": [
     "en"
   ],
@@ -84,7 +84,15 @@
     },
     "agent_approval": "2026-11-30 agent QA for public upload; standing content delegation 2026-11-16",
     "audio_verification": "music-review.json",
-    "shared_visuals": "Four approved ep06 source clips in both language editions; no new generation."
+    "shared_visuals": "Four approved ep06 source clips in both language editions; no new generation.",
+    "final_assets": {
+      "video_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_en.mp4",
+      "thumbnail_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_en_thumb.jpg",
+      "source_original_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_original.wav",
+      "instrumental_url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/song_inst.flac",
+      "sha256": "6573b238f843d444ab13f284ded42cad95670848c741e64bdd4f08e5b59c3a73",
+      "all_six_release_asset_digests_verified": true
+    }
   },
   "song": {
     "caption_mode": "keywords",
