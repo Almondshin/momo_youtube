@@ -1,0 +1,13 @@
+{
+  "title": "Who Says Moo?",
+  "lyrics": "[Chorus]\nWho says moo? Cow, cow, cow!\nWho says baa? Sheep, take a bow!\nWho says oink? Pig, peekaboo!\nCome sing a little tune!\n\n[Verse]\nCow in the meadow, swish that tail\nSheep in the sunshine, soft as a cloud\nPig by the barn door, wiggle that nose\nTap your toes, here we go!\n\n[Chorus]\nWho says moo? Cow, cow, cow!\nWho says baa? Sheep, take a bow!\nWho says oink? Pig, peekaboo!\nCome sing a little tune!\n\n[Bridge]\nCow goes moo, hello to you\nSheep goes baa, hello to you\nPig goes oink, hello to you\nWave hello, one, two!\n\n[Final chorus]\nWho says moo? Cow, cow, cow!\nWho says baa? Sheep, take a bow!\nWho says oink? Pig, peekaboo!\nCome sing a little tune!\n\n[Outro]\nCow, goodnight\nSheep, sleep tight\nPig, bye-bye\nWave goodbye!",
+  "style": "Original playful English nursery swing in lilting triple subdivision, 6/8, dotted quarter near 99. Pizzicato upright bass, light brushed drum, plinking toy piano and a soft clarinet answer. A single clear light high female singer asks a lilting upward question, pauses briefly, then answers in three bouncing staccato notes, a call-and-answer melody. Brisk easy echoes for age two to four, crisp intelligible consonants. Compact 80–88 second form, early voice entrance, no long instrumental gaps; complete final word and resolved ending.",
+  "vocal_gender": "female",
+  "model": "v6",
+  "duration": 84,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "max_mode": false,
+  "negative_style": "male lead, choir, belting, rap, long instrumental break, slow dirge, excessive vocal ornament, harsh sounds, spoken chatter, cutoff",
+  "idempotency_key": "momo-2026-11-30-ep28-original-01"
+}

@@ -1,0 +1,69 @@
+{
+  "run_date": "2026-11-30",
+  "timezone": "Asia/Seoul",
+  "scheduled_for": "2026-11-30T09:00:00+09:00",
+  "started_at": "2026-11-30T00:02:56.673942+00:00",
+  "status": "in_progress",
+  "stage": "suno_candidates_generating",
+  "scheduler_run_id": "26769b6a-5951-4c98-9c4d-43d769160747",
+  "scheduler_run_number": 4,
+  "scheduler_dispatch": "dispatched",
+  "scheduler_trigger": "scheduled",
+  "scheduler_precheck_exit": 0,
+  "owner_matches_current_terminal": true,
+  "episodes": [
+    "ep27",
+    "ep28"
+  ],
+  "duplicate_check": {
+    "previous_local": "ep26",
+    "latest_channel_video": "qymFBaZr04w",
+    "latest_suno_song_date_utc": "2026-11-26",
+    "other_active_run_for_today": false
+  },
+  "prechecks": {
+    "doctor_errors": 0,
+    "doctor_warnings": [
+      "yt-dlp release age 103 days; Data API used"
+    ],
+    "suno": {
+      "plan": "Pro",
+      "song_credits": 2190,
+      "download_credits": 5
+    },
+    "youtube": {
+      "ko": "UCAI7Voo0OwG-7sr1eZeN7dA",
+      "en": "UCAI7Voo0OwG-7sr1eZeN7dA"
+    },
+    "higgsfield": {
+      "plan": "plus",
+      "balance": 1080.37
+    },
+    "credit_estimate": {
+      "ep27": 0,
+      "ep28": 0,
+      "pair_cap": 150,
+      "exit_codes": [
+        0,
+        0
+      ]
+    }
+  },
+  "costs": {
+    "suno_generation_credits": 0,
+    "suno_download_credits": 0,
+    "higgsfield_credits": 0,
+    "extra_payment": 0
+  },
+  "unattended_execution_verified": false,
+  "generation_ids": {
+    "ep27": [
+      "430f91a9-355f-460b-84db-942678ce4954",
+      "802a23b6-8d07-4d0e-9349-b84c9b58693c"
+    ],
+    "ep28": [
+      "4e74f540-e20a-4e92-b3df-7a2a260e9555",
+      "f1993cb9-a471-4c18-9916-596598e06344"
+    ]
+  }
+}

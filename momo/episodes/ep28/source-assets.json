@@ -1,0 +1,278 @@
+{
+  "c01": {
+    "id": "c01",
+    "scene": 1,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+    "momo": false,
+    "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "image": {
+        "status": "approved",
+        "job_id": "33e6eb35-57ff-4c20-9ddc-481db9e17adf",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013703_33e6eb35-57ff-4c20-9ddc-481db9e17adf.png",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "33e6eb35-57ff-4c20-9ddc-481db9e17adf",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013703_33e6eb35-57ff-4c20-9ddc-481db9e17adf.png",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T01:37Z",
+            "credits": 2.0
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c06"
+      },
+      "clip": {
+        "status": "approved",
+        "job_id": "c388d367-92d1-4fb7-9343-705768822743",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_c388d367-92d1-4fb7-9343-705768822743.mp4",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "c388d367-92d1-4fb7-9343-705768822743",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_c388d367-92d1-4fb7-9343-705768822743.mp4",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T02:11Z",
+            "credits": 4.0,
+            "start_image": "33e6eb35-57ff-4c20-9ddc-481db9e17adf"
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c06"
+      }
+    },
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "COW"
+    },
+    "lipsync": false,
+    "fill": "fit",
+    "source_episode": "ep06",
+    "source_cut": "c06",
+    "text_pos": "bottom",
+    "text_color": "white",
+    "text_at": 0,
+    "transition": "cut",
+    "inset": 0
+  },
+  "c02": {
+    "id": "c02",
+    "scene": 2,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+    "momo": false,
+    "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "image": {
+        "status": "approved",
+        "job_id": "b5eeff1c-4a8a-4091-b3c7-ce0d0c427d26",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013819_b5eeff1c-4a8a-4091-b3c7-ce0d0c427d26.png",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "b5eeff1c-4a8a-4091-b3c7-ce0d0c427d26",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013819_b5eeff1c-4a8a-4091-b3c7-ce0d0c427d26.png",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T01:38Z",
+            "credits": 2.0
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c08"
+      },
+      "clip": {
+        "status": "approved",
+        "job_id": "9102ba8c-9a3e-4eb3-8ef8-92e026552e33",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021120_9102ba8c-9a3e-4eb3-8ef8-92e026552e33.mp4",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "9102ba8c-9a3e-4eb3-8ef8-92e026552e33",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021120_9102ba8c-9a3e-4eb3-8ef8-92e026552e33.mp4",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T02:11Z",
+            "credits": 4.0,
+            "start_image": "b5eeff1c-4a8a-4091-b3c7-ce0d0c427d26"
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c08"
+      }
+    },
+    "fill": "fit",
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "SHEEP"
+    },
+    "lipsync": false,
+    "source_episode": "ep06",
+    "source_cut": "c08",
+    "text_pos": "bottom",
+    "text_color": "white",
+    "text_at": 0,
+    "transition": "cut",
+    "inset": 0
+  },
+  "c03": {
+    "id": "c03",
+    "scene": 3,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+    "momo": false,
+    "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "image": {
+        "status": "approved",
+        "job_id": "c4dfa021-5155-4911-9058-4654df10c250",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013924_c4dfa021-5155-4911-9058-4654df10c250.png",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "c4dfa021-5155-4911-9058-4654df10c250",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013924_c4dfa021-5155-4911-9058-4654df10c250.png",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T01:39Z",
+            "credits": 2.0
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c13"
+      },
+      "clip": {
+        "status": "approved",
+        "job_id": "4efc69ac-913b-44a3-b032-3b78193f70bb",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_4efc69ac-913b-44a3-b032-3b78193f70bb.mp4",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "4efc69ac-913b-44a3-b032-3b78193f70bb",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_4efc69ac-913b-44a3-b032-3b78193f70bb.mp4",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T02:11Z",
+            "credits": 4.0,
+            "start_image": "c4dfa021-5155-4911-9058-4654df10c250"
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c13"
+      }
+    },
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "PIG"
+    },
+    "lipsync": false,
+    "fill": "fit",
+    "source_episode": "ep06",
+    "source_cut": "c13",
+    "text_pos": "bottom",
+    "text_color": "white",
+    "text_at": 0,
+    "transition": "cut",
+    "inset": 0
+  },
+  "c04": {
+    "id": "c04",
+    "scene": 4,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+    "momo": false,
+    "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "image": {
+        "status": "approved",
+        "job_id": "110c299f-0b36-449b-a124-3040d1973bea",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014132_110c299f-0b36-449b-a124-3040d1973bea.png",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "110c299f-0b36-449b-a124-3040d1973bea",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014132_110c299f-0b36-449b-a124-3040d1973bea.png",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T01:41Z",
+            "credits": 2.0
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c20"
+      },
+      "clip": {
+        "status": "approved",
+        "job_id": "1b036fde-3f21-4ea4-9553-b1db20779254",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_1b036fde-3f21-4ea4-9553-b1db20779254.mp4",
+        "attempts": 1,
+        "credits": 0,
+        "history": [
+          {
+            "job_id": "1b036fde-3f21-4ea4-9553-b1db20779254",
+            "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_1b036fde-3f21-4ea4-9553-b1db20779254.mp4",
+            "status": "approved",
+            "reason": null,
+            "at": "2026-10-01T02:11Z",
+            "credits": 4.0,
+            "start_image": "110c299f-0b36-449b-a124-3040d1973bea"
+          }
+        ],
+        "reason": null,
+        "source_episode": "ep06",
+        "source_cut": "c20"
+      }
+    },
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": ""
+    },
+    "lipsync": false,
+    "fill": "fit",
+    "source_episode": "ep06",
+    "source_cut": "c20",
+    "text_pos": "bottom",
+    "text_color": "white",
+    "text_at": 0,
+    "transition": "cut",
+    "inset": 0
+  }
+}

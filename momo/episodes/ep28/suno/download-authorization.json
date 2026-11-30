@@ -1,0 +1,13 @@
+{
+  "id": "f1993cb9-a471-4c18-9916-596598e06344",
+  "selected_take": 2,
+  "reviewer": "agent",
+  "standing_authorization": "2026-11-16",
+  "format": "wav",
+  "cost": 1,
+  "preflight": "requires_credit",
+  "individual_approval": false,
+  "status": "ok",
+  "credits_remaining": null,
+  "download_url_issued": true
+}

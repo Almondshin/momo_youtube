@@ -41,56 +41,19 @@
       "production_impact_today": "none; ep25 and ep26 were already completed and remain public"
     }
   ],
-  "last_checked": "2026-11-27",
+  "last_checked": "2026-11-30",
   "today": {
-    "date": "2026-11-27",
-    "status": "completed",
-    "run_record": "run-2026-11-27.json",
-    "scheduler_run_id": null,
+    "date": "2026-11-30",
+    "status": "in_progress",
+    "run_record": "run-2026-11-30.json",
+    "scheduler_run_id": "26769b6a-5951-4c98-9c4d-43d769160747",
     "episodes": [
-      "ep25",
-      "ep26"
+      "ep27",
+      "ep28"
     ],
-    "uploaded_episodes": [
-      "ep25",
-      "ep26"
-    ],
-    "new_pair": [
-      {
-        "ep": "ep25",
-        "language": "ko",
-        "title": "아삭아삭 채소 친구 🥕🌽 | 따라 부르는 채소 동요 | 모모타임",
-        "url": "https://www.youtube.com/watch?v=VHeoIVekMKQ",
-        "privacy": "public",
-        "made_for_kids": true,
-        "processing_status": "succeeded",
-        "playlist_id": "PLHfQPAU3ZVb8",
-        "duration_seconds": 80.8
-      },
-      {
-        "ep": "ep26",
-        "language": "en",
-        "title": "Carrot, Broccoli, Corn! 🥕🌽 | Veggie Dance Song for Toddlers | Momo Time",
-        "url": "https://www.youtube.com/watch?v=qymFBaZr04w",
-        "privacy": "public",
-        "made_for_kids": true,
-        "processing_status": "succeeded",
-        "playlist_id": "PLTOO0Q-QSj5I",
-        "duration_seconds": 79.866667
-      }
-    ],
-    "new_pair_complete": true,
-    "avoid_duplicate_today": true,
+    "uploaded_episodes": [],
     "resume_existing_record": true,
-    "costs": {
-      "suno_generation_credits": 20,
-      "suno_download_credits": 2,
-      "higgsfield_credits": 0,
-      "extra_payment": 0
-    },
-    "completed_at": "2026-11-26T23:30:34.740033+00:00",
-    "last_verified_at": "2026-11-27T00:05:15.693750+00:00",
-    "duplicate_production_skipped": true
+    "avoid_duplicate_today": true
   },
   "automation_id": "0946f1d5-d7b6-4828-849c-556bb3797735",
   "enabled": true,
@@ -145,7 +108,7 @@
     "new_pair_complete": true,
     "unattended_execution_verified": false
   },
-  "last_run_record": "run-2026-11-27.json",
+  "last_run_record": "run-2026-11-30.json",
   "scheduler_audit": "scheduler-audit-2026-11-27.json",
   "higgsfield_connection_recheck": "higgsfield-recheck-2026-11-23.json",
   "higgsfield_connection_record": "higgsfield-connection-2026-11-27.json",

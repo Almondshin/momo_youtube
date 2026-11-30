@@ -1,0 +1,13 @@
+{
+  "title": "소는 음메, 양은 매애",
+  "lyrics": "[Chorus]\n소는 음메, 음메\n양은 매애, 매애\n돼지는 꿀꿀꿀\n다 같이 짝짝짝\n\n[Verse]\n소야 소야 안녕\n꼬리가 살랑살랑\n양아 양아 안녕\n포근한 털이 몽실\n\n[Chorus]\n소는 음메, 음메\n양은 매애, 매애\n돼지는 꿀꿀꿀\n다 같이 짝짝짝\n\n[Verse]\n돼지야 안녕 안녕\n코를 씰룩 씰룩\n작은 발로 콩콩\n우리 같이 콩콩\n\n[Final chorus]\n소는 음메, 음메\n양은 매애, 매애\n돼지는 꿀꿀꿀\n다 같이 짝짝짝\n\n[Outro]\n소야 안녕\n양아 안녕\n돼지야 안녕\n또 만나 안녕",
+  "style": "Original bright Korean preschool folk-pop, 4/4 at 112 BPM, sunny acoustic guitar offbeats, playful bamboo flute replies, soft handclaps. Light clear smiling female solo with precise native Korean vowels and unhurried diction, quick two-note pickup then long held descending answer on each animal sound. Start with hook almost immediately. Compact danceable 78–86 second song, tiny turnarounds, complete gentle ending. No referenced melody.",
+  "vocal_gender": "female",
+  "model": "v6",
+  "duration": 84,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "max_mode": false,
+  "negative_style": "male lead, choir, belting, rap, long instrumental break, slow dirge, excessive vocal ornament, harsh sounds, spoken chatter, cutoff",
+  "idempotency_key": "momo-2026-11-30-ep27-original-01"
+}
