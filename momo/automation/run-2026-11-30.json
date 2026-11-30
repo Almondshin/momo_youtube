@@ -3,8 +3,8 @@
   "timezone": "Asia/Seoul",
   "scheduled_for": "2026-11-30T09:00:00+09:00",
   "started_at": "2026-11-30T00:02:56.673942+00:00",
-  "status": "in_progress",
-  "stage": "youtube_processing",
+  "status": "completed",
+  "stage": "completed_public_upload_verified",
   "scheduler_run_id": "26769b6a-5951-4c98-9c4d-43d769160747",
   "scheduler_run_number": 4,
   "scheduler_dispatch": "dispatched",
@@ -153,5 +153,63 @@
       "sha256_matches_upload": true,
       "verified": false
     }
-  }
+  },
+  "new_pair_complete": true,
+  "new_pair": [
+    {
+      "ep": "ep27",
+      "language": "ko",
+      "title": "소는 음메, 양은 매애 🐮🐑🐷 | 농장 동물 소리 동요 | 모모타임",
+      "url": "https://www.youtube.com/watch?v=1mwAZG8dEos",
+      "privacy": "public",
+      "made_for_kids": true,
+      "processing_status": "succeeded",
+      "playlist_id": "PLHfQPAU3ZVb8",
+      "duration_seconds": 67.5
+    },
+    {
+      "ep": "ep28",
+      "language": "en",
+      "title": "Who Says Moo? 🐮🐑🐷 | Farm Animal Sounds for Toddlers | Momo Time",
+      "url": "https://www.youtube.com/watch?v=_lKoxHZy2FA",
+      "privacy": "public",
+      "made_for_kids": true,
+      "processing_status": "succeeded",
+      "playlist_id": "PLTOO0Q-QSj5I",
+      "duration_seconds": 76.5
+    }
+  ],
+  "uploaded_episodes": [
+    "ep27",
+    "ep28"
+  ],
+  "completed_at": "2026-11-30T09:15:27.412117+09:00",
+  "topic": {
+    "ko": "소·양·돼지",
+    "en": "Cow, Sheep and Pig"
+  },
+  "production": {
+    "shared_source_episode": "ep06",
+    "shared_source_cuts": [
+      "c06",
+      "c08",
+      "c13",
+      "c20"
+    ],
+    "new_higgsfield_generations": 0,
+    "reviewed_by": "agent",
+    "suno_selected_takes": [
+      2,
+      2
+    ],
+    "new_user_approval": false,
+    "existing_video_visibility_changes": []
+  },
+  "evidence": {
+    "scheduler": "scheduler-audit-2026-11-30.json",
+    "ko": "../episodes/ep27/youtube-api-verification.json",
+    "en": "../episodes/ep28/youtube-api-verification.json"
+  },
+  "execution_mode": "Scheduled Orca run 4 dispatched into this terminal. Both uploads and API processing verified within the scheduled session. No new approval or login needed. No scheduler terminal completion receipt observed before final response.",
+  "resumption": "Both language videos exist and passed API verification. Skip generation, downloads and upload for this date."
 }
