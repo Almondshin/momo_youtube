@@ -1,0 +1,41 @@
+{
+  "episode": "ep28",
+  "duration": 76.5,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "76.500000",
+      "nb_frames": "2295"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "76.500000",
+      "nb_frames": "3587"
+    }
+  ],
+  "signal_events": [
+    "[Parsed_silencedetect_0 @ 0x7ca3065ec0] silence_start: 75.859208",
+    "[Parsed_silencedetect_0 @ 0x7ca3065ec0] silence_end: 76.5 | silence_duration: 0.640792"
+  ],
+  "integrated_lufs": "-14.36",
+  "true_peak_dbtp": "-1.80",
+  "last_frame_sample_s": 76.45,
+  "sha256": "6573b238f843d444ab13f284ded42cad95670848c741e64bdd4f08e5b59c3a73",
+  "picture_check": "Agent viewed every cut, last displayed frame and final thumbnail. All displayed names match the animal, readable and unobstructed.",
+  "source_window_max_s": 3.9599,
+  "signal_check": "No black or frozen intervals detected. Quiet interval confined to final cadence decay.",
+  "review_status": "passed",
+  "audio_adjustment": {
+    "original_encoded_tp_dbtp": -1.44,
+    "gain_before_aac_db": -0.32,
+    "source": "PCM final mix; video stream copied without re-encoding"
+  }
+}

@@ -4,7 +4,7 @@
   "scheduled_for": "2026-11-30T09:00:00+09:00",
   "started_at": "2026-11-30T00:02:56.673942+00:00",
   "status": "in_progress",
-  "stage": "suno_candidates_generating",
+  "stage": "final_qa_passed_upload_pending",
   "scheduler_run_id": "26769b6a-5951-4c98-9c4d-43d769160747",
   "scheduler_run_number": 4,
   "scheduler_dispatch": "dispatched",
@@ -50,8 +50,8 @@
     }
   },
   "costs": {
-    "suno_generation_credits": 0,
-    "suno_download_credits": 0,
+    "suno_generation_credits": 20,
+    "suno_download_credits": 2,
     "higgsfield_credits": 0,
     "extra_payment": 0
   },
@@ -65,5 +65,27 @@
       "4e74f540-e20a-4e92-b3df-7a2a260e9555",
       "f1993cb9-a471-4c18-9916-596598e06344"
     ]
+  },
+  "balances_after": {
+    "suno_generation": 2170,
+    "suno_download": 3,
+    "higgsfield": 1080.37
+  },
+  "costs_verified_from_balance_delta": true,
+  "downloads": {
+    "ep27": {
+      "id": "802a23b6-8d07-4d0e-9349-b84c9b58693c",
+      "cost": 1,
+      "standing_authorization": "2026-11-16",
+      "preflight": "requires_credit",
+      "downloaded": true
+    },
+    "ep28": {
+      "id": "f1993cb9-a471-4c18-9916-596598e06344",
+      "cost": 1,
+      "standing_authorization": "2026-11-16",
+      "preflight": "requires_credit",
+      "downloaded": true
+    }
   }
 }

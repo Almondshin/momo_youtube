@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "text": "소는 음메, 음메",
+      "section": "Chorus",
+      "words": [
+        [
+          "소는",
+          0.885,
+          2.173
+        ],
+        [
+          "음메,",
+          2.013,
+          2.414
+        ],
+        [
+          "음메",
+          2.568,
+          2.824
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "양은 매애, 매애",
+      "section": "Chorus",
+      "words": [
+        [
+          "양은",
+          3.196,
+          3.332
+        ],
+        [
+          "매애,",
+          3.332,
+          3.909
+        ],
+        [
+          "매애",
+          4.066,
+          4.459
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "돼지는 꿀꿀꿀",
+      "section": "Chorus",
+      "words": [
+        [
+          "돼지는",
+          5.17,
+          6.198
+        ],
+        [
+          "꿀꿀꿀",
+          6.198,
+          7.034
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "다 같이 짝짝짝",
+      "section": "Chorus",
+      "words": [
+        [
+          "다",
+          7.332,
+          7.6
+        ],
+        [
+          "같이",
+          7.637,
+          8.153
+        ],
+        [
+          "짝짝짝",
+          8.314,
+          9.111
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "소야 소야 안녕",
+      "section": "Verse",
+      "words": [
+        [
+          "소야",
+          9.336,
+          9.951
+        ],
+        [
+          "소야",
+          10.363,
+          10.967
+        ],
+        [
+          "안녕",
+          11.312,
+          12.112
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "꼬리가 살랑살랑",
+      "section": "Verse",
+      "words": [
+        [
+          "꼬리가",
+          13.6,
+          14.301
+        ],
+        [
+          "살랑살랑",
+          13.6,
+          17.855
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "양아 양아 안녕",
+      "section": "Verse",
+      "words": [
+        [
+          "양아",
+          17.855,
+          18.951
+        ],
+        [
+          "양아",
+          18.951,
+          19.645
+        ],
+        [
+          "안녕",
+          19.777,
+          20.634
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "포근한 털이 몽실",
+      "section": "Verse",
+      "words": [
+        [
+          "포근한",
+          22.117,
+          23.133
+        ],
+        [
+          "털이",
+          23.262,
+          23.693
+        ],
+        [
+          "몽실",
+          23.724,
+          24.515
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "소는 음메, 음메",
+      "section": "Chorus",
+      "words": [
+        [
+          "소는",
+          26.34,
+          26.824
+        ],
+        [
+          "음메,",
+          26.967,
+          27.351
+        ],
+        [
+          "음메",
+          27.532,
+          27.932
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "양은 매애, 매애",
+      "section": "Chorus",
+      "words": [
+        [
+          "양은",
+          28.503,
+          29.034
+        ],
+        [
+          "매애,",
+          29.034,
+          29.4
+        ],
+        [
+          "매애",
+          29.524,
+          29.885
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "돼지는 꿀꿀꿀",
+      "section": "Chorus",
+      "words": [
+        [
+          "돼지는",
+          30.633,
+          31.645
+        ],
+        [
+          "꿀꿀꿀",
+          31.645,
+          32.495
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "다 같이 짝짝짝",
+      "section": "Chorus",
+      "words": [
+        [
+          "다",
+          32.785,
+          32.974
+        ],
+        [
+          "같이",
+          33.024,
+          33.78
+        ],
+        [
+          "짝짝짝",
+          33.78,
+          34.554
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "돼지야 안녕 안녕",
+      "section": "Verse",
+      "words": [
+        [
+          "돼지야",
+          34.874,
+          35.79
+        ],
+        [
+          "안녕",
+          35.966,
+          36.413
+        ],
+        [
+          "안녕",
+          36.433,
+          36.974
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "코를 씰룩 씰룩",
+      "section": "Verse",
+      "words": [
+        [
+          "코를",
+          37.014,
+          37.422
+        ],
+        [
+          "씰룩",
+          37.422,
+          37.662
+        ],
+        [
+          "씰룩",
+          37.662,
+          37.973
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "작은 발로 콩콩",
+      "section": "Verse",
+      "words": [
+        [
+          "작은",
+          39.078,
+          39.238
+        ],
+        [
+          "발로",
+          39.663,
+          40.048
+        ],
+        [
+          "콩콩",
+          40.216,
+          40.988
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "우리 같이 콩콩",
+      "section": "Verse",
+      "words": [
+        [
+          "우리",
+          41.211,
+          41.694
+        ],
+        [
+          "같이",
+          41.71,
+          42.29
+        ],
+        [
+          "콩콩",
+          42.29,
+          43.032
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "소는 음메, 음메",
+      "section": "Final chorus",
+      "words": [
+        [
+          "소는",
+          43.298,
+          43.429
+        ],
+        [
+          "음메,",
+          43.298,
+          44.125
+        ],
+        [
+          "음메",
+          45.25,
+          45.459
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "양은 매애, 매애",
+      "section": "Final chorus",
+      "words": [
+        [
+          "양은",
+          45.459,
+          45.934
+        ],
+        [
+          "매애,",
+          45.942,
+          46.287
+        ],
+        [
+          "매애",
+          46.486,
+          46.838
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "돼지는 꿀꿀꿀",
+      "section": "Final chorus",
+      "words": [
+        [
+          "돼지는",
+          47.583,
+          48.574
+        ],
+        [
+          "꿀꿀꿀",
+          48.6,
+          49.439
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "다 같이 짝짝짝",
+      "section": "Final chorus",
+      "words": [
+        [
+          "다",
+          49.673,
+          49.934
+        ],
+        [
+          "같이",
+          49.983,
+          50.667
+        ],
+        [
+          "짝짝짝",
+          50.667,
+          51.523
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "소야 안녕",
+      "section": "Outro",
+      "words": [
+        [
+          "소야",
+          60.134,
+          62.162
+        ],
+        [
+          "안녕",
+          62.341,
+          63.054
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "양아 안녕",
+      "section": "Outro",
+      "words": [
+        [
+          "양아",
+          64.513,
+          66.415
+        ],
+        [
+          "안녕",
+          66.576,
+          67.289
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "돼지야 안녕",
+      "section": "Outro",
+      "words": [
+        [
+          "돼지야",
+          68.692,
+          70.685
+        ],
+        [
+          "안녕",
+          70.823,
+          72.003
+        ]
+      ],
+      "official_success_fraction": 1.0
+    },
+    {
+      "text": "또 만나 안녕",
+      "section": "Outro",
+      "words": [
+        [
+          "또",
+          72.722,
+          72.873
+        ],
+        [
+          "만나",
+          72.978,
+          74.263
+        ],
+        [
+          "안녕",
+          74.574,
+          75.149
+        ]
+      ],
+      "official_success_fraction": 1.0
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 65,
+    "heard_words": 61,
+    "matched": 0.862,
+    "lines_missing": [
+      "양은 매애, 매애"
+    ],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "timing_basis": "Official word alignment with separated-vocal onset refinement; independent ASR and official listening review. Korean duplicate rows for the same phrase are collapsed; captions show only the pictured animal."
+}

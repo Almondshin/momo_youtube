@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep27",
-  "status": "planned",
+  "status": "assembled",
   "languages": [
     "ko"
   ],
@@ -25,7 +25,7 @@
     "text": {
       "ko": "소"
     },
-    "text_pos": "bottom"
+    "text_pos": "top"
   },
   "bgm": null,
   "upload": {
@@ -65,12 +65,673 @@
     "generation_ids": [
       "430f91a9-355f-460b-84db-942678ce4954",
       "802a23b6-8d07-4d0e-9349-b84c9b58693c"
-    ]
+    ],
+    "selected_song": "802a23b6-8d07-4d0e-9349-b84c9b58693c",
+    "final_qa": "final-technical-review.json",
+    "thumbnail_layout": {
+      "source": "images/c01.png",
+      "text_center_fraction": [
+        0.755,
+        0.46
+      ],
+      "font": "NanumSquareRoundB",
+      "max_width": 470,
+      "glyph_height": 125,
+      "stroke": 0.11,
+      "resolution": [
+        1280,
+        720
+      ]
+    },
+    "agent_approval": "2026-11-30 agent QA for public upload; standing content delegation 2026-11-16",
+    "audio_verification": "music-review.json",
+    "shared_visuals": "Four approved ep06 source clips in both language editions; no new generation."
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {},
-    "vocals": "track"
+    "track": {
+      "status": "approved",
+      "job_id": "local:3916c3a242da",
+      "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_song_3916c3a2.flac",
+      "attempts": 1,
+      "credits": 0,
+      "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked.",
+      "sha1": "3916c3a242da9a2e219fde92466286b5fa5803c3",
+      "tool": "suno",
+      "source_file": "ep27_original.wav",
+      "note": "Suno Pro independent original take 2, agent selection 2026-11-30",
+      "duration": 67.509,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:ec824d3ad16f",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-11-30T00:06Z",
+          "credits": 0
+        },
+        {
+          "job_id": "local:3916c3a242da",
+          "status": "approved",
+          "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_song_3916c3a2.flac",
+          "credits": 0,
+          "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked."
+        }
+      ],
+      "analysis": {
+        "bpm": 113.3675,
+        "beat0": 0.0,
+        "downbeat0": 0.0,
+        "confidence": 1.119,
+        "downbeats": [
+          0.0,
+          0.5042,
+          2.6212,
+          4.7383,
+          6.8553,
+          8.9723,
+          11.0893,
+          13.2063,
+          15.3233,
+          17.4403,
+          19.5573,
+          21.6743,
+          23.7913,
+          25.9083,
+          28.0254,
+          30.1424,
+          32.2594,
+          34.3764,
+          36.4934,
+          38.6104,
+          40.7274,
+          42.8444,
+          44.9614,
+          47.0784,
+          49.1955,
+          51.3125,
+          53.4295,
+          55.5465,
+          57.6635,
+          59.7805,
+          61.8975,
+          64.0145,
+          66.1315
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            -19.5,
+            -0.1,
+            5.6,
+            2.7,
+            -2.4
+          ],
+          "trend_ms": 14.8
+        },
+        "source": "instrumental stem"
+      },
+      "lyrics_refine": {
+        "v": 1,
+        "vocals_sha1": "0153a259a61bfa5abd51278c189b5679644ad0fb",
+        "moved": 14,
+        "loose": 6,
+        "flags": [
+          {
+            "kind": "lag",
+            "line": 1,
+            "t": 0.0,
+            "word": "매애",
+            "t0": 0.0,
+            "ms": 519,
+            "text": "양은 매애, 매애"
+          },
+          {
+            "kind": "lag",
+            "line": 4,
+            "t": 0.0,
+            "word": "소야",
+            "t0": 0.425,
+            "ms": 489,
+            "text": "소야 소야 안녕"
+          },
+          {
+            "kind": "lag",
+            "line": 11,
+            "t": 24.551,
+            "word": "짝짝짝",
+            "t0": 24.84,
+            "ms": 289,
+            "text": "다 같이 짝짝짝"
+          },
+          {
+            "kind": "lag",
+            "line": 12,
+            "t": 25.369,
+            "word": "돼지야",
+            "t0": 25.882,
+            "ms": 513,
+            "text": "돼지야 안녕 안녕"
+          },
+          {
+            "kind": "lag",
+            "line": 19,
+            "t": 41.472,
+            "word": "짝짝짝",
+            "t0": 42.021,
+            "ms": 549,
+            "text": "다 같이 짝짝짝"
+          },
+          {
+            "kind": "lag",
+            "line": 23,
+            "t": 60.775,
+            "word": "안녕",
+            "t0": 61.348,
+            "ms": 573,
+            "text": "또 만나 안녕"
+          }
+        ]
+      },
+      "lyrics_sha1": "3916c3a242da9a2e219fde92466286b5fa5803c3",
+      "edits": [
+        {
+          "from_sha1": "ec824d3ad16f38a29ea4935b808d0e956a0fe14d",
+          "removed": [
+            [
+              0,
+              8.94
+            ],
+            [
+              53.9014,
+              58.1354
+            ],
+            [
+              77.1885,
+              79.3055
+            ]
+          ]
+        }
+      ],
+      "end": 67.509
+    },
+    "vocals": {
+      "status": "approved",
+      "job_id": "local:0153a259a61b",
+      "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_song_vocals_0153a259.flac",
+      "attempts": 1,
+      "credits": 0,
+      "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked.",
+      "sha1": "0153a259a61bfa5abd51278c189b5679644ad0fb",
+      "of": "3916c3a242da9a2e219fde92466286b5fa5803c3",
+      "history": [
+        {
+          "job_id": "local:910c38af8aa0",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-11-30T00:06Z",
+          "credits": 0
+        },
+        {
+          "job_id": "local:0153a259a61b",
+          "status": "approved",
+          "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep27/ep27_song_vocals_0153a259.flac",
+          "credits": 0,
+          "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked."
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 113.3675,
+    "lyrics": [
+      {
+        "text": "소야 소야 안녕",
+        "section": "Verse",
+        "words": [
+          [
+            "소야",
+            0.425,
+            1.452,
+            0.396
+          ],
+          [
+            "소야",
+            1.508,
+            2.351,
+            1.423
+          ],
+          [
+            "안녕",
+            2.351,
+            3.319,
+            2.372
+          ]
+        ]
+      },
+      {
+        "text": "꼬리가 살랑살랑",
+        "section": "Verse",
+        "words": [
+          [
+            "꼬리가",
+            4.666,
+            4.716,
+            4.66
+          ],
+          [
+            "살랑살랑",
+            5.01,
+            5.474,
+            4.66
+          ]
+        ]
+      },
+      {
+        "text": "양아 양아 안녕",
+        "section": "Verse",
+        "words": [
+          [
+            "양아",
+            8.861,
+            9.957,
+            8.915
+          ],
+          [
+            "양아",
+            9.999,
+            10.822,
+            10.011
+          ],
+          [
+            "안녕",
+            10.822,
+            11.904,
+            10.837
+          ]
+        ]
+      },
+      {
+        "text": "포근한 털이 몽실",
+        "section": "Verse",
+        "words": [
+          [
+            "포근한",
+            13.131,
+            14.276,
+            13.177
+          ],
+          [
+            "털이",
+            14.533,
+            14.793,
+            14.322
+          ],
+          [
+            "몽실",
+            14.793,
+            15.152,
+            14.784
+          ]
+        ]
+      },
+      {
+        "text": "소는 음메, 음메",
+        "section": "Chorus",
+        "words": [
+          [
+            "소는",
+            17.407,
+            17.975,
+            17.4
+          ],
+          [
+            "음메,",
+            17.975,
+            18.54,
+            18.027
+          ],
+          [
+            "음메",
+            18.754,
+            19.028,
+            18.592
+          ]
+        ]
+      },
+      {
+        "text": "양은 매애, 매애",
+        "section": "Chorus",
+        "words": [
+          [
+            "양은",
+            19.517,
+            20.048,
+            19.563
+          ],
+          [
+            "매애,",
+            20.061,
+            20.551,
+            20.094
+          ],
+          [
+            "매애",
+            20.869,
+            21.168,
+            20.584
+          ]
+        ]
+      },
+      {
+        "text": "돼지는 꿀꿀꿀",
+        "section": "Chorus",
+        "words": [
+          [
+            "돼지는",
+            21.637,
+            22.649,
+            21.693
+          ],
+          [
+            "꿀꿀꿀",
+            22.715,
+            23.149,
+            22.705
+          ]
+        ]
+      },
+      {
+        "text": "다 같이 짝짝짝",
+        "section": "Chorus",
+        "words": [
+          [
+            "다",
+            23.762,
+            24.001,
+            23.845
+          ],
+          [
+            "같이",
+            24.062,
+            24.818,
+            24.084
+          ],
+          [
+            "짝짝짝",
+            24.84,
+            24.92,
+            24.84
+          ]
+        ]
+      },
+      {
+        "text": "돼지야 안녕 안녕",
+        "section": "Verse",
+        "words": [
+          [
+            "돼지야",
+            25.882,
+            26.974,
+            25.934
+          ],
+          [
+            "안녕",
+            27.0,
+            27.467,
+            27.026
+          ],
+          [
+            "안녕",
+            27.479,
+            28.018,
+            27.493
+          ]
+        ]
+      },
+      {
+        "text": "코를 씰룩 씰룩",
+        "section": "Verse",
+        "words": [
+          [
+            "코를",
+            28.092,
+            28.5,
+            28.074
+          ],
+          [
+            "씰룩",
+            28.581,
+            28.821,
+            28.482
+          ],
+          [
+            "씰룩",
+            29.075,
+            29.574,
+            28.722
+          ]
+        ]
+      },
+      {
+        "text": "작은 발로 콩콩",
+        "section": "Verse",
+        "words": [
+          [
+            "작은",
+            30.098,
+            30.682,
+            30.138
+          ],
+          [
+            "발로",
+            30.682,
+            31.17,
+            30.723
+          ],
+          [
+            "콩콩",
+            31.17,
+            31.485,
+            31.276
+          ]
+        ]
+      },
+      {
+        "text": "우리 같이 콩콩",
+        "section": "Verse",
+        "words": [
+          [
+            "우리",
+            32.278,
+            32.777,
+            32.271
+          ],
+          [
+            "같이",
+            32.787,
+            33.367,
+            32.77
+          ],
+          [
+            "콩콩",
+            33.785,
+            34.273,
+            33.35
+          ]
+        ]
+      },
+      {
+        "text": "소는 음메, 음메",
+        "section": "Final chorus",
+        "words": [
+          [
+            "소는",
+            34.378,
+            34.428,
+            34.358
+          ],
+          [
+            "음메,",
+            34.428,
+            36.359,
+            34.358
+          ],
+          [
+            "음메",
+            36.359,
+            36.483,
+            36.31
+          ]
+        ]
+      },
+      {
+        "text": "양은 매애, 매애",
+        "section": "Final chorus",
+        "words": [
+          [
+            "양은",
+            36.483,
+            36.966,
+            36.519
+          ],
+          [
+            "매애,",
+            37.282,
+            37.81,
+            37.002
+          ],
+          [
+            "매애",
+            37.81,
+            38.544,
+            37.546
+          ]
+        ]
+      },
+      {
+        "text": "돼지는 꿀꿀꿀",
+        "section": "Final chorus",
+        "words": [
+          [
+            "돼지는",
+            38.584,
+            39.601,
+            38.643
+          ],
+          [
+            "꿀꿀꿀",
+            39.666,
+            40.08,
+            39.66
+          ]
+        ]
+      },
+      {
+        "text": "다 같이 짝짝짝",
+        "section": "Final chorus",
+        "words": [
+          [
+            "다",
+            40.704,
+            40.993,
+            40.733
+          ],
+          [
+            "같이",
+            40.993,
+            41.677,
+            41.043
+          ],
+          [
+            "짝짝짝",
+            42.021,
+            42.475,
+            41.727
+          ]
+        ]
+      },
+      {
+        "text": "소야 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "소야",
+            47.016,
+            49.016,
+            46.96
+          ],
+          [
+            "안녕",
+            49.201,
+            50.473,
+            49.167
+          ]
+        ]
+      },
+      {
+        "text": "양아 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "양아",
+            51.196,
+            53.196,
+            51.339
+          ],
+          [
+            "안녕",
+            53.386,
+            54.574,
+            53.402
+          ]
+        ]
+      },
+      {
+        "text": "돼지야 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "돼지야",
+            55.457,
+            57.457,
+            55.518
+          ],
+          [
+            "안녕",
+            57.652,
+            59.258,
+            57.649
+          ]
+        ]
+      },
+      {
+        "text": "또 만나 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "또",
+            59.507,
+            59.763,
+            59.548
+          ],
+          [
+            "만나",
+            59.772,
+            61.348,
+            59.804
+          ],
+          [
+            "안녕",
+            61.348,
+            62.476,
+            61.4
+          ]
+        ]
+      }
+    ],
+    "refs_urls": {}
   },
   "cuts": [
     {
@@ -133,18 +794,123 @@
         "ko": "소"
       },
       "lipsync": false,
-      "fill": "fit",
+      "fill": "hold",
       "source_episode": "ep06",
       "source_cut": "c06",
       "text_pos": "bottom",
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 0.0,
+      "source_generation_cut": "c01",
+      "notes": "소야 소야 안녕"
+    },
+    {
+      "id": "c05",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.39
+      },
+      "cut_at": 2.283,
+      "source_generation_cut": "c01",
+      "notes": "소야 소야 안녕"
+    },
+    {
+      "id": "c06",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.75
+      },
+      "cut_at": 4.566,
+      "source_generation_cut": "c01",
+      "notes": "꼬리가 살랑살랑"
+    },
+    {
+      "id": "c07",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c01",
+        "at": 1.06
+      },
+      "cut_at": 6.6635,
+      "source_generation_cut": "c01",
+      "notes": "꼬리가 살랑살랑"
     },
     {
       "id": "c02",
-      "scene": 2,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
@@ -195,7 +961,7 @@
           "source_cut": "c08"
         }
       },
-      "fill": "fit",
+      "fill": "hold",
       "narration": {
         "ko": ""
       },
@@ -209,11 +975,184 @@
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 8.761,
+      "source_generation_cut": "c02",
+      "notes": "양아 양아 안녕"
+    },
+    {
+      "id": "c08",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.39
+      },
+      "cut_at": 10.896,
+      "source_generation_cut": "c02",
+      "notes": "양아 양아 안녕"
+    },
+    {
+      "id": "c09",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.75
+      },
+      "cut_at": 13.031,
+      "source_generation_cut": "c02",
+      "notes": "포근한 털이 몽실"
+    },
+    {
+      "id": "c10",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c02",
+        "at": 1.06
+      },
+      "cut_at": 15.169,
+      "source_generation_cut": "c02",
+      "notes": "포근한 털이 몽실"
+    },
+    {
+      "id": "c11",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.02
+      },
+      "cut_at": 17.307,
+      "source_generation_cut": "c01",
+      "notes": "소는 음메, 음메"
+    },
+    {
+      "id": "c12",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.02
+      },
+      "cut_at": 19.417,
+      "source_generation_cut": "c02",
+      "notes": "양은 매애, 매애"
     },
     {
       "id": "c03",
-      "scene": 3,
+      "scene": 2,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
@@ -271,18 +1210,21 @@
         "ko": "돼지"
       },
       "lipsync": false,
-      "fill": "fit",
+      "fill": "hold",
       "source_episode": "ep06",
       "source_cut": "c13",
       "text_pos": "bottom",
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 21.537,
+      "source_generation_cut": "c03",
+      "notes": "돼지는 꿀꿀꿀"
     },
     {
       "id": "c04",
-      "scene": 4,
+      "scene": 2,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
@@ -340,14 +1282,629 @@
         "ko": ""
       },
       "lipsync": false,
-      "fill": "fit",
+      "fill": "hold",
       "source_episode": "ep06",
       "source_cut": "c20",
       "text_pos": "bottom",
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 23.662,
+      "source_generation_cut": "c04",
+      "notes": "다 같이 짝짝짝"
+    },
+    {
+      "id": "c13",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "돼지"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.39
+      },
+      "cut_at": 25.782,
+      "source_generation_cut": "c03",
+      "notes": "돼지야 안녕 안녕"
+    },
+    {
+      "id": "c14",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "돼지"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.75
+      },
+      "cut_at": 27.992,
+      "source_generation_cut": "c03",
+      "notes": "코를 씰룩 씰룩"
+    },
+    {
+      "id": "c15",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.39
+      },
+      "cut_at": 29.998,
+      "source_generation_cut": "c04",
+      "notes": "작은 발로 콩콩"
+    },
+    {
+      "id": "c16",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.75
+      },
+      "cut_at": 32.178,
+      "source_generation_cut": "c04",
+      "notes": "우리 같이 콩콩"
+    },
+    {
+      "id": "c17",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.39
+      },
+      "cut_at": 34.278,
+      "source_generation_cut": "c01",
+      "notes": "소는 음메, 음메"
+    },
+    {
+      "id": "c18",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.39
+      },
+      "cut_at": 36.383,
+      "source_generation_cut": "c02",
+      "notes": "양은 매애, 매애"
+    },
+    {
+      "id": "c19",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "돼지"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c03",
+        "at": 1.06
+      },
+      "cut_at": 38.484,
+      "source_generation_cut": "c03",
+      "notes": "돼지는 꿀꿀꿀"
+    },
+    {
+      "id": "c20",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.804
+      },
+      "cut_at": 40.604,
+      "source_generation_cut": "c04",
+      "notes": "다 같이 짝짝짝"
+    },
+    {
+      "id": "c21",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.75
+      },
+      "cut_at": 43.76,
+      "source_generation_cut": "c01",
+      "notes": "다 같이 짝짝짝"
+    },
+    {
+      "id": "c22",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c01",
+        "at": 1.06
+      },
+      "cut_at": 46.916,
+      "source_generation_cut": "c01",
+      "notes": "소야 안녕"
+    },
+    {
+      "id": "c23",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "소"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.02
+      },
+      "cut_at": 49.006,
+      "source_generation_cut": "c01",
+      "notes": "소야 안녕"
+    },
+    {
+      "id": "c24",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.75
+      },
+      "cut_at": 51.096,
+      "source_generation_cut": "c02",
+      "notes": "양아 안녕"
+    },
+    {
+      "id": "c25",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "양"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c02",
+        "at": 1.06
+      },
+      "cut_at": 53.2265,
+      "source_generation_cut": "c02",
+      "notes": "양아 안녕"
+    },
+    {
+      "id": "c26",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "돼지"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.02
+      },
+      "cut_at": 55.357,
+      "source_generation_cut": "c03",
+      "notes": "돼지야 안녕"
+    },
+    {
+      "id": "c27",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "돼지"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.39
+      },
+      "cut_at": 57.382,
+      "source_generation_cut": "c03",
+      "notes": "돼지야 안녕"
+    },
+    {
+      "id": "c28",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.02
+      },
+      "cut_at": 59.407,
+      "source_generation_cut": "c04",
+      "notes": "또 만나 안녕"
+    },
+    {
+      "id": "c29",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.75
+      },
+      "cut_at": 62.1077,
+      "source_generation_cut": "c03",
+      "notes": "또 만나 안녕"
+    },
+    {
+      "id": "c30",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.39
+      },
+      "cut_at": 64.8083,
+      "source_generation_cut": "c01",
+      "notes": "또 만나 안녕"
     }
   ]
 }

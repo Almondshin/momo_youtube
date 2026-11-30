@@ -1,0 +1,849 @@
+{
+ "lines": [
+  {
+   "text": "Who says moo? Cow, cow, cow!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     2.04,
+     2.6
+    ],
+    [
+     "says",
+     2.6,
+     2.98
+    ],
+    [
+     "moo?",
+     2.98,
+     3.28
+    ],
+    [
+     "Cow,",
+     3.56,
+     3.86
+    ],
+    [
+     "cow,",
+     4.02,
+     4.14
+    ],
+    [
+     "cow!",
+     4.28,
+     4.5
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Who says baa? Sheep, take a bow!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     4.8,
+     4.98
+    ],
+    [
+     "says",
+     4.98,
+     5.36
+    ],
+    [
+     "baa?",
+     5.36,
+     5.62
+    ],
+    [
+     "Sheep,",
+     5.72,
+     6.02
+    ],
+    [
+     "take",
+     6.12,
+     6.3
+    ],
+    [
+     "a",
+     6.3,
+     6.64
+    ],
+    [
+     "bow!",
+     6.64,
+     6.84
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Who says oink? Pig, peekaboo!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     7.2,
+     7.38
+    ],
+    [
+     "says",
+     7.38,
+     7.74
+    ],
+    [
+     "oink?",
+     7.74,
+     8.06
+    ],
+    [
+     "Pig,",
+     8.14,
+     8.3
+    ],
+    [
+     "peekaboo!",
+     8.42,
+     9.18
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Come sing a little tune!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Come",
+     9.32,
+     9.46
+    ],
+    [
+     "sing",
+     9.46,
+     9.8
+    ],
+    [
+     "a",
+     9.8,
+     10.16
+    ],
+    [
+     "little",
+     10.16,
+     10.46
+    ],
+    [
+     "tune!",
+     10.46,
+     11.12
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Cow in the meadow, swish that tail",
+   "section": "Verse",
+   "words": [
+    [
+     "Cow",
+     11.7,
+     12.22
+    ],
+    [
+     "in",
+     12.22,
+     12.46
+    ],
+    [
+     "the",
+     12.46,
+     12.56
+    ],
+    [
+     "meadow,",
+     12.56,
+     12.92
+    ],
+    [
+     "swish",
+     13.14,
+     13.38
+    ],
+    [
+     "that",
+     13.38,
+     13.66
+    ],
+    [
+     "tail",
+     13.66,
+     14.06
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Sheep in the sunshine, soft as a cloud",
+   "section": "Verse",
+   "words": [
+    [
+     "Sheep",
+     14.06,
+     14.64
+    ],
+    [
+     "in",
+     14.64,
+     14.8
+    ],
+    [
+     "the",
+     14.8,
+     14.9
+    ],
+    [
+     "sunshine,",
+     14.9,
+     15.26
+    ],
+    [
+     "soft",
+     15.26,
+     15.76
+    ],
+    [
+     "as",
+     15.76,
+     15.98
+    ],
+    [
+     "a",
+     15.98,
+     16.08
+    ],
+    [
+     "cloud",
+     16.08,
+     16.42
+    ]
+   ],
+   "heard": 8,
+   "of": 8
+  },
+  {
+   "text": "Pig by the barn door, wiggle that nose",
+   "section": "Verse",
+   "words": [
+    [
+     "Pig",
+     16.42,
+     16.84
+    ],
+    [
+     "by",
+     16.84,
+     17.12
+    ],
+    [
+     "the",
+     17.12,
+     17.28
+    ],
+    [
+     "barn",
+     17.28,
+     17.54
+    ],
+    [
+     "door,",
+     17.54,
+     17.76
+    ],
+    [
+     "wiggle",
+     17.88,
+     18.12
+    ],
+    [
+     "that",
+     18.12,
+     18.38
+    ],
+    [
+     "nose",
+     18.38,
+     18.84
+    ]
+   ],
+   "heard": 8,
+   "of": 8
+  },
+  {
+   "text": "Tap your toes, here we go!",
+   "section": "Verse",
+   "words": [
+    [
+     "Tap",
+     18.84,
+     19.2
+    ],
+    [
+     "your",
+     19.2,
+     19.52
+    ],
+    [
+     "toes,",
+     19.52,
+     20.02
+    ],
+    [
+     "here",
+     20.28,
+     20.48
+    ],
+    [
+     "we",
+     20.48,
+     20.7
+    ],
+    [
+     "go!",
+     20.7,
+     21.08
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Who says moo? Cow, cow, cow!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     21.24,
+     21.58
+    ],
+    [
+     "says",
+     21.58,
+     21.96
+    ],
+    [
+     "moo?",
+     21.96,
+     22.24
+    ],
+    [
+     "Cow,",
+     22.52,
+     22.84
+    ],
+    [
+     "cow,",
+     22.96,
+     23.12
+    ],
+    [
+     "cow!",
+     23.24,
+     23.44
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Who says baa? Sheep, take a bow!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     23.76,
+     23.96
+    ],
+    [
+     "says",
+     23.96,
+     24.3
+    ],
+    [
+     "baa?",
+     24.3,
+     24.58
+    ],
+    [
+     "Sheep,",
+     24.64,
+     24.96
+    ],
+    [
+     "take",
+     25.04,
+     25.28
+    ],
+    [
+     "a",
+     25.28,
+     25.62
+    ],
+    [
+     "bow!",
+     25.62,
+     25.82
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Who says oink? Pig, peekaboo!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     26.12,
+     26.34
+    ],
+    [
+     "says",
+     26.34,
+     26.7
+    ],
+    [
+     "oink?",
+     26.7,
+     27.02
+    ],
+    [
+     "Pig,",
+     27.08,
+     27.28
+    ],
+    [
+     "peekaboo!",
+     27.42,
+     28.14
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Come sing a little tune!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Come",
+     28.22,
+     28.42
+    ],
+    [
+     "sing",
+     28.42,
+     28.78
+    ],
+    [
+     "a",
+     28.78,
+     29.12
+    ],
+    [
+     "little",
+     29.12,
+     29.44
+    ],
+    [
+     "tune!",
+     29.44,
+     29.9
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Cow goes moo, hello to you",
+   "section": "Bridge",
+   "words": [
+    [
+     "Cow",
+     30.0,
+     31.2
+    ],
+    [
+     "goes",
+     31.2,
+     31.92
+    ],
+    [
+     "moo,",
+     31.92,
+     32.36
+    ],
+    [
+     "hello",
+     32.82,
+     33.4
+    ],
+    [
+     "to",
+     33.4,
+     34.08
+    ],
+    [
+     "you",
+     34.08,
+     34.72
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Sheep goes baa, hello to you",
+   "section": "Bridge",
+   "words": [
+    [
+     "Sheep",
+     34.72,
+     35.96
+    ],
+    [
+     "goes",
+     35.96,
+     36.68
+    ],
+    [
+     "baa,",
+     36.68,
+     37.08
+    ],
+    [
+     "hello",
+     37.6,
+     38.16
+    ],
+    [
+     "to",
+     38.16,
+     38.82
+    ],
+    [
+     "you",
+     38.82,
+     39.54
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Pig goes oink, hello to you",
+   "section": "Bridge",
+   "words": [
+    [
+     "Pig",
+     39.54,
+     40.64
+    ],
+    [
+     "goes",
+     40.64,
+     41.4
+    ],
+    [
+     "oink,",
+     41.4,
+     41.92
+    ],
+    [
+     "hello",
+     42.54,
+     42.88
+    ],
+    [
+     "to",
+     42.88,
+     43.58
+    ],
+    [
+     "you",
+     43.58,
+     44.32
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Wave hello, one, two!",
+   "section": "Bridge",
+   "words": [
+    [
+     "Wave",
+     44.32,
+     45.46
+    ],
+    [
+     "hello,",
+     45.46,
+     46.5
+    ],
+    [
+     "one,",
+     47.56,
+     47.84
+    ],
+    [
+     "two!",
+     48.06,
+     48.92
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Who says moo? Cow, cow, cow!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Who",
+     48.92,
+     50.0
+    ],
+    [
+     "says",
+     50.0,
+     50.38
+    ],
+    [
+     "moo?",
+     50.38,
+     50.72
+    ],
+    [
+     "Cow,",
+     51.08,
+     51.24
+    ],
+    [
+     "cow,",
+     51.4,
+     51.52
+    ],
+    [
+     "cow!",
+     51.66,
+     51.9
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Who says baa? Sheep, take a bow!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Who",
+     51.9,
+     52.36
+    ],
+    [
+     "says",
+     52.36,
+     52.74
+    ],
+    [
+     "baa?",
+     52.74,
+     53.0
+    ],
+    [
+     "Sheep,",
+     53.1,
+     53.36
+    ],
+    [
+     "take",
+     53.36,
+     53.68
+    ],
+    [
+     "a",
+     53.68,
+     54.04
+    ],
+    [
+     "bow!",
+     54.04,
+     54.32
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Who says oink? Pig, peekaboo!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Who",
+     54.32,
+     54.74
+    ],
+    [
+     "says",
+     54.74,
+     55.12
+    ],
+    [
+     "oink?",
+     55.12,
+     55.42
+    ],
+    [
+     "Pig,",
+     55.56,
+     55.68
+    ],
+    [
+     "peekaboo!",
+     55.82,
+     56.56
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Come sing a little tune!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Come",
+     56.56,
+     56.84
+    ],
+    [
+     "sing",
+     56.84,
+     57.22
+    ],
+    [
+     "a",
+     57.22,
+     57.58
+    ],
+    [
+     "little",
+     57.58,
+     57.88
+    ],
+    [
+     "tune!",
+     57.88,
+     58.48
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Cow, goodnight",
+   "section": "Outro",
+   "words": [
+    [
+     "Cow,",
+     58.48,
+     59.66
+    ],
+    [
+     "goodnight",
+     59.68,
+     60.28
+    ]
+   ],
+   "heard": 1,
+   "of": 2
+  },
+  {
+   "text": "Sheep, sleep tight",
+   "section": "Outro",
+   "words": [
+    [
+     "Sheep,",
+     61.18,
+     62.0
+    ],
+    [
+     "sleep",
+     62.58,
+     62.72
+    ],
+    [
+     "tight",
+     62.72,
+     63.08
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Pig, bye-bye",
+   "section": "Outro",
+   "words": [
+    [
+     "Pig,",
+     64.02,
+     64.38
+    ],
+    [
+     "bye-bye",
+     65.0,
+     65.48
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Wave goodbye!",
+   "section": "Outro",
+   "words": [
+    [
+     "Wave",
+     66.46,
+     66.98
+    ],
+    [
+     "goodbye!",
+     66.98,
+     68.8
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  }
+ ],
+ "report": {
+  "lyric_words": 130,
+  "heard_words": 131,
+  "matched": 0.992,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}

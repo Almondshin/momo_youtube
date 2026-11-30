@@ -1,0 +1,36 @@
+
+━━ ep28 [en] — DRY RUN (자격증명·네트워크 사용 안 함)
+  영상: /Users/dream/dev/momo_youtube/momo/episodes/ep28/out/ep28_en.mp4 (62.4 MB)
+  요청 videos.insert — part=snippet,status, notifySubscribers=true, resumable, 청크 8 MB, 재시도 최대 8회
+  body = {
+    "snippet": {
+      "title": "Who Says Moo? 🐮🐑🐷 | Farm Animal Sounds for Toddlers | Momo Time",
+      "description": "Who says moo by the meadow? Sing the answer, take a bow with the sheep, and wiggle your nose with the pig.\n\nMatch the cow to its moo.\nEcho the sheep’s long baa.\nPoint to the pig when you hear an oink.\nWave goodbye to each farm friend at the end.\n\n#MomoTime #FarmAnimals #AnimalSounds #ToddlerSongs #SingAlong #Cow #Sheep #Pig #NurseryRhymes #PreschoolMusic",
+      "categoryId": "27",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en",
+      "tags": [
+        "Momo Time",
+        "farm animal sounds",
+        "cow",
+        "sheep",
+        "pig",
+        "who says moo",
+        "toddler song",
+        "preschool sing along",
+        "nursery rhyme",
+        "animal songs for kids",
+        "farm song"
+      ]
+    },
+    "status": {
+      "privacyStatus": "public",
+      "selfDeclaredMadeForKids": true
+    }
+  }
+  요청 thumbnails.set — videoId=<업로드 후 ID>, 파일 /Users/dream/dev/momo_youtube/momo/episodes/ep28/out/ep28_en_thumb.jpg (204 KB)
+  요청 playlistItems.insert — part=snippet, body = {"snippet": {"playlistId": "PLTOO0Q-QSj5I", "resourceId": {"kind": "youtube#video", "videoId": "<업로드 후 ID>"}}}
+  기록: /Users/dream/dev/momo_youtube/momo/episodes/ep28/youtube.json [en]
+
+✔ DRY RUN 끝 — 아무것도 올리지 않음. 아동용(made for kids)=true 로 설정됨.
+  ※ API 프로젝트가 YouTube 감사(audit)를 통과하기 전이면 API 로 올린 영상은 비공개로 잠긴다 (공개/일부공개로 바꿀 수 없음) → docs/YOUTUBE_SETUP.md

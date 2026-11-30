@@ -1,0 +1,24 @@
+{
+  "selection": "original take 2",
+  "reviewer": "agent",
+  "source_id": "f1993cb9-a471-4c18-9916-596598e06344",
+  "removed_original_seconds": [
+    [
+      72.7017,
+      79.807
+    ]
+  ],
+  "fade_in_seconds": 0,
+  "end_fade_seconds": 0.85,
+  "edited_duration": 76.49470833333334,
+  "decision": "Targeted listening confirmed complete goodbye and instrumental resolution. Remove three instrumental bars after the voice to preserve the original closing cadence.",
+  "asr_original": {
+    "lyric_words": 130,
+    "heard_words": 131,
+    "matched": 0.992,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "melody_comparison": "../ep27/melody-comparison.json"
+}

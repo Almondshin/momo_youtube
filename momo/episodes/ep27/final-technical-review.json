@@ -1,0 +1,36 @@
+{
+  "episode": "ep27",
+  "duration": 67.5,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "67.500000",
+      "nb_frames": "2025"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "67.500000",
+      "nb_frames": "3166"
+    }
+  ],
+  "signal_events": [
+    "[Parsed_silencedetect_0 @ 0x7b75065ec0] silence_start: 66.784542",
+    "[Parsed_silencedetect_0 @ 0x7b75065ec0] silence_end: 67.5 | silence_duration: 0.715458"
+  ],
+  "integrated_lufs": "-14.03",
+  "true_peak_dbtp": "-2.67",
+  "last_frame_sample_s": 67.45,
+  "sha256": "e00397470db9f2faa6c18a721823580b90a00f8c4cbef06f95d8a59425a60ada",
+  "picture_check": "Agent viewed every cut, last displayed frame and final thumbnail. All displayed names match the animal, readable and unobstructed.",
+  "source_window_max_s": 3.96,
+  "signal_check": "No black or frozen intervals detected. Quiet interval confined to final cadence decay.",
+  "review_status": "passed"
+}

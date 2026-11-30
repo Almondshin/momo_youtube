@@ -1,0 +1,37 @@
+
+━━ ep27 [ko] — DRY RUN (자격증명·네트워크 사용 안 함)
+  영상: /Users/dream/dev/momo_youtube/momo/episodes/ep27/out/ep27_ko.mp4 (57.3 MB)
+  요청 videos.insert — part=snippet,status, notifySubscribers=true, resumable, 청크 8 MB, 재시도 최대 8회
+  body = {
+    "snippet": {
+      "title": "소는 음메, 양은 매애 🐮🐑🐷 | 농장 동물 소리 동요 | 모모타임",
+      "description": "농장 울타리 너머에서 누가 인사할까요? 소, 양, 돼지가 내는 소리를 짧은 후렴으로 따라 불러요.\n\n소를 보면 음메 하고 대답해요.\n양을 보면 매애 하고 길게 불러요.\n돼지를 보면 꿀꿀 하고 코를 씰룩해요.\n마지막에는 농장 친구들에게 손을 흔들어요.\n\n#모모타임 #농장동물 #동물소리 #유아동요 #따라부르기 #소 #양 #돼지 #동요 #MomoTime",
+      "categoryId": "27",
+      "defaultLanguage": "ko",
+      "defaultAudioLanguage": "ko",
+      "tags": [
+        "모모타임",
+        "농장 동물 동요",
+        "동물소리",
+        "소",
+        "양",
+        "돼지",
+        "유아 동요",
+        "따라 부르기",
+        "한국어 동요",
+        "2세 동요",
+        "아기 노래",
+        "Momo Time"
+      ]
+    },
+    "status": {
+      "privacyStatus": "public",
+      "selfDeclaredMadeForKids": true
+    }
+  }
+  요청 thumbnails.set — videoId=<업로드 후 ID>, 파일 /Users/dream/dev/momo_youtube/momo/episodes/ep27/out/ep27_ko_thumb.jpg (196 KB)
+  요청 playlistItems.insert — part=snippet, body = {"snippet": {"playlistId": "PLHfQPAU3ZVb8", "resourceId": {"kind": "youtube#video", "videoId": "<업로드 후 ID>"}}}
+  기록: /Users/dream/dev/momo_youtube/momo/episodes/ep27/youtube.json [ko]
+
+✔ DRY RUN 끝 — 아무것도 올리지 않음. 아동용(made for kids)=true 로 설정됨.
+  ※ API 프로젝트가 YouTube 감사(audit)를 통과하기 전이면 API 로 올린 영상은 비공개로 잠긴다 (공개/일부공개로 바꿀 수 없음) → docs/YOUTUBE_SETUP.md

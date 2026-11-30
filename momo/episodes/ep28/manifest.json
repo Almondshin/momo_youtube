@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep28",
-  "status": "planned",
+  "status": "assembled",
   "languages": [
     "en"
   ],
@@ -25,7 +25,7 @@
     "text": {
       "en": "COW"
     },
-    "text_pos": "bottom"
+    "text_pos": "top"
   },
   "bgm": null,
   "upload": {
@@ -64,12 +64,1104 @@
     "generation_ids": [
       "4e74f540-e20a-4e92-b3df-7a2a260e9555",
       "f1993cb9-a471-4c18-9916-596598e06344"
-    ]
+    ],
+    "selected_song": "f1993cb9-a471-4c18-9916-596598e06344",
+    "final_qa": "final-technical-review.json",
+    "thumbnail_layout": {
+      "source": "images/c01.png",
+      "text_center_fraction": [
+        0.755,
+        0.46
+      ],
+      "font": "NanumSquareRoundB",
+      "max_width": 470,
+      "glyph_height": 125,
+      "stroke": 0.11,
+      "resolution": [
+        1280,
+        720
+      ]
+    },
+    "agent_approval": "2026-11-30 agent QA for public upload; standing content delegation 2026-11-16",
+    "audio_verification": "music-review.json",
+    "shared_visuals": "Four approved ep06 source clips in both language editions; no new generation."
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {},
-    "vocals": "track"
+    "track": {
+      "status": "approved",
+      "job_id": "local:e0f9ea59d5f2",
+      "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_song_e0f9ea59.flac",
+      "attempts": 1,
+      "credits": 0,
+      "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked.",
+      "sha1": "e0f9ea59d5f223f7eccc672e660bdd63364b5abd",
+      "tool": "suno",
+      "source_file": "ep28_original.wav",
+      "note": "Suno Pro independent original take 2, agent selection 2026-11-30",
+      "duration": 76.49471,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:76d4645d2162",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-11-30T00:06Z",
+          "credits": 0
+        },
+        {
+          "job_id": "local:e0f9ea59d5f2",
+          "status": "approved",
+          "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_song_e0f9ea59.flac",
+          "credits": 0,
+          "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked."
+        }
+      ],
+      "analysis": {
+        "bpm": 101.3327,
+        "beat0": 0.4644,
+        "downbeat0": 1.6486,
+        "confidence": 1.521,
+        "downbeats": [
+          1.6486,
+          4.017,
+          6.3855,
+          8.7539,
+          11.1223,
+          13.4908,
+          15.8592,
+          18.2277,
+          20.5961,
+          22.9645,
+          25.333,
+          27.7014,
+          30.0698,
+          32.4383,
+          34.8067,
+          37.1751,
+          39.5436,
+          41.912,
+          44.2804,
+          46.6489,
+          49.0173,
+          51.3858,
+          53.7542,
+          56.1226,
+          58.4911,
+          60.8595,
+          63.2279,
+          65.5964,
+          67.9648,
+          70.3332,
+          72.7017,
+          75.0701
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            -11.6,
+            0.0,
+            0.0,
+            -46.4,
+            -58.0
+          ],
+          "trend_ms": -55.7
+        },
+        "source": "instrumental stem"
+      },
+      "lyrics_refine": {
+        "v": 1,
+        "vocals_sha1": "90d68ba9d581f78db788fb667d907712865f5636",
+        "moved": 19,
+        "loose": 13,
+        "flags": [
+          {
+            "kind": "phase",
+            "line": 3,
+            "t": 9.291,
+            "section": "Chorus",
+            "beat": 0.91,
+            "median": 1.5,
+            "beats": -0.59,
+            "text": "Come sing a little tune!"
+          },
+          {
+            "kind": "phase",
+            "line": 11,
+            "t": 28.247,
+            "section": "Chorus",
+            "beat": 0.92,
+            "median": 1.5,
+            "beats": -0.58,
+            "text": "Come sing a little tune!"
+          }
+        ]
+      },
+      "lyrics_sha1": "e0f9ea59d5f223f7eccc672e660bdd63364b5abd",
+      "edits": [
+        {
+          "from_sha1": "76d4645d216263ba0db6eb4db7e424a052413907",
+          "removed": [
+            [
+              72.7017,
+              79.807
+            ]
+          ]
+        }
+      ],
+      "end": 76.49471
+    },
+    "vocals": {
+      "status": "approved",
+      "job_id": "local:90d68ba9d581",
+      "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_song_vocals_90d68ba9.flac",
+      "attempts": 1,
+      "credits": 0,
+      "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked.",
+      "sha1": "90d68ba9d581f78db788fb667d907712865f5636",
+      "of": "e0f9ea59d5f223f7eccc672e660bdd63364b5abd",
+      "history": [
+        {
+          "job_id": "local:16fed840c633",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-11-30T00:06Z",
+          "credits": 0
+        },
+        {
+          "job_id": "local:90d68ba9d581",
+          "status": "approved",
+          "url": "https://github.com/Almondshin/momo_youtube/releases/download/media-ep28/ep28_song_vocals_90d68ba9.flac",
+          "credits": 0,
+          "reason": "Agent-selected original take; vocal stem, official lyric timings, listening and edited cadence checked."
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 101.3327,
+    "lyrics": [
+      {
+        "text": "Who says moo? Cow, cow, cow!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            2.391,
+            2.651,
+            2.401
+          ],
+          [
+            "says",
+            2.651,
+            3.025,
+            2.712
+          ],
+          [
+            "moo?",
+            3.025,
+            3.599,
+            3.091
+          ],
+          [
+            "Cow,",
+            3.648,
+            3.946,
+            3.665
+          ],
+          [
+            "cow,",
+            3.948,
+            4.272,
+            3.963
+          ],
+          [
+            "cow!",
+            4.277,
+            4.786,
+            4.287
+          ]
+        ]
+      },
+      {
+        "text": "Who says baa? Sheep, take a bow!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            4.9,
+            5.025,
+            4.802
+          ],
+          [
+            "says",
+            5.025,
+            5.389,
+            5.085
+          ],
+          [
+            "baa?",
+            5.389,
+            5.643,
+            5.483
+          ],
+          [
+            "Sheep,",
+            5.788,
+            6.038,
+            5.737
+          ],
+          [
+            "take",
+            6.038,
+            6.362,
+            6.04
+          ],
+          [
+            "a",
+            6.362,
+            6.634,
+            6.428
+          ],
+          [
+            "bow!",
+            6.661,
+            7.11,
+            6.7
+          ]
+        ]
+      },
+      {
+        "text": "Who says oink? Pig, peekaboo!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            7.275,
+            7.405,
+            7.2
+          ],
+          [
+            "says",
+            7.405,
+            7.807,
+            7.485
+          ],
+          [
+            "oink?",
+            7.809,
+            8.138,
+            7.887
+          ],
+          [
+            "Pig,",
+            8.138,
+            8.356,
+            8.221
+          ],
+          [
+            "peekaboo!",
+            8.427,
+            8.597,
+            8.439
+          ]
+        ]
+      },
+      {
+        "text": "Come sing a little tune!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Come",
+            9.291,
+            9.49,
+            9.34
+          ],
+          [
+            "sing",
+            9.49,
+            9.888,
+            9.541
+          ],
+          [
+            "a",
+            9.894,
+            10.144,
+            9.939
+          ],
+          [
+            "little",
+            10.403,
+            10.767,
+            10.189
+          ],
+          [
+            "tune!",
+            10.767,
+            11.386,
+            10.72
+          ]
+        ]
+      },
+      {
+        "text": "Cow in the meadow, swish that tail",
+        "section": "Verse",
+        "words": [
+          [
+            "Cow",
+            11.944,
+            12.276,
+            11.973
+          ],
+          [
+            "in",
+            12.593,
+            12.764,
+            12.305
+          ],
+          [
+            "the",
+            12.768,
+            12.818,
+            12.476
+          ],
+          [
+            "meadow,",
+            12.818,
+            13.002,
+            12.59
+          ],
+          [
+            "swish",
+            13.002,
+            13.398,
+            13.08
+          ],
+          [
+            "that",
+            13.466,
+            13.723,
+            13.476
+          ],
+          [
+            "tail",
+            13.755,
+            14.169,
+            13.733
+          ]
+        ]
+      },
+      {
+        "text": "Sheep in the sunshine, soft as a cloud",
+        "section": "Verse",
+        "words": [
+          [
+            "Sheep",
+            14.184,
+            14.559,
+            14.291
+          ],
+          [
+            "in",
+            14.643,
+            14.758,
+            14.666
+          ],
+          [
+            "the",
+            14.938,
+            15.026,
+            14.781
+          ],
+          [
+            "sunshine,",
+            15.147,
+            15.466,
+            14.869
+          ],
+          [
+            "soft",
+            15.466,
+            15.851,
+            15.449
+          ],
+          [
+            "as",
+            15.851,
+            15.971,
+            15.858
+          ],
+          [
+            "a",
+            15.985,
+            16.092,
+            15.978
+          ],
+          [
+            "cloud",
+            16.105,
+            16.524,
+            16.085
+          ]
+        ]
+      },
+      {
+        "text": "Pig by the barn door, wiggle that nose",
+        "section": "Verse",
+        "words": [
+          [
+            "Pig",
+            16.709,
+            17.0,
+            16.709
+          ],
+          [
+            "by",
+            17.038,
+            17.203,
+            17.0
+          ],
+          [
+            "the",
+            17.203,
+            17.332,
+            17.228
+          ],
+          [
+            "barn",
+            17.332,
+            17.544,
+            17.372
+          ],
+          [
+            "door,",
+            17.627,
+            17.916,
+            17.584
+          ],
+          [
+            "wiggle",
+            17.926,
+            18.215,
+            17.873
+          ],
+          [
+            "that",
+            18.215,
+            18.385,
+            18.258
+          ],
+          [
+            "nose",
+            18.385,
+            18.889,
+            18.537
+          ]
+        ]
+      },
+      {
+        "text": "Tap your toes, here we go!",
+        "section": "Verse",
+        "words": [
+          [
+            "Tap",
+            19.053,
+            19.353,
+            19.065
+          ],
+          [
+            "your",
+            19.353,
+            19.619,
+            19.418
+          ],
+          [
+            "toes,",
+            19.677,
+            20.146,
+            19.684
+          ],
+          [
+            "here",
+            20.146,
+            20.463,
+            20.255
+          ],
+          [
+            "we",
+            20.6,
+            20.869,
+            20.572
+          ],
+          [
+            "go!",
+            20.869,
+            21.498,
+            20.86
+          ]
+        ]
+      },
+      {
+        "text": "Who says moo? Cow, cow, cow!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            21.498,
+            21.608,
+            21.443
+          ],
+          [
+            "says",
+            21.608,
+            21.982,
+            21.656
+          ],
+          [
+            "moo?",
+            21.982,
+            22.56,
+            22.037
+          ],
+          [
+            "Cow,",
+            22.62,
+            22.928,
+            22.615
+          ],
+          [
+            "cow,",
+            22.94,
+            23.244,
+            22.923
+          ],
+          [
+            "cow!",
+            23.244,
+            23.768,
+            23.248
+          ]
+        ]
+      },
+      {
+        "text": "Who says baa? Sheep, take a bow!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            23.862,
+            23.982,
+            23.777
+          ],
+          [
+            "says",
+            23.982,
+            24.386,
+            24.054
+          ],
+          [
+            "baa?",
+            24.456,
+            24.713,
+            24.458
+          ],
+          [
+            "Sheep,",
+            24.76,
+            24.97,
+            24.715
+          ],
+          [
+            "take",
+            24.97,
+            25.314,
+            25.016
+          ],
+          [
+            "a",
+            25.314,
+            25.587,
+            25.405
+          ],
+          [
+            "bow!",
+            25.608,
+            26.132,
+            25.678
+          ]
+        ]
+      },
+      {
+        "text": "Who says oink? Pig, peekaboo!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            26.227,
+            26.357,
+            26.173
+          ],
+          [
+            "says",
+            26.357,
+            26.766,
+            26.451
+          ],
+          [
+            "oink?",
+            26.811,
+            27.075,
+            26.86
+          ],
+          [
+            "Pig,",
+            27.075,
+            27.306,
+            27.184
+          ],
+          [
+            "peekaboo!",
+            27.384,
+            27.549,
+            27.415
+          ]
+        ]
+      },
+      {
+        "text": "Come sing a little tune!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Come",
+            28.247,
+            28.455,
+            28.308
+          ],
+          [
+            "sing",
+            28.457,
+            28.856,
+            28.516
+          ],
+          [
+            "a",
+            28.856,
+            29.059,
+            28.954
+          ],
+          [
+            "little",
+            29.21,
+            29.639,
+            29.157
+          ],
+          [
+            "tune!",
+            29.639,
+            30.368,
+            29.695
+          ]
+        ]
+      },
+      {
+        "text": "Cow goes moo, hello to you",
+        "section": "Bridge",
+        "words": [
+          [
+            "Cow",
+            30.931,
+            31.484,
+            30.951
+          ],
+          [
+            "goes",
+            31.495,
+            31.994,
+            31.504
+          ],
+          [
+            "moo,",
+            31.994,
+            32.867,
+            32.015
+          ],
+          [
+            "hello",
+            32.867,
+            33.763,
+            32.954
+          ],
+          [
+            "to",
+            33.87,
+            34.476,
+            33.85
+          ],
+          [
+            "you",
+            34.543,
+            35.117,
+            34.456
+          ]
+        ]
+      },
+      {
+        "text": "Sheep goes baa, hello to you",
+        "section": "Bridge",
+        "words": [
+          [
+            "Sheep",
+            35.446,
+            36.084,
+            35.588
+          ],
+          [
+            "goes",
+            36.229,
+            36.808,
+            36.226
+          ],
+          [
+            "baa,",
+            36.808,
+            37.62,
+            36.859
+          ],
+          [
+            "hello",
+            37.671,
+            38.629,
+            37.671
+          ],
+          [
+            "to",
+            38.629,
+            39.17,
+            38.641
+          ],
+          [
+            "you",
+            39.17,
+            39.756,
+            39.182
+          ]
+        ]
+      },
+      {
+        "text": "Pig goes oink, hello to you",
+        "section": "Bridge",
+        "words": [
+          [
+            "Pig",
+            40.39,
+            40.947,
+            40.474
+          ],
+          [
+            "goes",
+            40.993,
+            41.607,
+            41.031
+          ],
+          [
+            "oink,",
+            41.607,
+            42.353,
+            41.652
+          ],
+          [
+            "hello",
+            42.415,
+            43.348,
+            42.398
+          ],
+          [
+            "to",
+            43.348,
+            43.878,
+            43.367
+          ],
+          [
+            "you",
+            44.022,
+            44.77,
+            43.897
+          ]
+        ]
+      },
+      {
+        "text": "Wave hello, one, two!",
+        "section": "Bridge",
+        "words": [
+          [
+            "Wave",
+            45.114,
+            45.894,
+            45.211
+          ],
+          [
+            "hello,",
+            45.977,
+            47.484,
+            45.991
+          ],
+          [
+            "one,",
+            47.484,
+            48.624,
+            47.53
+          ],
+          [
+            "two!",
+            48.646,
+            49.085,
+            48.67
+          ]
+        ]
+      },
+      {
+        "text": "Who says moo? Cow, cow, cow!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Who",
+            49.803,
+            50.048,
+            49.779
+          ],
+          [
+            "says",
+            50.048,
+            50.374,
+            50.123
+          ],
+          [
+            "moo?",
+            50.397,
+            50.984,
+            50.449
+          ],
+          [
+            "Cow,",
+            51.026,
+            51.325,
+            51.036
+          ],
+          [
+            "cow,",
+            51.35,
+            51.644,
+            51.335
+          ],
+          [
+            "cow!",
+            51.644,
+            52.198,
+            51.655
+          ]
+        ]
+      },
+      {
+        "text": "Who says baa? Sheep, take a bow!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Who",
+            52.273,
+            52.497,
+            52.231
+          ],
+          [
+            "says",
+            52.552,
+            52.866,
+            52.455
+          ],
+          [
+            "baa?",
+            52.866,
+            53.145,
+            52.859
+          ],
+          [
+            "Sheep,",
+            53.196,
+            53.425,
+            53.138
+          ],
+          [
+            "take",
+            53.425,
+            53.67,
+            53.485
+          ],
+          [
+            "a",
+            53.67,
+            53.91,
+            53.805
+          ],
+          [
+            "bow!",
+            54.044,
+            54.538,
+            54.045
+          ]
+        ]
+      },
+      {
+        "text": "Who says oink? Pig, peekaboo!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Who",
+            54.652,
+            54.926,
+            54.58
+          ],
+          [
+            "says",
+            54.937,
+            55.206,
+            54.854
+          ],
+          [
+            "oink?",
+            55.206,
+            55.496,
+            55.272
+          ],
+          [
+            "Pig,",
+            55.496,
+            55.719,
+            55.587
+          ],
+          [
+            "peekaboo!",
+            55.78,
+            56.254,
+            55.81
+          ]
+        ]
+      },
+      {
+        "text": "Come sing a little tune!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Come",
+            56.713,
+            56.867,
+            56.717
+          ],
+          [
+            "sing",
+            56.867,
+            57.237,
+            56.921
+          ],
+          [
+            "a",
+            57.237,
+            57.475,
+            57.323
+          ],
+          [
+            "little",
+            57.785,
+            58.214,
+            57.561
+          ],
+          [
+            "tune!",
+            58.214,
+            58.753,
+            58.1
+          ]
+        ]
+      },
+      {
+        "text": "Cow, goodnight",
+        "section": "Outro",
+        "words": [
+          [
+            "Cow,",
+            59.232,
+            60.081,
+            59.345
+          ],
+          [
+            "goodnight",
+            60.15,
+            60.724,
+            60.194
+          ]
+        ]
+      },
+      {
+        "text": "Sheep, sleep tight",
+        "section": "Outro",
+        "words": [
+          [
+            "Sheep,",
+            61.467,
+            62.317,
+            61.58
+          ],
+          [
+            "sleep",
+            62.35,
+            62.794,
+            62.43
+          ],
+          [
+            "tight",
+            62.874,
+            63.153,
+            62.874
+          ]
+        ]
+      },
+      {
+        "text": "Pig, bye-bye",
+        "section": "Outro",
+        "words": [
+          [
+            "Pig,",
+            63.946,
+            64.792,
+            64.076
+          ],
+          [
+            "bye-bye",
+            64.929,
+            66.042,
+            64.922
+          ]
+        ]
+      },
+      {
+        "text": "Wave goodbye!",
+        "section": "Outro",
+        "words": [
+          [
+            "Wave",
+            66.296,
+            68.296,
+            66.387
+          ],
+          [
+            "goodbye!",
+            68.825,
+            69.973,
+            68.681
+          ]
+        ]
+      }
+    ],
+    "refs_urls": {}
   },
   "cuts": [
     {
@@ -132,18 +1224,55 @@
         "en": "COW"
       },
       "lipsync": false,
-      "fill": "fit",
+      "fill": "hold",
       "source_episode": "ep06",
       "source_cut": "c06",
       "text_pos": "bottom",
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 0.0,
+      "source_generation_cut": "c01",
+      "notes": "Who says moo? Cow, cow, cow!"
+    },
+    {
+      "id": "c05",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.39
+      },
+      "cut_at": 2.4,
+      "source_generation_cut": "c01",
+      "notes": "Who says moo? Cow, cow, cow!"
     },
     {
       "id": "c02",
-      "scene": 2,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
@@ -194,7 +1323,7 @@
           "source_cut": "c08"
         }
       },
-      "fill": "fit",
+      "fill": "hold",
       "narration": {
         "en": ""
       },
@@ -208,11 +1337,14 @@
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 4.8,
+      "source_generation_cut": "c02",
+      "notes": "Who says baa? Sheep, take a bow!"
     },
     {
       "id": "c03",
-      "scene": 3,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
@@ -270,18 +1402,21 @@
         "en": "PIG"
       },
       "lipsync": false,
-      "fill": "fit",
+      "fill": "hold",
       "source_episode": "ep06",
       "source_cut": "c13",
       "text_pos": "bottom",
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 7.175,
+      "source_generation_cut": "c03",
+      "notes": "Who says oink? Pig, peekaboo!"
     },
     {
       "id": "c04",
-      "scene": 4,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
@@ -339,14 +1474,901 @@
         "en": ""
       },
       "lipsync": false,
-      "fill": "fit",
+      "fill": "hold",
       "source_episode": "ep06",
       "source_cut": "c20",
       "text_pos": "bottom",
       "text_color": "white",
       "text_at": 0,
       "transition": "cut",
-      "inset": 0
+      "inset": 0,
+      "cut_at": 9.191,
+      "source_generation_cut": "c04",
+      "notes": "Come sing a little tune!"
+    },
+    {
+      "id": "c06",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.75
+      },
+      "cut_at": 11.844,
+      "source_generation_cut": "c01",
+      "notes": "Cow in the meadow, swish that tail"
+    },
+    {
+      "id": "c07",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "SHEEP"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.39
+      },
+      "cut_at": 14.084,
+      "source_generation_cut": "c02",
+      "notes": "Sheep in the sunshine, soft as a cloud"
+    },
+    {
+      "id": "c08",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PIG"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.39
+      },
+      "cut_at": 16.609,
+      "source_generation_cut": "c03",
+      "notes": "Pig by the barn door, wiggle that nose"
+    },
+    {
+      "id": "c09",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.39
+      },
+      "cut_at": 18.953,
+      "source_generation_cut": "c04",
+      "notes": "Tap your toes, here we go!"
+    },
+    {
+      "id": "c10",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c01",
+        "at": 1.06
+      },
+      "cut_at": 21.398,
+      "source_generation_cut": "c01",
+      "notes": "Who says moo? Cow, cow, cow!"
+    },
+    {
+      "id": "c11",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "SHEEP"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.75
+      },
+      "cut_at": 23.762,
+      "source_generation_cut": "c02",
+      "notes": "Who says baa? Sheep, take a bow!"
+    },
+    {
+      "id": "c12",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PIG"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.75
+      },
+      "cut_at": 26.127,
+      "source_generation_cut": "c03",
+      "notes": "Who says oink? Pig, peekaboo!"
+    },
+    {
+      "id": "c13",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.75
+      },
+      "cut_at": 28.147,
+      "source_generation_cut": "c04",
+      "notes": "Come sing a little tune!"
+    },
+    {
+      "id": "c14",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.02
+      },
+      "cut_at": 30.831,
+      "source_generation_cut": "c01",
+      "notes": "Cow goes moo, hello to you"
+    },
+    {
+      "id": "c15",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.39
+      },
+      "cut_at": 33.0885,
+      "source_generation_cut": "c01",
+      "notes": "Cow goes moo, hello to you"
+    },
+    {
+      "id": "c16",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "SHEEP"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c02",
+        "at": 1.06
+      },
+      "cut_at": 35.346,
+      "source_generation_cut": "c02",
+      "notes": "Sheep goes baa, hello to you"
+    },
+    {
+      "id": "c17",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "SHEEP"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.02
+      },
+      "cut_at": 37.818,
+      "source_generation_cut": "c02",
+      "notes": "Sheep goes baa, hello to you"
+    },
+    {
+      "id": "c18",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PIG"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c03",
+        "at": 1.06
+      },
+      "cut_at": 40.29,
+      "source_generation_cut": "c03",
+      "notes": "Pig goes oink, hello to you"
+    },
+    {
+      "id": "c19",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PIG"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.02
+      },
+      "cut_at": 42.652,
+      "source_generation_cut": "c03",
+      "notes": "Pig goes oink, hello to you"
+    },
+    {
+      "id": "c20",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c04",
+        "at": 1.06
+      },
+      "cut_at": 45.014,
+      "source_generation_cut": "c04",
+      "notes": "Wave hello, one, two!"
+    },
+    {
+      "id": "c21",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.75
+      },
+      "cut_at": 47.3585,
+      "source_generation_cut": "c01",
+      "notes": "Wave hello, one, two!"
+    },
+    {
+      "id": "c22",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c01",
+        "at": 1.06
+      },
+      "cut_at": 49.703,
+      "source_generation_cut": "c01",
+      "notes": "Who says moo? Cow, cow, cow!"
+    },
+    {
+      "id": "c23",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "SHEEP"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.39
+      },
+      "cut_at": 52.173,
+      "source_generation_cut": "c02",
+      "notes": "Who says baa? Sheep, take a bow!"
+    },
+    {
+      "id": "c24",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PIG"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.39
+      },
+      "cut_at": 54.552,
+      "source_generation_cut": "c03",
+      "notes": "Who says oink? Pig, peekaboo!"
+    },
+    {
+      "id": "c25",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.02
+      },
+      "cut_at": 56.613,
+      "source_generation_cut": "c04",
+      "notes": "Come sing a little tune!"
+    },
+    {
+      "id": "c26",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "COW"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.02
+      },
+      "cut_at": 59.132,
+      "source_generation_cut": "c01",
+      "notes": "Cow, goodnight"
+    },
+    {
+      "id": "c27",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one fluffy round white baby lamb with soft curly wool, a cream-colored face, small floppy ears and friendly big eyes, standing on the right half of the frame on the soft green grass lawn with visible grass blades and a few small white daisies with yellow centers, the white wooden fence and the red barn of the sunny farmyard softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the lamb stays in place and keeps the same look; tiny sparkles twinkle on its fluffy wool, the daisies sway gently in the breeze, its small ears give a little flick",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "fill": "hold",
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "SHEEP"
+      },
+      "lipsync": false,
+      "source_episode": "ep06",
+      "source_cut": "c08",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.75
+      },
+      "cut_at": 61.367,
+      "source_generation_cut": "c02",
+      "notes": "Sheep, sleep tight"
+    },
+    {
+      "id": "c28",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PIG"
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.014,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.75
+      },
+      "cut_at": 63.846,
+      "source_generation_cut": "c03",
+      "notes": "Pig, bye-bye"
+    },
+    {
+      "id": "c29",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "momo": false,
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.39
+      },
+      "cut_at": 66.196,
+      "source_generation_cut": "c04",
+      "notes": "Wave goodbye!"
+    },
+    {
+      "id": "c30",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round pink baby piglet with a little curly tail, a round snout, small pointy ears and friendly big eyes, standing on the left half of the frame on clean golden straw in front of the big open red barn door of the sunny farmyard, no other animals",
+      "momo": false,
+      "motion": "the piglet stays in place and keeps the same look; its curly tail wiggles, soft sparkles twinkle around it and a few bits of golden straw drift gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c13",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.055,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.527
+      },
+      "cut_at": 69.6289,
+      "source_generation_cut": "c03",
+      "notes": "Wave goodbye!"
+    },
+    {
+      "id": "c31",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round baby cow with a soft white coat and big black spots, a pink nose, tiny rounded horns, friendly big eyes and a gentle smile, standing on the left half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "momo": false,
+      "motion": "the cow stays in place and keeps the same look; its tail swishes gently and its ears give a small flick, two little butterflies flutter past, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "lipsync": false,
+      "fill": "hold",
+      "source_episode": "ep06",
+      "source_cut": "c06",
+      "text_pos": "bottom",
+      "text_color": "white",
+      "text_at": 0,
+      "transition": "cut",
+      "inset": 0.038,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.39
+      },
+      "cut_at": 73.0618,
+      "source_generation_cut": "c01",
+      "notes": "Wave goodbye!"
     }
   ]
 }
