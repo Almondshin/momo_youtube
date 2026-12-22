@@ -1,0 +1,7 @@
+{
+  "id": "3a9e7e54-9703-4a78-925e-32a3dfc26f36",
+  "audio_id": "2f568dac-59ee-4a6d-b337-12df8d5ba805",
+  "status": "complete",
+  "created_at": "2026-12-22T03:27:19Z",
+  "answer": "The track sounds suitable for ages 2–4: a light, clear female lead sits comfortably above soft backing, and “book” is clearly pronounced and repeated in an easy-to-follow hook. Phrasing leaves natural little pauses. Vocals start around 0:02 and end around 1:12; an instrumental tail follows, fading into a gentle, resolved closing cadence rather than cutting off. No material suitability defect stood out.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":2,\"last_vocal_s\":72}\n```"
+}

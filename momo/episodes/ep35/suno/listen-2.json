@@ -1,0 +1,7 @@
+{
+  "id": "ca33540b-d0b7-402c-be4e-a395d3ed1424",
+  "audio_id": "a83dfffa-7db7-4df3-883c-c0cf014acbae",
+  "status": "complete",
+  "created_at": "2026-12-22T03:27:07Z",
+  "answer": "The track sounds well suited to ages 2–4: a light, clear female-presenting lead sings the target noun distinctly, with crisp pronunciation and a strongly repeated hook. The playful backing stays behind the vocal, and there are no notable gaps. Music begins at 0:00; the first vocal arrives at about 0:09. The last vocal is around 1:15, followed by a short instrumental tail; it resolves gently rather than cutting off, though the ending is described as a fade rather than a clearly articulated final cadence. No material defect is apparent.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":8,\"major_defect\":false,\"intro_s\":9,\"last_vocal_s\":75}\n```"
+}

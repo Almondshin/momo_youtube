@@ -1,0 +1,13 @@
+{
+  "id": "d99672c9-d53a-44d2-b252-05580941d9fe",
+  "selected_take": 1,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/d99672c9-d53a-44d2-b252-05580941d9fe",
+  "credits_remaining_before": 10
+}

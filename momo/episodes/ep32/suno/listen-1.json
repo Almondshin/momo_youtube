@@ -1,0 +1,7 @@
+{
+  "id": "bf36b52e-b06f-4031-baa1-46e3f60ce6c8",
+  "audio_id": "06839d57-be66-4e7c-9ec1-3116e086947d",
+  "status": "complete",
+  "created_at": "2026-12-22T03:26:42Z",
+  "answer": "The track sounds suitable for ages 2–4: a light, clear, female-sounding lead stays audible over supportive backing, and the words about a boat, plane, water, chimney, wings, and sky are clearly articulated. The hook repeats, with no notable awkward gaps. It ends with “Home we go,” then a brief instrumental tail; the closing cadence resolves gently rather than cutting off. The vocal onset and final vocal time are not precisely established here, so those JSON values are null.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":8,\"ending_10\":9,\"major_defect\":false,\"intro_s\":null,\"last_vocal_s\":null}\n```"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "0ca1d329-383a-461f-b22f-250470e78264",
+  "selected_take": 1,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/0ca1d329-383a-461f-b22f-250470e78264",
+  "credits_remaining_before": 9
+}

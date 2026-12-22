@@ -1,0 +1,7 @@
+{
+  "id": "90a8a26b-799c-4599-83b5-0d04fdb448a9",
+  "audio_id": "bc8c369f-e506-4d5a-9820-341f886fdc48",
+  "status": "complete",
+  "created_at": "2026-12-22T03:26:26Z",
+  "answer": "The track seems suitable for ages 2–4: it has a light, clear female lead, and “딸기” (strawberry) and “포도” (grape) are easy to pick out in the repeated “톡톡” hook. The backing stays gentle under the voice, with short pauses that leave room to follow along. The intro is about 2 seconds; the last vocal is around 1:14, then a brief instrumental tail fades through a soft closing cadence rather than cutting off. No material defect is apparent.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":2.0,\"last_vocal_s\":72.933}\n```"
+}

@@ -1,0 +1,583 @@
+[
+  {
+    "text": "Hello, strawberry!",
+    "section": "Chorus",
+    "words": [
+      [
+        "Hello,",
+        2.395,
+        2.932
+      ],
+      [
+        "strawberry!",
+        3.213,
+        4.62
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hello, grapes!",
+    "section": "Chorus",
+    "words": [
+      [
+        "Hello,",
+        4.884,
+        5.481
+      ],
+      [
+        "grapes!",
+        5.72,
+        6.279
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A little wave for you",
+    "section": "Chorus",
+    "words": [
+      [
+        "A",
+        7.331,
+        7.411
+      ],
+      [
+        "little",
+        7.545,
+        7.973
+      ],
+      [
+        "wave",
+        7.973,
+        8.539
+      ],
+      [
+        "for",
+        8.746,
+        9.012
+      ],
+      [
+        "you",
+        9.127,
+        9.367
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A little wave for me",
+    "section": "Chorus",
+    "words": [
+      [
+        "A",
+        9.805,
+        9.885
+      ],
+      [
+        "little",
+        10,
+        10.374
+      ],
+      [
+        "wave",
+        10.374,
+        10.95
+      ],
+      [
+        "for",
+        11.147,
+        11.405
+      ],
+      [
+        "me",
+        11.545,
+        11.742
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Strawberry, red and bright",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Strawberry,",
+        13.94,
+        14.827
+      ],
+      [
+        "red",
+        14.827,
+        15.12
+      ],
+      [
+        "and",
+        15.126,
+        15.268
+      ],
+      [
+        "bright",
+        15.268,
+        15.748
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Little seeds in the light",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Little",
+        16.364,
+        16.67
+      ],
+      [
+        "seeds",
+        16.67,
+        17.36
+      ],
+      [
+        "in",
+        17.378,
+        17.505
+      ],
+      [
+        "the",
+        17.505,
+        17.685
+      ],
+      [
+        "light",
+        17.685,
+        18.085
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Point down low",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Point",
+        19.109,
+        19.509
+      ],
+      [
+        "down",
+        19.528,
+        20.062
+      ],
+      [
+        "low",
+        20.062,
+        20.448
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Now wave hello",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Now",
+        20.923,
+        21.253
+      ],
+      [
+        "wave",
+        21.543,
+        22.051
+      ],
+      [
+        "hello",
+        22.105,
+        22.687
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hello, strawberry!",
+    "section": "Chorus",
+    "words": [
+      [
+        "Hello,",
+        23.087,
+        23.659
+      ],
+      [
+        "strawberry!",
+        23.905,
+        25.313
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hello, grapes!",
+    "section": "Chorus",
+    "words": [
+      [
+        "Hello,",
+        25.559,
+        26.183
+      ],
+      [
+        "grapes!",
+        26.183,
+        26.833
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A little wave for you",
+    "section": "Chorus",
+    "words": [
+      [
+        "A",
+        28.016,
+        28.096
+      ],
+      [
+        "little",
+        28.229,
+        28.656
+      ],
+      [
+        "wave",
+        28.656,
+        29.254
+      ],
+      [
+        "for",
+        29.408,
+        29.744
+      ],
+      [
+        "you",
+        29.756,
+        30.042
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A little wave for me",
+    "section": "Chorus",
+    "words": [
+      [
+        "A",
+        30.498,
+        30.578
+      ],
+      [
+        "little",
+        30.696,
+        31.055
+      ],
+      [
+        "wave",
+        31.055,
+        31.674
+      ],
+      [
+        "for",
+        31.827,
+        32.193
+      ],
+      [
+        "me",
+        32.24,
+        32.445
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Grapes in a bunch",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Grapes",
+        34.918,
+        35.573
+      ],
+      [
+        "in",
+        35.583,
+        35.743
+      ],
+      [
+        "a",
+        35.772,
+        35.903
+      ],
+      [
+        "bunch",
+        36.025,
+        36.389
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Purple in the sun",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Purple",
+        37.233,
+        37.713
+      ],
+      [
+        "in",
+        38.027,
+        38.198
+      ],
+      [
+        "the",
+        38.198,
+        38.29
+      ],
+      [
+        "sun",
+        38.29,
+        38.64
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Make a circle with your hands",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Make",
+        39.247,
+        39.574
+      ],
+      [
+        "a",
+        39.609,
+        39.768
+      ],
+      [
+        "circle",
+        39.782,
+        40.406
+      ],
+      [
+        "with",
+        40.496,
+        40.669
+      ],
+      [
+        "your",
+        40.669,
+        40.818
+      ],
+      [
+        "hands",
+        40.818,
+        41.254
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Here comes another one",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Here",
+        41.451,
+        41.747
+      ],
+      [
+        "comes",
+        41.747,
+        42.244
+      ],
+      [
+        "another",
+        42.244,
+        43.025
+      ],
+      [
+        "one",
+        43.247,
+        43.487
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hello, strawberry!",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Hello,",
+        43.891,
+        44.503
+      ],
+      [
+        "strawberry!",
+        44.622,
+        46.039
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hello, grapes!",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Hello,",
+        46.298,
+        46.909
+      ],
+      [
+        "grapes!",
+        46.909,
+        47.544
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A little wave for you",
+    "section": "Final chorus",
+    "words": [
+      [
+        "A",
+        48.759,
+        48.839
+      ],
+      [
+        "little",
+        49.028,
+        49.389
+      ],
+      [
+        "wave",
+        49.389,
+        50.113
+      ],
+      [
+        "for",
+        50.214,
+        50.555
+      ],
+      [
+        "you",
+        50.555,
+        50.859
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A little wave for me",
+    "section": "Final chorus",
+    "words": [
+      [
+        "A",
+        51.237,
+        51.317
+      ],
+      [
+        "little",
+        51.476,
+        51.842
+      ],
+      [
+        "wave",
+        51.842,
+        52.559
+      ],
+      [
+        "for",
+        52.634,
+        53.026
+      ],
+      [
+        "me",
+        53.056,
+        53.38
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Strawberry, goodbye",
+    "section": "Outro",
+    "words": [
+      [
+        "Strawberry,",
+        55.665,
+        57.645
+      ],
+      [
+        "goodbye",
+        57.911,
+        58.534
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Grapes, goodbye",
+    "section": "Outro",
+    "words": [
+      [
+        "Grapes,",
+        60.65,
+        61.391
+      ],
+      [
+        "goodbye",
+        62.789,
+        63.593
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave your hands up high",
+    "section": "Outro",
+    "words": [
+      [
+        "Wave",
+        64.602,
+        65.174
+      ],
+      [
+        "your",
+        65.2,
+        65.516
+      ],
+      [
+        "hands",
+        65.516,
+        66.207
+      ],
+      [
+        "up",
+        66.207,
+        66.419
+      ],
+      [
+        "high",
+        66.419,
+        66.739
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

@@ -1,0 +1,888 @@
+{
+  "audio_id": "18a858bd-0992-45ac-84e1-a9223c043426",
+  "status": "complete",
+  "words": [
+    {
+      "word": "비",
+      "start_s": 2.447,
+      "end_s": 2.527,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "누",
+      "start_s": 2.748,
+      "end_s": 3.2,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 3.201,
+      "end_s": 3.409,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 3.535,
+      "end_s": 3.615,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 3.936,
+      "end_s": 4.283,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n거",
+      "start_s": 4.495,
+      "end_s": 4.72,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "품",
+      "start_s": 4.734,
+      "end_s": 5.28,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "아",
+      "start_s": 5.296,
+      "end_s": 5.543,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 5.598,
+      "end_s": 6,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 6.012,
+      "end_s": 6.319,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n보",
+      "start_s": 6.597,
+      "end_s": 6.8,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 6.861,
+      "end_s": 7.04,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "보",
+      "start_s": 7.068,
+      "end_s": 7.28,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 7.339,
+      "end_s": 7.6,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 동",
+      "start_s": 7.626,
+      "end_s": 7.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 7.87,
+      "end_s": 8.08,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "동",
+      "start_s": 8.097,
+      "end_s": 8.32,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 8.36,
+      "end_s": 8.588,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n우리",
+      "start_s": 8.71,
+      "end_s": 9.098,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 손",
+      "start_s": 9.098,
+      "end_s": 9.36,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 9.388,
+      "end_s": 9.468,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 9.695,
+      "end_s": 9.775,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n비",
+      "start_s": 10.702,
+      "end_s": 10.782,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "누",
+      "start_s": 11.006,
+      "end_s": 11.44,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "를",
+      "start_s": 11.463,
+      "end_s": 11.693,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 손",
+      "start_s": 11.751,
+      "end_s": 12.233,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "에",
+      "start_s": 12.233,
+      "end_s": 12.504,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n살",
+      "start_s": 12.714,
+      "end_s": 13.017,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "살",
+      "start_s": 13.017,
+      "end_s": 13.235,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 문",
+      "start_s": 13.335,
+      "end_s": 13.415,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "질",
+      "start_s": 13.525,
+      "end_s": 13.807,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "러",
+      "start_s": 13.807,
+      "end_s": 14.024,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n손",
+      "start_s": 14.776,
+      "end_s": 15.12,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "바",
+      "start_s": 15.141,
+      "end_s": 15.36,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "닥",
+      "start_s": 15.389,
+      "end_s": 15.6,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "도",
+      "start_s": 15.613,
+      "end_s": 15.76,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 쓱쓱\n살",
+      "start_s": 15.84,
+      "end_s": 15.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "살",
+      "start_s": 15.84,
+      "end_s": 15.891,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 문",
+      "start_s": 15.891,
+      "end_s": 16.295,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "질",
+      "start_s": 16.295,
+      "end_s": 16.381,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "러",
+      "start_s": 16.381,
+      "end_s": 16.679,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n손",
+      "start_s": 16.826,
+      "end_s": 17.12,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "바",
+      "start_s": 17.156,
+      "end_s": 17.76,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "닥",
+      "start_s": 17.84,
+      "end_s": 17.912,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "도",
+      "start_s": 17.912,
+      "end_s": 17.912,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 쓱쓱\n손",
+      "start_s": 17.912,
+      "end_s": 17.969,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "등",
+      "start_s": 17.969,
+      "end_s": 18.379,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "에",
+      "start_s": 18.379,
+      "end_s": 18.464,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "도",
+      "start_s": 18.464,
+      "end_s": 18.763,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 쓱쓱\n\n비",
+      "start_s": 27.272,
+      "end_s": 27.512,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "누",
+      "start_s": 27.556,
+      "end_s": 28.005,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 28.005,
+      "end_s": 28.198,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 28.355,
+      "end_s": 28.435,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 28.837,
+      "end_s": 29.086,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n거",
+      "start_s": 29.323,
+      "end_s": 29.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "품",
+      "start_s": 29.616,
+      "end_s": 30.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "아",
+      "start_s": 30.108,
+      "end_s": 30.356,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 30.424,
+      "end_s": 30.813,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 30.833,
+      "end_s": 31.125,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n보",
+      "start_s": 31.414,
+      "end_s": 31.613,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 31.679,
+      "end_s": 31.933,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "보",
+      "start_s": 31.938,
+      "end_s": 32.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 32.225,
+      "end_s": 32.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 동",
+      "start_s": 32.435,
+      "end_s": 32.654,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 32.686,
+      "end_s": 32.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "동",
+      "start_s": 32.976,
+      "end_s": 33.214,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 33.242,
+      "end_s": 33.454,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n우리",
+      "start_s": 33.53,
+      "end_s": 33.91,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 손",
+      "start_s": 33.91,
+      "end_s": 34.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 34.255,
+      "end_s": 34.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 34.53,
+      "end_s": 34.61,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n거",
+      "start_s": 35.578,
+      "end_s": 35.959,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "품",
+      "start_s": 36.036,
+      "end_s": 36.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이",
+      "start_s": 36.305,
+      "end_s": 36.507,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 톡",
+      "start_s": 36.588,
+      "end_s": 36.919,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "톡",
+      "start_s": 37.065,
+      "end_s": 37.325,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n거",
+      "start_s": 37.657,
+      "end_s": 38.014,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "품",
+      "start_s": 38.057,
+      "end_s": 38.137,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이",
+      "start_s": 38.382,
+      "end_s": 38.611,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 몽",
+      "start_s": 38.691,
+      "end_s": 39.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 39.087,
+      "end_s": 39.458,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n물",
+      "start_s": 39.655,
+      "end_s": 39.896,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "로",
+      "start_s": 39.896,
+      "end_s": 40.126,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 씻",
+      "start_s": 40.141,
+      "end_s": 40.359,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "어",
+      "start_s": 40.359,
+      "end_s": 40.71,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "요",
+      "start_s": 40.71,
+      "end_s": 40.917,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n손",
+      "start_s": 41.72,
+      "end_s": 42.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "을",
+      "start_s": 42.246,
+      "end_s": 42.259,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 활",
+      "start_s": 42.259,
+      "end_s": 42.474,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "짝",
+      "start_s": 42.474,
+      "end_s": 42.77,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 펴",
+      "start_s": 42.77,
+      "end_s": 42.893,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n비",
+      "start_s": 45.908,
+      "end_s": 45.988,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "누",
+      "start_s": 46.195,
+      "end_s": 46.639,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 46.639,
+      "end_s": 46.839,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 46.988,
+      "end_s": 47.068,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 47.399,
+      "end_s": 47.722,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n거",
+      "start_s": 47.958,
+      "end_s": 48.174,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "품",
+      "start_s": 48.187,
+      "end_s": 48.733,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "아",
+      "start_s": 48.744,
+      "end_s": 48.954,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 49.057,
+      "end_s": 49.453,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 49.473,
+      "end_s": 49.761,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n보",
+      "start_s": 50.054,
+      "end_s": 50.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 50.316,
+      "end_s": 50.574,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "보",
+      "start_s": 50.579,
+      "end_s": 50.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 50.864,
+      "end_s": 51.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 동",
+      "start_s": 51.053,
+      "end_s": 51.073,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 51.073,
+      "end_s": 51.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "동",
+      "start_s": 51.627,
+      "end_s": 51.854,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "글",
+      "start_s": 51.878,
+      "end_s": 52.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n우리",
+      "start_s": 52.161,
+      "end_s": 52.561,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 손",
+      "start_s": 52.561,
+      "end_s": 52.894,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 52.899,
+      "end_s": 53.134,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 53.149,
+      "end_s": 53.229,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n비",
+      "start_s": 62.456,
+      "end_s": 62.536,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "누",
+      "start_s": 62.739,
+      "end_s": 63.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 63.141,
+      "end_s": 63.397,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 잘",
+      "start_s": 63.478,
+      "end_s": 63.931,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 가",
+      "start_s": 63.931,
+      "end_s": 64.233,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n거",
+      "start_s": 66.592,
+      "end_s": 66.813,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "품",
+      "start_s": 66.816,
+      "end_s": 67.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "아",
+      "start_s": 67.323,
+      "end_s": 67.613,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 잘",
+      "start_s": 67.632,
+      "end_s": 68.082,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 가",
+      "start_s": 68.082,
+      "end_s": 68.384,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n반짝",
+      "start_s": 70.793,
+      "end_s": 70.953,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이는",
+      "start_s": 72.832,
+      "end_s": 74.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 손\n\n",
+      "start_s": 74.806,
+      "end_s": 75.333,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}

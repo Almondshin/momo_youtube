@@ -1,0 +1,13 @@
+{
+  "id": "18a858bd-0992-45ac-84e1-a9223c043426",
+  "selected_take": 1,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/18a858bd-0992-45ac-84e1-a9223c043426",
+  "credits_remaining_before": 16
+}

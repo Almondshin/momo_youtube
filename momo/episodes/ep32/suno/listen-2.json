@@ -1,0 +1,7 @@
+{
+  "id": "5dafaa1d-3363-441c-b383-0e369df13dd1",
+  "audio_id": "a4a8cb23-b4f6-40b3-bbde-d22930f36d11",
+  "status": "complete",
+  "created_at": "2026-12-22T03:26:42Z",
+  "answer": "The track seems well suited to ages 2–4: the female-presenting lead is light and clear, simple target nouns are pronounced intelligibly, and the repeated hook is easy to follow. The backing stays balanced behind the lead, with short gaps that leave room between phrases. Vocals begin at about 0:02 and end around 1:17; a gentle instrumental tail follows rather than an abrupt cut-off, and the closing cadence sounds resolved. No material defect stands out.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":2,\"last_vocal_s\":77}\n```"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "25cf678d-1c1a-4b50-af9c-8ddb3edaf3df",
+  "audio_id": "24d023d8-064b-4a97-98bf-2e7b0122145e",
+  "status": "complete",
+  "created_at": "2026-12-22T03:27:08Z",
+  "answer": "The track sounds well suited to ages 2–4: the light, clear female-sounding lead makes “horse” and “hen” easy to catch, and the repetitive step-and-nod hook is simple to follow. Gentle backing leaves the lead audible, with useful gaps between phrases. It closes with a gentle, clear cadence rather than cutting off; the brief instrumental tail follows the last vocal. Intro is about 0:03, and the last vocal is around 1:17.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":3,\"last_vocal_s\":77}\n```"
+}

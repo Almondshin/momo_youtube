@@ -1,0 +1,839 @@
+{
+  "audio_id": "b17ad586-b69d-4ce6-857a-145998c46c94",
+  "status": "complete",
+  "words": [
+    {
+      "word": "Book",
+      "start_s": 2.223,
+      "end_s": 2.543,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", book",
+      "start_s": 2.773,
+      "end_s": 3.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", open",
+      "start_s": 3.312,
+      "end_s": 3.632,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wide",
+      "start_s": 3.837,
+      "end_s": 4.157,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 4.387,
+      "end_s": 4.64,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 4.644,
+      "end_s": 4.817,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bear",
+      "start_s": 4.873,
+      "end_s": 5.149,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", sit",
+      "start_s": 5.149,
+      "end_s": 5.389,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 5.452,
+      "end_s": 5.618,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 5.633,
+      "end_s": 5.847,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " side",
+      "start_s": 5.847,
+      "end_s": 6.167,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTurn",
+      "start_s": 6.493,
+      "end_s": 6.813,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 6.813,
+      "end_s": 6.96,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " page",
+      "start_s": 7.015,
+      "end_s": 7.335,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 7.337,
+      "end_s": 7.577,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " take",
+      "start_s": 7.578,
+      "end_s": 7.871,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 7.871,
+      "end_s": 8.003,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " look",
+      "start_s": 8.095,
+      "end_s": 8.415,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 8.641,
+      "end_s": 8.881,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 8.887,
+      "end_s": 9.047,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", meet",
+      "start_s": 9.116,
+      "end_s": 9.399,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 9.399,
+      "end_s": 9.597,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 9.692,
+      "end_s": 10.202,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " book",
+      "start_s": 10.52,
+      "end_s": 10.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nBook",
+      "start_s": 12.861,
+      "end_s": 13.181,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 13.181,
+      "end_s": 13.44,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 13.467,
+      "end_s": 13.684,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pillow",
+      "start_s": 13.684,
+      "end_s": 14.164,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBlue",
+      "start_s": 14.704,
+      "end_s": 15.2,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " as",
+      "start_s": 15.221,
+      "end_s": 15.514,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 15.514,
+      "end_s": 15.659,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sky",
+      "start_s": 15.659,
+      "end_s": 15.984,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nMake",
+      "start_s": 16.569,
+      "end_s": 16.885,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 16.885,
+      "end_s": 17.04,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " book",
+      "start_s": 17.092,
+      "end_s": 17.396,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " with",
+      "start_s": 17.396,
+      "end_s": 17.648,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " your",
+      "start_s": 17.648,
+      "end_s": 17.874,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 17.874,
+      "end_s": 18.427,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nHold",
+      "start_s": 18.946,
+      "end_s": 19.52,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " it",
+      "start_s": 19.567,
+      "end_s": 19.832,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 19.832,
+      "end_s": 20.059,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " high",
+      "start_s": 20.208,
+      "end_s": 20.528,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nBook",
+      "start_s": 23.511,
+      "end_s": 23.831,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", book",
+      "start_s": 24.055,
+      "end_s": 24.375,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", open",
+      "start_s": 24.586,
+      "end_s": 24.906,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wide",
+      "start_s": 25.119,
+      "end_s": 25.439,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 25.616,
+      "end_s": 25.856,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 25.862,
+      "end_s": 26.024,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bear",
+      "start_s": 26.104,
+      "end_s": 26.422,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", sit",
+      "start_s": 26.422,
+      "end_s": 26.662,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 26.72,
+      "end_s": 26.921,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 26.921,
+      "end_s": 27.142,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " side",
+      "start_s": 27.142,
+      "end_s": 27.462,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTurn",
+      "start_s": 27.708,
+      "end_s": 28.028,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 28.041,
+      "end_s": 28.172,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " page",
+      "start_s": 28.277,
+      "end_s": 28.597,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 28.605,
+      "end_s": 28.804,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " take",
+      "start_s": 28.804,
+      "end_s": 29.099,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 29.099,
+      "end_s": 29.252,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " look",
+      "start_s": 29.311,
+      "end_s": 29.631,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 29.863,
+      "end_s": 30.103,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 30.104,
+      "end_s": 30.269,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", meet",
+      "start_s": 30.336,
+      "end_s": 30.612,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 30.612,
+      "end_s": 30.828,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 30.914,
+      "end_s": 31.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " book",
+      "start_s": 31.735,
+      "end_s": 32.055,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nTed",
+      "start_s": 34.59,
+      "end_s": 34.894,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 34.896,
+      "end_s": 35.056,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bear",
+      "start_s": 35.132,
+      "end_s": 35.415,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", so",
+      "start_s": 35.415,
+      "end_s": 35.848,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " soft",
+      "start_s": 35.848,
+      "end_s": 36.557,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 38.823,
+      "end_s": 39.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 39.135,
+      "end_s": 39.297,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bear",
+      "start_s": 39.371,
+      "end_s": 39.661,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", so",
+      "start_s": 39.661,
+      "end_s": 40.15,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " small",
+      "start_s": 40.15,
+      "end_s": 40.723,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nOpen",
+      "start_s": 43.096,
+      "end_s": 43.694,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 43.715,
+      "end_s": 43.962,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " your",
+      "start_s": 43.998,
+      "end_s": 44.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " arms",
+      "start_s": 44.514,
+      "end_s": 45.608,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nA",
+      "start_s": 46.319,
+      "end_s": 46.399,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hug",
+      "start_s": 46.789,
+      "end_s": 47.688,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 47.803,
+      "end_s": 48.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " us",
+      "start_s": 48.189,
+      "end_s": 48.733,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " all",
+      "start_s": 48.739,
+      "end_s": 49.029,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nBook",
+      "start_s": 53.266,
+      "end_s": 53.586,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", book",
+      "start_s": 53.745,
+      "end_s": 54.066,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", open",
+      "start_s": 54.272,
+      "end_s": 54.592,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wide",
+      "start_s": 54.812,
+      "end_s": 55.132,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 55.363,
+      "end_s": 55.601,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 55.601,
+      "end_s": 55.811,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bear",
+      "start_s": 55.83,
+      "end_s": 56.091,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", sit",
+      "start_s": 56.091,
+      "end_s": 56.331,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 56.402,
+      "end_s": 56.597,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 56.606,
+      "end_s": 56.817,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " side",
+      "start_s": 56.817,
+      "end_s": 57.137,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTurn",
+      "start_s": 57.455,
+      "end_s": 57.775,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 57.778,
+      "end_s": 57.933,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " page",
+      "start_s": 57.974,
+      "end_s": 58.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 58.308,
+      "end_s": 58.5,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " take",
+      "start_s": 58.5,
+      "end_s": 58.82,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 58.846,
+      "end_s": 58.997,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " look",
+      "start_s": 59.065,
+      "end_s": 59.385,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTed",
+      "start_s": 59.538,
+      "end_s": 59.778,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 59.781,
+      "end_s": 59.95,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", meet",
+      "start_s": 60.08,
+      "end_s": 60.354,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 60.354,
+      "end_s": 60.579,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 60.663,
+      "end_s": 61.199,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " book",
+      "start_s": 61.42,
+      "end_s": 61.74,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nClose",
+      "start_s": 63.824,
+      "end_s": 64.829,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 64.943,
+      "end_s": 65.183,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " book",
+      "start_s": 65.731,
+      "end_s": 66.063,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nHug",
+      "start_s": 67.548,
+      "end_s": 67.788,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ted",
+      "start_s": 68.074,
+      "end_s": 69.131,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "dy",
+      "start_s": 69.131,
+      "end_s": 69.759,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bear",
+      "start_s": 69.904,
+      "end_s": 70.324,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nSweet",
+      "start_s": 72.261,
+      "end_s": 73.369,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " dreams",
+      "start_s": 73.369,
+      "end_s": 74.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " everywhere\n\n",
+      "start_s": 74.489,
+      "end_s": 76.874,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}

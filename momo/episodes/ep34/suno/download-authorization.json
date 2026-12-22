@@ -1,0 +1,13 @@
+{
+  "id": "7009315e-37a0-42d0-a624-56d01391fc1e",
+  "selected_take": 1,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/7009315e-37a0-42d0-a624-56d01391fc1e",
+  "credits_remaining_before": 15
+}

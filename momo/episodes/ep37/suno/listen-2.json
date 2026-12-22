@@ -1,0 +1,7 @@
+{
+  "id": "f7311b36-4941-423d-a38e-a4a579b9dfb7",
+  "audio_id": "9cbed5dc-9aa1-4668-ba09-68f9f9dec0f4",
+  "status": "complete",
+  "created_at": "2026-12-22T03:27:17Z",
+  "answer": "The lead sounds light, clear, and female-sounding. Korean nouns including “book,” “teddy bear,” “two arms,” and “dream” are clearly pronounced. The melody has a simple repeating hook, and the gentle backing stays balanced beneath the voice; I hear no awkward gaps. The intro is about 1 second. The vocal fades out around 1:11, followed by a short instrumental tail—not a cut-off—and the closing cadence sounds resolved and peaceful.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":1,\"last_vocal_s\":71}\n```"
+}

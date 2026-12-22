@@ -1,0 +1,7 @@
+{
+  "id": "b56b390f-a6b6-4e6e-a268-ad3c7c52f5c6",
+  "audio_id": "0ca1d329-383a-461f-b22f-250470e78264",
+  "status": "complete",
+  "created_at": "2026-12-22T03:27:36Z",
+  "answer": "The track sounds well suited to ages 2–4: a light, clear female-presenting lead sings “sun” and “cloud” distinctly, with a simple repeating hook, gentle backing that stays behind the voice, and useful little gaps between phrases. There’s about 2 seconds of intro, then an instrumental tail after the last vocal at about 1:15; it doesn’t sound cut off. The closing cadence descends softly into a resolved finish.\n\n```json\n{\n  \"toddler_fit_10\": 9,\n  \"diction_10\": 10,\n  \"hook_10\": 9,\n  \"ending_10\": 9,\n  \"major_defect\": false,\n  \"intro_s\": 2,\n  \"last_vocal_s\": 75\n}\n```"
+}

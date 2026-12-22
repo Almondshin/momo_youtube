@@ -1,0 +1,13 @@
+{
+  "id": "2d4fccb4-57c8-4fb6-a412-7375fc4dac14",
+  "selected_take": 2,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/2d4fccb4-57c8-4fb6-a412-7375fc4dac14",
+  "credits_remaining_before": 18
+}

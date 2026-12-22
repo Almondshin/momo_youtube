@@ -1,0 +1,678 @@
+{
+  "audio_id": "7221389d-7f48-4ad9-9c63-eff2a757a7c9",
+  "status": "complete",
+  "words": [
+    {
+      "word": "Hello",
+      "start_s": 2.395,
+      "end_s": 2.932,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", straw",
+      "start_s": 3.213,
+      "end_s": 4.22,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "berry",
+      "start_s": 4.22,
+      "end_s": 4.62,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nHello",
+      "start_s": 4.884,
+      "end_s": 5.481,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", gra",
+      "start_s": 5.72,
+      "end_s": 5.886,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "pes",
+      "start_s": 5.886,
+      "end_s": 6.279,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nA",
+      "start_s": 7.331,
+      "end_s": 7.411,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 7.545,
+      "end_s": 7.973,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 7.973,
+      "end_s": 8.539,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 8.746,
+      "end_s": 9.012,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " you",
+      "start_s": 9.127,
+      "end_s": 9.367,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nA",
+      "start_s": 9.805,
+      "end_s": 9.885,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 10,
+      "end_s": 10.374,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 10.374,
+      "end_s": 10.95,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 11.147,
+      "end_s": 11.405,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 11.545,
+      "end_s": 11.742,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nStraw",
+      "start_s": 13.94,
+      "end_s": 14.541,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "berry",
+      "start_s": 14.541,
+      "end_s": 14.827,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", red",
+      "start_s": 14.827,
+      "end_s": 15.12,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 15.126,
+      "end_s": 15.268,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bright",
+      "start_s": 15.268,
+      "end_s": 15.748,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nLittle",
+      "start_s": 16.364,
+      "end_s": 16.67,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " seeds",
+      "start_s": 16.67,
+      "end_s": 17.36,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 17.378,
+      "end_s": 17.505,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 17.505,
+      "end_s": 17.685,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " light",
+      "start_s": 17.685,
+      "end_s": 18.085,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nPoint",
+      "start_s": 19.109,
+      "end_s": 19.509,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " down",
+      "start_s": 19.528,
+      "end_s": 20.062,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " low",
+      "start_s": 20.062,
+      "end_s": 20.448,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nNow",
+      "start_s": 20.923,
+      "end_s": 21.253,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 21.543,
+      "end_s": 22.051,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hello",
+      "start_s": 22.105,
+      "end_s": 22.687,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nHello",
+      "start_s": 23.087,
+      "end_s": 23.659,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", straw",
+      "start_s": 23.905,
+      "end_s": 24.913,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "berry",
+      "start_s": 24.913,
+      "end_s": 25.313,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nHello",
+      "start_s": 25.559,
+      "end_s": 26.183,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", gra",
+      "start_s": 26.183,
+      "end_s": 26.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "p",
+      "start_s": 26.334,
+      "end_s": 26.431,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "es",
+      "start_s": 26.431,
+      "end_s": 26.833,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nA",
+      "start_s": 28.016,
+      "end_s": 28.096,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 28.229,
+      "end_s": 28.656,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 28.656,
+      "end_s": 29.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 29.408,
+      "end_s": 29.744,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " you",
+      "start_s": 29.756,
+      "end_s": 30.042,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nA",
+      "start_s": 30.498,
+      "end_s": 30.578,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 30.696,
+      "end_s": 31.055,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 31.055,
+      "end_s": 31.674,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 31.827,
+      "end_s": 32.193,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 32.24,
+      "end_s": 32.445,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nGra",
+      "start_s": 34.918,
+      "end_s": 35.147,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "pes",
+      "start_s": 35.147,
+      "end_s": 35.573,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 35.583,
+      "end_s": 35.743,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 35.772,
+      "end_s": 35.903,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bun",
+      "start_s": 36.025,
+      "end_s": 36.104,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ch",
+      "start_s": 36.104,
+      "end_s": 36.389,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nPurple",
+      "start_s": 37.233,
+      "end_s": 37.713,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 38.027,
+      "end_s": 38.198,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 38.198,
+      "end_s": 38.29,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sun",
+      "start_s": 38.29,
+      "end_s": 38.64,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nMake",
+      "start_s": 39.247,
+      "end_s": 39.574,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 39.609,
+      "end_s": 39.768,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " circle",
+      "start_s": 39.782,
+      "end_s": 40.406,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " with",
+      "start_s": 40.496,
+      "end_s": 40.669,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " your",
+      "start_s": 40.669,
+      "end_s": 40.818,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 40.818,
+      "end_s": 41.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nHere",
+      "start_s": 41.451,
+      "end_s": 41.747,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " comes",
+      "start_s": 41.747,
+      "end_s": 42.244,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " another",
+      "start_s": 42.244,
+      "end_s": 43.025,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " one",
+      "start_s": 43.247,
+      "end_s": 43.487,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nHello",
+      "start_s": 43.891,
+      "end_s": 44.503,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", straw",
+      "start_s": 44.622,
+      "end_s": 45.639,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "berry",
+      "start_s": 45.639,
+      "end_s": 46.039,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nHello",
+      "start_s": 46.298,
+      "end_s": 46.909,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", gra",
+      "start_s": 46.909,
+      "end_s": 47.152,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "pes",
+      "start_s": 47.152,
+      "end_s": 47.544,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nA",
+      "start_s": 48.759,
+      "end_s": 48.839,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 49.028,
+      "end_s": 49.389,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 49.389,
+      "end_s": 50.113,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 50.214,
+      "end_s": 50.555,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " you",
+      "start_s": 50.555,
+      "end_s": 50.859,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nA",
+      "start_s": 51.237,
+      "end_s": 51.317,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 51.476,
+      "end_s": 51.842,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 51.842,
+      "end_s": 52.559,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 52.634,
+      "end_s": 53.026,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 53.056,
+      "end_s": 53.38,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nStraw",
+      "start_s": 55.665,
+      "end_s": 57.245,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "berry",
+      "start_s": 57.245,
+      "end_s": 57.645,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", goodbye",
+      "start_s": 57.911,
+      "end_s": 58.534,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nGra",
+      "start_s": 60.65,
+      "end_s": 60.817,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "pes",
+      "start_s": 60.817,
+      "end_s": 61.391,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", goodbye",
+      "start_s": 62.789,
+      "end_s": 63.593,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 64.602,
+      "end_s": 65.174,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " your",
+      "start_s": 65.2,
+      "end_s": 65.516,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 65.516,
+      "end_s": 66.207,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 66.207,
+      "end_s": 66.419,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " high\n\n",
+      "start_s": 66.419,
+      "end_s": 66.739,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "19a29f1e-3a85-472b-b1d9-1d5225166734",
+  "audio_id": "7221389d-7f48-4ad9-9c63-eff2a757a7c9",
+  "status": "complete",
+  "created_at": "2026-12-22T03:26:29Z",
+  "answer": "The track has a light, clear female lead; “strawberry” and “grapes” are easy to understand, and the short hook repeats. Gentle backing stays behind the voice, with no notable gaps. It closes on a musical cadence, then a brief instrumental tail—not a cut-off. Approximate intro: 0:02; last vocal: 1:06.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":8,\"ending_10\":9,\"major_defect\":false,\"intro_s\":2,\"last_vocal_s\":66}\n```"
+}

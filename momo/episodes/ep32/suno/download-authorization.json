@@ -1,0 +1,13 @@
+{
+  "id": "a4a8cb23-b4f6-40b3-bbde-d22930f36d11",
+  "selected_take": 2,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/a4a8cb23-b4f6-40b3-bbde-d22930f36d11",
+  "credits_remaining_before": 17
+}

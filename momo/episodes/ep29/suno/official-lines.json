@@ -1,0 +1,423 @@
+[
+  {
+    "text": "딸기야 톡톡",
+    "section": "Chorus",
+    "words": [
+      [
+        "딸기야",
+        2.373,
+        3.35
+      ],
+      [
+        "톡톡",
+        3.54,
+        4.329
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "포도야 톡톡",
+    "section": "Chorus",
+    "words": [
+      [
+        "포도야",
+        4.602,
+        5.579
+      ],
+      [
+        "톡톡",
+        5.707,
+        6.485
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빨강 보라 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "빨강",
+        6.853,
+        7.439
+      ],
+      [
+        "보라",
+        7.439,
+        7.844
+      ],
+      [
+        "안녕",
+        8.016,
+        8.823
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손가락 톡톡",
+    "section": "Chorus",
+    "words": [
+      [
+        "손가락",
+        9.078,
+        9.92
+      ],
+      [
+        "톡톡",
+        9.926,
+        10.464
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "딸기는 빨개",
+    "section": "Verse 1",
+    "words": [
+      [
+        "딸기는",
+        11.576,
+        12.317
+      ],
+      [
+        "빨개",
+        12.456,
+        13.25
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "여기 작은 딸기",
+    "section": "Verse 1",
+    "words": [
+      [
+        "여기",
+        13.555,
+        14.56
+      ],
+      [
+        "작은",
+        14.64,
+        14.763
+      ],
+      [
+        "딸기",
+        15.208,
+        16.014
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "콕 하고 가리켜",
+    "section": "Verse 1",
+    "words": [
+      [
+        "콕",
+        16.014,
+        16.174
+      ],
+      [
+        "하고",
+        16.014,
+        16.88
+      ],
+      [
+        "가리켜",
+        16.947,
+        17.641
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "방긋 웃어요",
+    "section": "Verse 1",
+    "words": [
+      [
+        "방긋",
+        17.993,
+        18.557
+      ],
+      [
+        "웃어요",
+        18.557,
+        20.291
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "딸기야 톡톡",
+    "section": "Chorus",
+    "words": [
+      [
+        "딸기야",
+        20.291,
+        21.209
+      ],
+      [
+        "톡톡",
+        21.356,
+        22.191
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "포도야 톡톡",
+    "section": "Chorus",
+    "words": [
+      [
+        "포도야",
+        22.483,
+        23.415
+      ],
+      [
+        "톡톡",
+        23.59,
+        24.336
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빨강 보라 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "빨강",
+        24.67,
+        25.253
+      ],
+      [
+        "보라",
+        25.257,
+        25.671
+      ],
+      [
+        "안녕",
+        25.832,
+        26.637
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손가락 톡톡",
+    "section": "Chorus",
+    "words": [
+      [
+        "손가락",
+        26.901,
+        27.733
+      ],
+      [
+        "톡톡",
+        27.745,
+        28.287
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "포도는 보라",
+    "section": "Verse 2",
+    "words": [
+      [
+        "포도는",
+        38.4,
+        39.195
+      ],
+      [
+        "보라",
+        39.272,
+        39.771
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "동글동글 포도",
+    "section": "Verse 2",
+    "words": [
+      [
+        "동글동글",
+        40.343,
+        41.433
+      ],
+      [
+        "포도",
+        41.482,
+        42.057
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손을 동그랗게",
+    "section": "Verse 2",
+    "words": [
+      [
+        "손을",
+        42.566,
+        43.12
+      ],
+      [
+        "동그랗게",
+        43.177,
+        44.312
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "함께 웃어요",
+    "section": "Verse 2",
+    "words": [
+      [
+        "함께",
+        44.791,
+        44.951
+      ],
+      [
+        "웃어요",
+        45.405,
+        47.073
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "딸기야 톡톡",
+    "section": "Final chorus",
+    "words": [
+      [
+        "딸기야",
+        47.073,
+        48.043
+      ],
+      [
+        "톡톡",
+        48.227,
+        48.999
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "포도야 톡톡",
+    "section": "Final chorus",
+    "words": [
+      [
+        "포도야",
+        49.35,
+        50.293
+      ],
+      [
+        "톡톡",
+        50.461,
+        51.202
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빨강 보라 안녕",
+    "section": "Final chorus",
+    "words": [
+      [
+        "빨강",
+        51.562,
+        52.133
+      ],
+      [
+        "보라",
+        52.134,
+        52.545
+      ],
+      [
+        "안녕",
+        52.716,
+        53.551
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손가락 톡톡",
+    "section": "Final chorus",
+    "words": [
+      [
+        "손가락",
+        53.786,
+        54.564
+      ],
+      [
+        "톡톡",
+        54.626,
+        55.164
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "딸기야 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "딸기야",
+        65.071,
+        66.056
+      ],
+      [
+        "안녕",
+        66.224,
+        67.114
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "포도야 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "포도야",
+        67.373,
+        68.389
+      ],
+      [
+        "안녕",
+        68.565,
+        69.557
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "내일 또 만나",
+    "section": "Outro",
+    "words": [
+      [
+        "내일",
+        70.43,
+        70.59
+      ],
+      [
+        "또",
+        71.453,
+        71.533
+      ],
+      [
+        "만나",
+        72.06,
+        72.22
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

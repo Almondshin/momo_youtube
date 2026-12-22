@@ -1,0 +1,7 @@
+{
+  "id": "74458ad5-f5bd-4593-a77a-e14b91c2305e",
+  "audio_id": "4fb30123-98e5-4383-9b2b-f5b2c3aec3e7",
+  "status": "complete",
+  "created_at": "2026-12-22T03:26:54Z",
+  "answer": "The track sounds suitable for ages 2–4: a light, clear female lead articulates the repeated nouns “비누” (soap) and “거품” (bubbles) distinctly, with a memorable repeating hook and backing that leaves the vocal prominent. Rhythmic pauses offer space for engagement. There is about an 8-second instrumental intro; the final vocal is around 1:09, followed by a brief instrumental tail and a resolved closing cadence—not a cut-off.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":8,\"last_vocal_s\":69}\n```"
+}

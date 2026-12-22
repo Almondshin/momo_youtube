@@ -1,0 +1,7 @@
+{
+  "id": "90c39f24-8724-4977-9c9f-2e1c76a5c0fd",
+  "audio_id": "d99672c9-d53a-44d2-b252-05580941d9fe",
+  "status": "complete",
+  "created_at": "2026-12-22T03:27:29Z",
+  "answer": "The track sounds suitable for ages 2–4: a bright, clear female-presenting lead with crisp, understandable words, a repeated “Bang-geut, dung-sil” hook, and backing that supports without obscuring the vocal. There are no disruptive gaps. The vocal begins at about 0:01 and ends around 1:19; a brief instrumental tail follows, ending with a gentle cadence rather than a cut-off. No material defect stands out.\n\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":9,\"major_defect\":false,\"intro_s\":1,\"last_vocal_s\":79}\n```"
+}

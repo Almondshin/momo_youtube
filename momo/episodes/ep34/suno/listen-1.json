@@ -1,0 +1,7 @@
+{
+  "id": "6e54bc05-68b0-410a-88d9-b6b3090cd5d5",
+  "audio_id": "7009315e-37a0-42d0-a624-56d01391fc1e",
+  "status": "complete",
+  "created_at": "2026-12-22T03:26:55Z",
+  "answer": "The light, clear female-sounding lead and plainly articulated words about soap, hands, bubbles, and water suit ages 2–4. “Bubble, bubble, pop” repeats as an easy hook; the backing stays supportive, with no conspicuous gaps. Vocals start at about 0:01 and end around 1:17. There is an instrumental tail rather than a cut-off, ending in a gentle descending cadence. The final lyric appears to be “Clean hands wave”; the lyric transcription does not capture a final word after “wave.”\n```json\n{\"toddler_fit_10\":9,\"diction_10\":9,\"hook_10\":9,\"ending_10\":8,\"major_defect\":false,\"intro_s\":1.0,\"last_vocal_s\":76.684}\n```"
+}

@@ -1,0 +1,573 @@
+{
+  "audio_id": "0ca1d329-383a-461f-b22f-250470e78264",
+  "status": "complete",
+  "words": [
+    {
+      "word": "Sun",
+      "start_s": 2.58,
+      "end_s": 3.109,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 3.386,
+      "end_s": 3.716,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " high",
+      "start_s": 3.789,
+      "end_s": 4.114,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nCloud",
+      "start_s": 4.96,
+      "end_s": 5.47,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " dri",
+      "start_s": 5.562,
+      "end_s": 5.712,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ft",
+      "start_s": 5.712,
+      "end_s": 5.792,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 5.792,
+      "end_s": 6.076,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 6.162,
+      "end_s": 6.322,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 7.332,
+      "end_s": 7.909,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 7.909,
+      "end_s": 8.161,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 8.235,
+      "end_s": 8.398,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sun",
+      "start_s": 8.398,
+      "end_s": 8.803,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 9.644,
+      "end_s": 10.209,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 10.209,
+      "end_s": 10.418,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 10.49,
+      "end_s": 10.703,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sky",
+      "start_s": 10.703,
+      "end_s": 11.042,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nSun",
+      "start_s": 11.936,
+      "end_s": 12.473,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 12.667,
+      "end_s": 12.827,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " high",
+      "start_s": 13.06,
+      "end_s": 13.441,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWarm",
+      "start_s": 14.298,
+      "end_s": 14.96,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 14.968,
+      "end_s": 15.282,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bright",
+      "start_s": 15.42,
+      "end_s": 15.9,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nStretch",
+      "start_s": 16.511,
+      "end_s": 17.257,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " your",
+      "start_s": 17.257,
+      "end_s": 17.76,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " arms",
+      "start_s": 17.799,
+      "end_s": 18.638,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nInto",
+      "start_s": 19.129,
+      "end_s": 19.643,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 19.812,
+      "end_s": 20.052,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " light",
+      "start_s": 20.052,
+      "end_s": 20.452,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nSun",
+      "start_s": 21.213,
+      "end_s": 21.85,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 21.966,
+      "end_s": 22.126,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " high",
+      "start_s": 22.361,
+      "end_s": 22.774,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nCloud",
+      "start_s": 23.543,
+      "end_s": 24.137,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " dri",
+      "start_s": 24.137,
+      "end_s": 24.279,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ft",
+      "start_s": 24.279,
+      "end_s": 24.362,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 24.362,
+      "end_s": 24.682,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 24.744,
+      "end_s": 24.904,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 25.9,
+      "end_s": 26.476,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 26.476,
+      "end_s": 26.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 26.815,
+      "end_s": 26.971,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sun",
+      "start_s": 26.971,
+      "end_s": 27.347,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 28.213,
+      "end_s": 28.789,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 28.789,
+      "end_s": 29.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 29.066,
+      "end_s": 29.28,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sky",
+      "start_s": 29.28,
+      "end_s": 29.676,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nCloud ",
+      "start_s": 39.78,
+      "end_s": 40.352,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "so",
+      "start_s": 40.361,
+      "end_s": 40.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " soft",
+      "start_s": 40.814,
+      "end_s": 41.458,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nCloud ",
+      "start_s": 42.035,
+      "end_s": 42.598,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "so",
+      "start_s": 42.598,
+      "end_s": 43.172,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " white",
+      "start_s": 43.172,
+      "end_s": 43.583,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nSway",
+      "start_s": 44.258,
+      "end_s": 44.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 44.993,
+      "end_s": 45.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 45.302,
+      "end_s": 45.498,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " left",
+      "start_s": 45.498,
+      "end_s": 45.998,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nSway",
+      "start_s": 46.654,
+      "end_s": 47.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 47.3,
+      "end_s": 47.55,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 47.622,
+      "end_s": 47.889,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " right",
+      "start_s": 47.889,
+      "end_s": 48.289,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nSun",
+      "start_s": 48.978,
+      "end_s": 49.582,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 49.719,
+      "end_s": 50.128,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " high",
+      "start_s": 50.128,
+      "end_s": 50.589,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nCloud",
+      "start_s": 51.379,
+      "end_s": 51.975,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " drift",
+      "start_s": 51.975,
+      "end_s": 52.112,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 52.112,
+      "end_s": 52.536,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 52.536,
+      "end_s": 53.054,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 53.681,
+      "end_s": 54.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 54.294,
+      "end_s": 54.574,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 54.577,
+      "end_s": 54.73,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sun",
+      "start_s": 54.73,
+      "end_s": 55.333,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 56.001,
+      "end_s": 57.177,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 57.177,
+      "end_s": 57.756,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 57.756,
+      "end_s": 58.236,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sky",
+      "start_s": 58.236,
+      "end_s": 58.945,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nGoodbye",
+      "start_s": 61.78,
+      "end_s": 62.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", sun",
+      "start_s": 62.814,
+      "end_s": 63.688,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nGoodbye",
+      "start_s": 66.357,
+      "end_s": 67.528,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", cloud",
+      "start_s": 67.528,
+      "end_s": 68.745,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWave",
+      "start_s": 69.907,
+      "end_s": 72.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " without",
+      "start_s": 72.173,
+      "end_s": 73.44,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 73.44,
+      "end_s": 74.408,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sound\n\n",
+      "start_s": 74.408,
+      "end_s": 75.461,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}

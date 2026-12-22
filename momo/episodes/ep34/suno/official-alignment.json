@@ -1,0 +1,636 @@
+{
+  "audio_id": "7009315e-37a0-42d0-a624-56d01391fc1e",
+  "status": "complete",
+  "words": [
+    {
+      "word": "So",
+      "start_s": 1.462,
+      "end_s": 1.558,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "a",
+      "start_s": 1.558,
+      "end_s": 1.655,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "p",
+      "start_s": 1.655,
+      "end_s": 1.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 1.873,
+      "end_s": 2.137,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 2.137,
+      "end_s": 2.386,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 2.386,
+      "end_s": 2.959,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubb",
+      "start_s": 3.665,
+      "end_s": 3.985,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "les",
+      "start_s": 4.122,
+      "end_s": 4.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 4.584,
+      "end_s": 4.759,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " top",
+      "start_s": 4.835,
+      "end_s": 5.075,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nRub",
+      "start_s": 6.071,
+      "end_s": 6.64,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 6.661,
+      "end_s": 6.808,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 6.901,
+      "end_s": 7.454,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " circle",
+      "start_s": 7.454,
+      "end_s": 8.046,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubble",
+      "start_s": 8.465,
+      "end_s": 8.945,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", bubble",
+      "start_s": 9.317,
+      "end_s": 9.92,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", pop",
+      "start_s": 9.95,
+      "end_s": 10.19,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nSo",
+      "start_s": 11.008,
+      "end_s": 11.158,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ap",
+      "start_s": 11.158,
+      "end_s": 11.49,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " goes",
+      "start_s": 11.656,
+      "end_s": 12.185,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sliding",
+      "start_s": 12.185,
+      "end_s": 12.935,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nRound",
+      "start_s": 13.153,
+      "end_s": 13.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 13.87,
+      "end_s": 14.265,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " round",
+      "start_s": 14.363,
+      "end_s": 14.763,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nPalm",
+      "start_s": 15.915,
+      "end_s": 16.235,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 16.518,
+      "end_s": 16.678,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " palm",
+      "start_s": 16.863,
+      "end_s": 17.183,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nWhat",
+      "start_s": 17.693,
+      "end_s": 18.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 18.015,
+      "end_s": 18.198,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " funny",
+      "start_s": 18.209,
+      "end_s": 18.862,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sound",
+      "start_s": 19.071,
+      "end_s": 19.485,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nSo",
+      "start_s": 20.584,
+      "end_s": 20.676,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ap",
+      "start_s": 20.676,
+      "end_s": 20.96,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 21.007,
+      "end_s": 21.167,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 21.237,
+      "end_s": 21.471,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 21.489,
+      "end_s": 22.067,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubb",
+      "start_s": 22.849,
+      "end_s": 23.169,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "les",
+      "start_s": 23.254,
+      "end_s": 23.694,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 23.714,
+      "end_s": 23.933,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " top",
+      "start_s": 23.979,
+      "end_s": 24.219,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nRub",
+      "start_s": 25.208,
+      "end_s": 25.773,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 25.789,
+      "end_s": 25.949,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 26.033,
+      "end_s": 26.584,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " circle",
+      "start_s": 26.584,
+      "end_s": 27.187,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubble",
+      "start_s": 27.652,
+      "end_s": 28.132,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", bubble",
+      "start_s": 28.456,
+      "end_s": 28.936,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", pop",
+      "start_s": 29.101,
+      "end_s": 29.341,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nBubb",
+      "start_s": 30.297,
+      "end_s": 30.46,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "les",
+      "start_s": 30.46,
+      "end_s": 30.85,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " go",
+      "start_s": 30.85,
+      "end_s": 31.145,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " floating",
+      "start_s": 31.323,
+      "end_s": 32.068,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubb",
+      "start_s": 32.384,
+      "end_s": 32.704,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "les",
+      "start_s": 32.859,
+      "end_s": 33.253,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " go",
+      "start_s": 33.253,
+      "end_s": 33.602,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " pop",
+      "start_s": 33.82,
+      "end_s": 34.06,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nRin",
+      "start_s": 35.002,
+      "end_s": 35.12,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "se",
+      "start_s": 35.12,
+      "end_s": 35.613,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " with",
+      "start_s": 35.627,
+      "end_s": 36.168,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " water",
+      "start_s": 36.168,
+      "end_s": 36.66,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nDrip",
+      "start_s": 37.093,
+      "end_s": 37.414,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", drip",
+      "start_s": 37.709,
+      "end_s": 38.029,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", drop",
+      "start_s": 38.25,
+      "end_s": 38.649,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nSo",
+      "start_s": 58.849,
+      "end_s": 59.015,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ap",
+      "start_s": 59.015,
+      "end_s": 59.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 59.3,
+      "end_s": 59.491,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " my",
+      "start_s": 59.491,
+      "end_s": 59.774,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 59.804,
+      "end_s": 60.325,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubb",
+      "start_s": 61.11,
+      "end_s": 61.43,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "les",
+      "start_s": 61.558,
+      "end_s": 61.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 61.967,
+      "end_s": 62.201,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " top",
+      "start_s": 62.275,
+      "end_s": 62.515,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nRub",
+      "start_s": 63.446,
+      "end_s": 64.013,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 64.04,
+      "end_s": 64.222,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 64.336,
+      "end_s": 64.835,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " circle",
+      "start_s": 64.835,
+      "end_s": 65.443,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBubble",
+      "start_s": 65.908,
+      "end_s": 66.388,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", bubble",
+      "start_s": 66.77,
+      "end_s": 67.25,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", pop",
+      "start_s": 67.347,
+      "end_s": 67.587,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\nBye",
+      "start_s": 68.57,
+      "end_s": 68.81,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "-bye",
+      "start_s": 69.158,
+      "end_s": 69.592,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", bubb",
+      "start_s": 69.731,
+      "end_s": 69.965,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "les",
+      "start_s": 69.965,
+      "end_s": 70.331,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nBye",
+      "start_s": 71.267,
+      "end_s": 71.507,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "-bye",
+      "start_s": 71.561,
+      "end_s": 71.913,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", so",
+      "start_s": 72.046,
+      "end_s": 72.221,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ap",
+      "start_s": 72.221,
+      "end_s": 72.533,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nClean",
+      "start_s": 73.881,
+      "end_s": 74.328,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hands",
+      "start_s": 74.396,
+      "end_s": 75.116,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wave",
+      "start_s": 75.586,
+      "end_s": 76.684,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hello\n\n",
+      "start_s": 76.778,
+      "end_s": 78.154,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}
