@@ -1,0 +1,583 @@
+[
+  {
+    "text": "Horse, take a step",
+    "section": "Chorus",
+    "words": [
+      [
+        "Horse,",
+        2.898,
+        3.354
+      ],
+      [
+        "take",
+        3.782,
+        4.102
+      ],
+      [
+        "a",
+        4.11,
+        4.276
+      ],
+      [
+        "step",
+        4.276,
+        4.596
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hen, give a nod",
+    "section": "Chorus",
+    "words": [
+      [
+        "Hen,",
+        5.633,
+        6
+      ],
+      [
+        "give",
+        6.441,
+        6.753
+      ],
+      [
+        "a",
+        6.753,
+        6.88
+      ],
+      [
+        "nod",
+        6.898,
+        7.256
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Step, step, nod",
+    "section": "Chorus",
+    "words": [
+      [
+        "Step,",
+        8.134,
+        8.483
+      ],
+      [
+        "step,",
+        8.993,
+        9.313
+      ],
+      [
+        "nod",
+        9.525,
+        9.938
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Come along with me",
+    "section": "Chorus",
+    "words": [
+      [
+        "Come",
+        10.413,
+        10.793
+      ],
+      [
+        "along",
+        10.793,
+        11.402
+      ],
+      [
+        "with",
+        11.696,
+        12.126
+      ],
+      [
+        "me",
+        12.126,
+        12.322
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Horse by the fence",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Horse",
+        13.45,
+        14.001
+      ],
+      [
+        "by",
+        14.292,
+        14.56
+      ],
+      [
+        "the",
+        14.59,
+        14.76
+      ],
+      [
+        "fence",
+        14.76,
+        15.241
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A mane in the breeze",
+    "section": "Verse 1",
+    "words": [
+      [
+        "A",
+        15.904,
+        15.984
+      ],
+      [
+        "mane",
+        16.094,
+        16.56
+      ],
+      [
+        "in",
+        16.582,
+        17.2
+      ],
+      [
+        "the",
+        17.222,
+        17.37
+      ],
+      [
+        "breeze",
+        17.37,
+        17.85
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Lift your little foot",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Lift",
+        18.73,
+        19.187
+      ],
+      [
+        "your",
+        19.187,
+        19.6
+      ],
+      [
+        "little",
+        19.611,
+        19.964
+      ],
+      [
+        "foot",
+        19.964,
+        20.423
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "One, two, three",
+    "section": "Verse 1",
+    "words": [
+      [
+        "One,",
+        21.362,
+        21.658
+      ],
+      [
+        "two,",
+        22.203,
+        22.628
+      ],
+      [
+        "three",
+        22.628,
+        23.028
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Horse, take a step",
+    "section": "Chorus",
+    "words": [
+      [
+        "Horse,",
+        23.958,
+        24.458
+      ],
+      [
+        "take",
+        24.825,
+        25.145
+      ],
+      [
+        "a",
+        25.155,
+        25.324
+      ],
+      [
+        "step",
+        25.324,
+        25.676
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hen, give a nod",
+    "section": "Chorus",
+    "words": [
+      [
+        "Hen,",
+        26.674,
+        27.1
+      ],
+      [
+        "give",
+        27.484,
+        27.799
+      ],
+      [
+        "a",
+        27.799,
+        27.933
+      ],
+      [
+        "nod",
+        27.945,
+        28.305
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Step, step, nod",
+    "section": "Chorus",
+    "words": [
+      [
+        "Step,",
+        29.166,
+        29.547
+      ],
+      [
+        "step,",
+        29.961,
+        30.344
+      ],
+      [
+        "nod",
+        30.563,
+        31.093
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Come along with me",
+    "section": "Chorus",
+    "words": [
+      [
+        "Come",
+        31.442,
+        31.769
+      ],
+      [
+        "along",
+        31.769,
+        32.521
+      ],
+      [
+        "with",
+        32.742,
+        33.108
+      ],
+      [
+        "me",
+        33.108,
+        33.337
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hen by the barn",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Hen",
+        44.997,
+        45.453
+      ],
+      [
+        "by",
+        45.482,
+        45.933
+      ],
+      [
+        "the",
+        45.97,
+        46.192
+      ],
+      [
+        "barn",
+        46.192,
+        46.954
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Feathers warm and red",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Feathers",
+        47.18,
+        47.725
+      ],
+      [
+        "warm",
+        47.744,
+        48.573
+      ],
+      [
+        "and",
+        48.592,
+        48.923
+      ],
+      [
+        "red",
+        48.923,
+        49.341
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Look this way",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Look",
+        50.34,
+        50.719
+      ],
+      [
+        "this",
+        51.177,
+        51.533
+      ],
+      [
+        "way",
+        51.545,
+        51.857
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Then nod your head",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Then",
+        52.532,
+        52.852
+      ],
+      [
+        "nod",
+        52.967,
+        53.708
+      ],
+      [
+        "your",
+        53.819,
+        54.181
+      ],
+      [
+        "head",
+        54.226,
+        54.572
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Horse, take a step",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Horse,",
+        58.194,
+        58.758
+      ],
+      [
+        "take",
+        59.129,
+        59.415
+      ],
+      [
+        "a",
+        59.415,
+        59.556
+      ],
+      [
+        "step",
+        59.556,
+        59.942
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hen, give a nod",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Hen,",
+        60.899,
+        61.272
+      ],
+      [
+        "give",
+        61.771,
+        62.093
+      ],
+      [
+        "a",
+        62.113,
+        62.253
+      ],
+      [
+        "nod",
+        62.261,
+        62.607
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Step, step, nod",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Step,",
+        63.491,
+        63.86
+      ],
+      [
+        "step,",
+        64.298,
+        64.68
+      ],
+      [
+        "nod",
+        64.888,
+        65.403
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Come along with me",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Come",
+        65.759,
+        66.162
+      ],
+      [
+        "along",
+        66.162,
+        66.873
+      ],
+      [
+        "with",
+        67.059,
+        67.498
+      ],
+      [
+        "me",
+        67.498,
+        67.724
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Goodbye, horse",
+    "section": "Outro",
+    "words": [
+      [
+        "Goodbye,",
+        69.147,
+        69.936
+      ],
+      [
+        "horse",
+        70.077,
+        70.77
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Goodbye, hen",
+    "section": "Outro",
+    "words": [
+      [
+        "Goodbye,",
+        71.62,
+        72.646
+      ],
+      [
+        "hen",
+        72.646,
+        73.064
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "See you both again",
+    "section": "Outro",
+    "words": [
+      [
+        "See",
+        73.906,
+        74.864
+      ],
+      [
+        "you",
+        74.864,
+        75.17
+      ],
+      [
+        "both",
+        75.369,
+        76.562
+      ],
+      [
+        "again",
+        76.562,
+        77.048
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

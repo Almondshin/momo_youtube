@@ -1,0 +1,302 @@
+[
+  {
+    "cut": "c03",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 2.7,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.0,
+    "start": 2.7,
+    "end": 5.389,
+    "keyword": "HORSE",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.0,
+    "start": 5.389,
+    "end": 7.894,
+    "keyword": "HEN",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c04",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.27,
+    "start": 7.894,
+    "end": 10.605,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c05",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.27,
+    "start": 10.605,
+    "end": 13.316,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c06",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.54,
+    "start": 13.316,
+    "end": 15.825,
+    "keyword": "HORSE",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c07",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.54,
+    "start": 15.825,
+    "end": 18.494,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c08",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.81,
+    "start": 18.494,
+    "end": 21.163,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c09",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.27,
+    "start": 21.163,
+    "end": 23.832,
+    "keyword": "",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c10",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.0,
+    "start": 23.832,
+    "end": 26.421,
+    "keyword": "HORSE",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c11",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.54,
+    "start": 26.421,
+    "end": 28.941,
+    "keyword": "HEN",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c12",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.6954,
+    "start": 28.941,
+    "end": 32.1276,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.27,
+    "start": 32.1276,
+    "end": 35.3142,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c14",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.2534,
+    "start": 35.3142,
+    "end": 38.5008,
+    "keyword": "",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c15",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.0,
+    "start": 38.5008,
+    "end": 41.6874,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c16",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.54,
+    "start": 41.6874,
+    "end": 44.874,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c17",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.0,
+    "start": 44.874,
+    "end": 46.97,
+    "keyword": "HEN",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c18",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.27,
+    "start": 46.97,
+    "end": 49.7287,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c19",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.81,
+    "start": 49.7287,
+    "end": 52.4875,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c20",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.27,
+    "start": 52.4875,
+    "end": 55.2462,
+    "keyword": "",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c21",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.54,
+    "start": 55.2462,
+    "end": 58.005,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c22",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.0,
+    "start": 58.005,
+    "end": 60.669,
+    "keyword": "HORSE",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c23",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.54,
+    "start": 60.669,
+    "end": 63.477,
+    "keyword": "HEN",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c24",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.572,
+    "start": 63.477,
+    "end": 66.787,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c25",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.27,
+    "start": 66.787,
+    "end": 70.097,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c26",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.54,
+    "start": 70.097,
+    "end": 72.641,
+    "keyword": "HORSE",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.81,
+    "start": 72.641,
+    "end": 73.689,
+    "keyword": "HEN",
+    "source_window_end": 3.5
+  },
+  {
+    "cut": "c28",
+    "source": "c03",
+    "source_cut": "c20",
+    "at": 0.0,
+    "start": 73.689,
+    "end": 76.406,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c29",
+    "source": "c01",
+    "source_cut": "c15",
+    "at": 0.81,
+    "start": 76.406,
+    "end": 79.123,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c30",
+    "source": "c02",
+    "source_cut": "c22",
+    "at": 0.0,
+    "start": 79.123,
+    "end": 81.84,
+    "keyword": "",
+    "source_window_end": 3.5
+  }
+]

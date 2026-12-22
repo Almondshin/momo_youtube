@@ -1,0 +1,23 @@
+{
+  "reviewer": "agent",
+  "selected_take": 2,
+  "suno_id": "a83dfffa-7db7-4df3-883c-c0cf014acbae",
+  "official_listen_file": "suno/listen-2.json",
+  "official_timed_lines": 23,
+  "independent_vocal_asr": {
+    "lyric_words": 51,
+    "heard_words": 47,
+    "matched": 0.902,
+    "lines_missing": [
+      "닭은 꼬꼬",
+      "닭은 꼬꼬"
+    ],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "song_start_seconds": 7.041,
+  "first_aligned_word_s": 9.041,
+  "last_aligned_word_s": 73.405,
+  "duration": 74.479,
+  "targeted_listening": "suno/targeted-review.json"
+}

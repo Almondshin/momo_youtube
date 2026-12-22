@@ -1,0 +1,105 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -16,
+    "p90_abs": 221
+  },
+  "resolved_words": 49,
+  "total_words": 51,
+  "review_flags": [
+    {
+      "kind": "lag",
+      "line": 2,
+      "t": 12.369,
+      "word": "다그닥",
+      "t0": 13.182,
+      "ms": 813,
+      "text": "다그닥 꼬꼬"
+    },
+    {
+      "kind": "lag",
+      "line": 3,
+      "t": 14.569,
+      "word": "발",
+      "t0": 15.377,
+      "ms": 808,
+      "text": "발 맞춰 콩콩"
+    },
+    {
+      "kind": "lag",
+      "line": 7,
+      "t": 24.072,
+      "word": "천천히",
+      "t0": 24.89,
+      "ms": 818,
+      "text": "천천히 콩콩"
+    },
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 24.89,
+      "section": "Verse 1",
+      "beat": 3.4,
+      "median": 2.69,
+      "beats": 0.71,
+      "text": "천천히 콩콩"
+    },
+    {
+      "kind": "lag",
+      "line": 10,
+      "t": 29.834,
+      "word": "다그닥",
+      "t0": 30.607,
+      "ms": 773,
+      "text": "다그닥 꼬꼬"
+    },
+    {
+      "kind": "lag",
+      "line": 15,
+      "t": 40.754,
+      "word": "함께",
+      "t0": 41.248,
+      "ms": 494,
+      "text": "함께 까딱까딱"
+    },
+    {
+      "kind": "phase",
+      "line": 15,
+      "t": 41.248,
+      "section": "Verse 2",
+      "beat": 1.38,
+      "median": 2.14,
+      "beats": -0.76,
+      "text": "함께 까딱까딱"
+    },
+    {
+      "kind": "lag",
+      "line": 18,
+      "t": 56.019,
+      "word": "다그닥",
+      "t0": 56.803,
+      "ms": 784,
+      "text": "다그닥 꼬꼬"
+    },
+    {
+      "kind": "lag",
+      "line": 19,
+      "t": 58.219,
+      "word": "발",
+      "t0": 59.003,
+      "ms": 784,
+      "text": "발 맞춰 콩콩"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 51,
+    "heard_words": 47,
+    "matched": 0.902,
+    "lines_missing": [
+      "닭은 꼬꼬",
+      "닭은 꼬꼬"
+    ],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

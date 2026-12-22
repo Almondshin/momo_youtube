@@ -1,0 +1,418 @@
+[
+  {
+    "text": "말은 다그닥",
+    "section": "Chorus",
+    "words": [
+      [
+        "말은",
+        9.153,
+        9.578
+      ],
+      [
+        "다그닥",
+        9.736,
+        10.512
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "닭은 꼬꼬",
+    "section": "Chorus",
+    "words": [
+      [
+        "닭은",
+        11.006,
+        11.839
+      ],
+      [
+        "꼬꼬",
+        11.839,
+        12.56
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "다그닥 꼬꼬",
+    "section": "Chorus",
+    "words": [
+      [
+        "다그닥",
+        13.194,
+        14
+      ],
+      [
+        "꼬꼬",
+        14.006,
+        14.769
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "발 맞춰 콩콩",
+    "section": "Chorus",
+    "words": [
+      [
+        "발",
+        15.415,
+        15.495
+      ],
+      [
+        "맞춰",
+        15.655,
+        16.065
+      ],
+      [
+        "콩콩",
+        16.198,
+        17.017
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "말아 안녕",
+    "section": "Verse 1",
+    "words": [
+      [
+        "말아",
+        17.858,
+        18.397
+      ],
+      [
+        "안녕",
+        18.397,
+        19.278
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "갈기가 살랑",
+    "section": "Verse 1",
+    "words": [
+      [
+        "갈기가",
+        22.093,
+        22.174
+      ],
+      [
+        "살랑",
+        22.174,
+        22.303
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "왼발 오른발",
+    "section": "Verse 1",
+    "words": [
+      [
+        "왼발",
+        22.307,
+        22.62
+      ],
+      [
+        "오른발",
+        22.796,
+        23.694
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "천천히 콩콩",
+    "section": "Verse 1",
+    "words": [
+      [
+        "천천히",
+        24.729,
+        25.012
+      ],
+      [
+        "콩콩",
+        25.412,
+        26.692
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "말은 다그닥",
+    "section": "Chorus",
+    "words": [
+      [
+        "말은",
+        26.692,
+        27.036
+      ],
+      [
+        "다그닥",
+        27.176,
+        27.924
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "닭은 꼬꼬",
+    "section": "Chorus",
+    "words": [
+      [
+        "닭은",
+        28.517,
+        29.284
+      ],
+      [
+        "꼬꼬",
+        29.284,
+        30.055
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "다그닥 꼬꼬",
+    "section": "Chorus",
+    "words": [
+      [
+        "다그닥",
+        30.707,
+        31.454
+      ],
+      [
+        "꼬꼬",
+        31.456,
+        32.244
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "발 맞춰 콩콩",
+    "section": "Chorus",
+    "words": [
+      [
+        "발",
+        32.881,
+        32.961
+      ],
+      [
+        "맞춰",
+        33.125,
+        33.557
+      ],
+      [
+        "콩콩",
+        33.729,
+        34.469
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "닭아 안녕",
+    "section": "Verse 2",
+    "words": [
+      [
+        "닭아",
+        35.345,
+        35.806
+      ],
+      [
+        "안녕",
+        35.865,
+        36.455
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "깃털이 보들",
+    "section": "Verse 2",
+    "words": [
+      [
+        "깃털이",
+        37.179,
+        38.014
+      ],
+      [
+        "보들",
+        38.025,
+        38.844
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "고개를 까딱",
+    "section": "Verse 2",
+    "words": [
+      [
+        "고개를",
+        39.327,
+        40.117
+      ],
+      [
+        "까딱",
+        40.232,
+        40.998
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "함께 까딱까딱",
+    "section": "Verse 2",
+    "words": [
+      [
+        "함께",
+        41.266,
+        41.85
+      ],
+      [
+        "까딱까딱",
+        41.85,
+        43.181
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "말은 다그닥",
+    "section": "Final chorus",
+    "words": [
+      [
+        "말은",
+        52.785,
+        53.236
+      ],
+      [
+        "다그닥",
+        53.345,
+        54.146
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "닭은 꼬꼬",
+    "section": "Final chorus",
+    "words": [
+      [
+        "닭은",
+        54.686,
+        55.306
+      ],
+      [
+        "꼬꼬",
+        55.467,
+        56.297
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "다그닥 꼬꼬",
+    "section": "Final chorus",
+    "words": [
+      [
+        "다그닥",
+        56.871,
+        57.693
+      ],
+      [
+        "꼬꼬",
+        57.693,
+        58.477
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "발 맞춰 콩콩",
+    "section": "Final chorus",
+    "words": [
+      [
+        "발",
+        59.043,
+        59.123
+      ],
+      [
+        "맞춰",
+        59.3,
+        59.699
+      ],
+      [
+        "콩콩",
+        59.882,
+        60.677
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "말아 또 만나",
+    "section": "Outro",
+    "words": [
+      [
+        "말아",
+        62.105,
+        62.875
+      ],
+      [
+        "또",
+        63.713,
+        63.793
+      ],
+      [
+        "만나",
+        64.252,
+        64.671
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "닭아 또 만나",
+    "section": "Outro",
+    "words": [
+      [
+        "닭아",
+        66.451,
+        67.228
+      ],
+      [
+        "또",
+        68.048,
+        68.128
+      ],
+      [
+        "만나",
+        68.577,
+        70.829
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "농장에서 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "농장에서",
+        70.829,
+        72.656
+      ],
+      [
+        "안녕",
+        73.03,
+        74.831
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

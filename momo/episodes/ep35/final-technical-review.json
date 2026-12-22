@@ -1,0 +1,34 @@
+{
+  "episode": "ep35",
+  "duration": 74.466667,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "74.466667",
+      "nb_frames": "2234"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "74.466667",
+      "nb_frames": "3492"
+    }
+  ],
+  "signal_events": [],
+  "integrated_lufs": "-14.02",
+  "true_peak_dbtp": "-2.06",
+  "last_frame_sample_s": 74.416667,
+  "sha256": "cb5886d002380ddc4359fa0aaf483e986c1e3c8267ec09e609c0a96f0e94cdde",
+  "picture_check": "Reviewed every cut midpoint, last visible frame and thumbnail; displayed nouns match the images.",
+  "source_window_max_s": 3.852,
+  "review_status": "passed",
+  "sound_check": "Selected by official listening, verified with official alignment, local vocal recognition and final encoded signal scan.",
+  "checked_at": "2026-12-22T12:41:42+09:00"
+}

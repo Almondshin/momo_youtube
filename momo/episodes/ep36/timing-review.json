@@ -1,0 +1,217 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -22,
+    "p90_abs": 179
+  },
+  "resolved_words": 78,
+  "total_words": 84,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 0,
+      "t": 2.8,
+      "section": "Chorus",
+      "beat": 1.93,
+      "median": 2.49,
+      "beats": -0.56,
+      "text": "Horse, take a step"
+    },
+    {
+      "kind": "phase",
+      "line": 1,
+      "t": 5.489,
+      "section": "Chorus",
+      "beat": 0.04,
+      "median": 2.49,
+      "beats": 1.55,
+      "text": "Hen, give a nod"
+    },
+    {
+      "kind": "phase",
+      "line": 2,
+      "t": 7.974,
+      "section": "Chorus",
+      "beat": 1.69,
+      "median": 2.49,
+      "beats": -0.8,
+      "text": "Step, step, nod"
+    },
+    {
+      "kind": "phase",
+      "line": 3,
+      "t": 10.368,
+      "section": "Chorus",
+      "beat": 3.13,
+      "median": 2.49,
+      "beats": 0.64,
+      "text": "Come along with me"
+    },
+    {
+      "kind": "phase",
+      "line": 4,
+      "t": 13.416,
+      "section": "Verse 1",
+      "beat": 2.06,
+      "median": 2.88,
+      "beats": -0.83,
+      "text": "Horse by the fence"
+    },
+    {
+      "kind": "phase",
+      "line": 5,
+      "t": 15.905,
+      "section": "Verse 1",
+      "beat": 3.71,
+      "median": 2.88,
+      "beats": 0.83,
+      "text": "A mane in the breeze"
+    },
+    {
+      "kind": "phase",
+      "line": 6,
+      "t": 18.609,
+      "section": "Verse 1",
+      "beat": 1.86,
+      "median": 2.88,
+      "beats": -1.03,
+      "text": "Lift your little foot"
+    },
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 21.218,
+      "section": "Verse 1",
+      "beat": 3.79,
+      "median": 2.88,
+      "beats": 0.9,
+      "text": "One, two, three"
+    },
+    {
+      "kind": "phase",
+      "line": 8,
+      "t": 23.932,
+      "section": "Chorus",
+      "beat": 1.95,
+      "median": 2.49,
+      "beats": -0.54,
+      "text": "Horse, take a step"
+    },
+    {
+      "kind": "phase",
+      "line": 9,
+      "t": 26.521,
+      "section": "Chorus",
+      "beat": 3.84,
+      "median": 2.49,
+      "beats": 1.34,
+      "text": "Hen, give a nod"
+    },
+    {
+      "kind": "phase",
+      "line": 10,
+      "t": 29.021,
+      "section": "Chorus",
+      "beat": 1.52,
+      "median": 2.49,
+      "beats": -0.98,
+      "text": "Step, step, nod"
+    },
+    {
+      "kind": "phase",
+      "line": 11,
+      "t": 31.45,
+      "section": "Chorus",
+      "beat": 3.04,
+      "median": 2.49,
+      "beats": 0.54,
+      "text": "Come along with me"
+    },
+    {
+      "kind": "phase",
+      "line": 14,
+      "t": 50.183,
+      "section": "Verse 2",
+      "beat": 1.6,
+      "median": 2.13,
+      "beats": -0.52,
+      "text": "Look this way"
+    },
+    {
+      "kind": "phase",
+      "line": 15,
+      "t": 52.527,
+      "section": "Verse 2",
+      "beat": 2.93,
+      "median": 2.13,
+      "beats": 0.8,
+      "text": "Then nod your head"
+    },
+    {
+      "kind": "phase",
+      "line": 16,
+      "t": 58.105,
+      "section": "Final chorus",
+      "beat": 3.61,
+      "median": 0.41,
+      "beats": -0.81,
+      "text": "Horse, take a step"
+    },
+    {
+      "kind": "phase",
+      "line": 17,
+      "t": 60.769,
+      "section": "Final chorus",
+      "beat": 1.66,
+      "median": 0.41,
+      "beats": 1.24,
+      "text": "Hen, give a nod"
+    },
+    {
+      "kind": "phase",
+      "line": 20,
+      "t": 68.825,
+      "section": "Outro",
+      "beat": 3.96,
+      "median": 3.2,
+      "beats": 0.77,
+      "text": "Goodbye, horse"
+    },
+    {
+      "kind": "lag",
+      "line": 21,
+      "t": 71.379,
+      "word": "Goodbye,",
+      "t0": 71.714,
+      "ms": 335,
+      "text": "Goodbye, hen"
+    },
+    {
+      "kind": "phase",
+      "line": 21,
+      "t": 71.714,
+      "section": "Outro",
+      "beat": 2.53,
+      "median": 3.2,
+      "beats": -0.67,
+      "text": "Goodbye, hen"
+    },
+    {
+      "kind": "lag",
+      "line": 22,
+      "t": 76.268,
+      "word": "again",
+      "t0": 76.632,
+      "ms": 364,
+      "text": "See you both again"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 84,
+    "heard_words": 86,
+    "matched": 0.988,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

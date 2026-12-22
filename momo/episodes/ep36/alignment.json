@@ -1,0 +1,616 @@
+{
+ "lines": [
+  {
+   "text": "Horse, take a step",
+   "section": "Chorus",
+   "words": [
+    [
+     "Horse,",
+     2.24,
+     3.2
+    ],
+    [
+     "take",
+     3.84,
+     3.98
+    ],
+    [
+     "a",
+     3.98,
+     4.24
+    ],
+    [
+     "step",
+     4.24,
+     4.52
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Hen, give a nod",
+   "section": "Chorus",
+   "words": [
+    [
+     "Hen,",
+     4.52,
+     5.84
+    ],
+    [
+     "give",
+     6.44,
+     6.62
+    ],
+    [
+     "a",
+     6.62,
+     6.84
+    ],
+    [
+     "nod",
+     6.84,
+     7.18
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Step, step, nod",
+   "section": "Chorus",
+   "words": [
+    [
+     "Step,",
+     7.18,
+     8.34
+    ],
+    [
+     "step,",
+     9.02,
+     9.2
+    ],
+    [
+     "nod",
+     9.56,
+     9.86
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Come along with me",
+   "section": "Chorus",
+   "words": [
+    [
+     "Come",
+     9.86,
+     10.56
+    ],
+    [
+     "along",
+     10.56,
+     11.04
+    ],
+    [
+     "with",
+     11.04,
+     11.9
+    ],
+    [
+     "me",
+     11.9,
+     12.56
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Horse by the fence",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Horse",
+     12.56,
+     13.76
+    ],
+    [
+     "by",
+     13.76,
+     14.48
+    ],
+    [
+     "the",
+     14.48,
+     14.7
+    ],
+    [
+     "fence",
+     14.7,
+     15.24
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "A mane in the breeze",
+   "section": "Verse 1",
+   "words": [
+    [
+     "A",
+     15.24,
+     16.08
+    ],
+    [
+     "mane",
+     16.08,
+     16.38
+    ],
+    [
+     "in",
+     16.38,
+     16.8
+    ],
+    [
+     "the",
+     16.8,
+     17.32
+    ],
+    [
+     "breeze",
+     17.32,
+     17.76
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Lift your little foot",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Lift",
+     17.76,
+     18.98
+    ],
+    [
+     "your",
+     18.98,
+     19.46
+    ],
+    [
+     "little",
+     19.46,
+     19.84
+    ],
+    [
+     "foot",
+     19.84,
+     20.38
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "One, two, three",
+   "section": "Verse 1",
+   "words": [
+    [
+     "One,",
+     20.38,
+     21.6
+    ],
+    [
+     "two,",
+     22.26,
+     22.38
+    ],
+    [
+     "three",
+     22.7,
+     22.86
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Horse, take a step",
+   "section": "Chorus",
+   "words": [
+    [
+     "Horse,",
+     22.86,
+     24.24
+    ],
+    [
+     "take",
+     24.9,
+     25.02
+    ],
+    [
+     "a",
+     25.02,
+     25.26
+    ],
+    [
+     "step",
+     25.26,
+     25.6
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Hen, give a nod",
+   "section": "Chorus",
+   "words": [
+    [
+     "Hen,",
+     25.6,
+     26.86
+    ],
+    [
+     "give",
+     27.5,
+     27.64
+    ],
+    [
+     "a",
+     27.64,
+     27.9
+    ],
+    [
+     "nod",
+     27.9,
+     28.28
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Step, step, nod",
+   "section": "Chorus",
+   "words": [
+    [
+     "Step,",
+     29.98,
+     30.03
+    ],
+    [
+     "step,",
+     29.98,
+     30.03
+    ],
+    [
+     "nod",
+     30.0,
+     30.18
+    ]
+   ],
+   "heard": 2,
+   "of": 3
+  },
+  {
+   "text": "Come along with me",
+   "section": "Chorus",
+   "words": [
+    [
+     "Come",
+     31.44,
+     31.62
+    ],
+    [
+     "along",
+     31.62,
+     32.1
+    ],
+    [
+     "with",
+     32.1,
+     32.98
+    ],
+    [
+     "me",
+     32.98,
+     33.64
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Hen by the barn",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Hen",
+     44.72,
+     45.26
+    ],
+    [
+     "by",
+     45.26,
+     45.76
+    ],
+    [
+     "the",
+     45.76,
+     46.1
+    ],
+    [
+     "barn",
+     46.1,
+     46.88
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Feathers warm and red",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Feathers",
+     47.22,
+     47.58
+    ],
+    [
+     "warm",
+     47.58,
+     48.38
+    ],
+    [
+     "and",
+     48.38,
+     48.82
+    ],
+    [
+     "red",
+     48.82,
+     49.36
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Look this way",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Look",
+     49.98,
+     50.62
+    ],
+    [
+     "this",
+     50.62,
+     51.4
+    ],
+    [
+     "way",
+     51.4,
+     52.0
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Then nod your head",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Then",
+     52.4,
+     52.76
+    ],
+    [
+     "nod",
+     52.76,
+     53.28
+    ],
+    [
+     "your",
+     53.28,
+     54.04
+    ],
+    [
+     "head",
+     54.04,
+     54.7
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Horse, take a step",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Horse,",
+     57.36,
+     58.72
+    ],
+    [
+     "take",
+     59.14,
+     59.32
+    ],
+    [
+     "a",
+     59.32,
+     59.56
+    ],
+    [
+     "step",
+     59.56,
+     59.92
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Hen, give a nod",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Hen,",
+     59.92,
+     61.16
+    ],
+    [
+     "give",
+     61.62,
+     61.98
+    ],
+    [
+     "a",
+     61.98,
+     62.22
+    ],
+    [
+     "nod",
+     62.22,
+     62.6
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Step, step, nod",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Step,",
+     62.6,
+     63.72
+    ],
+    [
+     "step,",
+     64.36,
+     64.56
+    ],
+    [
+     "nod",
+     64.56,
+     65.22
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Come along with me",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Come",
+     65.22,
+     65.92
+    ],
+    [
+     "along",
+     65.92,
+     66.5
+    ],
+    [
+     "with",
+     66.5,
+     67.32
+    ],
+    [
+     "me",
+     67.32,
+     67.94
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Goodbye, horse",
+   "section": "Outro",
+   "words": [
+    [
+     "Goodbye,",
+     67.94,
+     69.44
+    ],
+    [
+     "horse",
+     69.44,
+     70.7
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Goodbye, hen",
+   "section": "Outro",
+   "words": [
+    [
+     "Goodbye,",
+     70.7,
+     71.76
+    ],
+    [
+     "hen",
+     71.76,
+     72.98
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "See you both again",
+   "section": "Outro",
+   "words": [
+    [
+     "See",
+     72.98,
+     74.24
+    ],
+    [
+     "you",
+     74.24,
+     75.18
+    ],
+    [
+     "both",
+     75.18,
+     75.88
+    ],
+    [
+     "again",
+     75.88,
+     76.9
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  }
+ ],
+ "report": {
+  "lyric_words": 84,
+  "heard_words": 86,
+  "matched": 0.988,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}

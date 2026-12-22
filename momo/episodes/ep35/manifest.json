@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep35",
-  "status": "planning",
+  "status": "uploaded",
   "languages": [
     "ko"
   ],
@@ -59,7 +59,7 @@
     "paired_episode": "ep36",
     "shared_visual_owner": "ep35",
     "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
-    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "status_note": "Passed final audio, picture, keyword and reuse checks.",
     "v_over_reason": "Source shots recur on sung keyword changes.",
     "reviewed_visual_windows": {
       "c01": {
@@ -75,110 +75,543 @@
         "to_s": 3.942
       }
     },
-    "visual_handoff": "말의 고개가 돌아오는 동작 뒤에 닭의 작은 고갯짓을 붙인다."
+    "visual_handoff": "말의 고개가 돌아오는 동작 뒤에 닭의 작은 고갯짓을 붙인다.",
+    "delivery_end_source_s": 81.52,
+    "selected_song": "a83dfffa-7db7-4df3-883c-c0cf014acbae",
+    "actual_source_count": 3,
+    "agent_visual_review_sha256": "cb5886d002380ddc4359fa0aaf483e986c1e3c8267ec09e609c0a96f0e94cdde",
+    "agent_review_date": "2026-12-22",
+    "final_qa": "final-technical-review.json"
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {}
+    "track": {
+      "status": "generated",
+      "job_id": "local:0057c0516b69",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "0057c0516b697cfcf85c7b20866c3c4cc66dac87",
+      "tool": "suno",
+      "source_file": "original.wav",
+      "duration": 81.52,
+      "start": 7.041,
+      "history": [
+        {
+          "job_id": "local:0057c0516b69",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:29Z",
+          "credits": 0
+        }
+      ],
+      "analysis": {
+        "bpm": 109.9568,
+        "beat0": 0.1161,
+        "downbeat0": 1.2074,
+        "confidence": 1.097,
+        "downbeats": [
+          1.2074,
+          3.3901,
+          5.5728,
+          7.7554,
+          9.9381,
+          12.1208,
+          14.3035,
+          16.4861,
+          18.6688,
+          20.8515,
+          23.0342,
+          25.2168,
+          27.3995,
+          29.5822,
+          31.7649,
+          33.9475,
+          36.1302,
+          38.3129,
+          40.4956,
+          42.6782,
+          44.8609,
+          47.0436,
+          49.2263,
+          51.4089,
+          53.5916,
+          55.7743,
+          57.957,
+          60.1396,
+          62.3223,
+          64.505,
+          66.6877,
+          68.8703,
+          71.053,
+          73.2357,
+          75.4184,
+          77.601,
+          79.7837
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            0.0,
+            11.7,
+            0.0,
+            0.0,
+            -11.6
+          ],
+          "trend_ms": -14.0
+        },
+        "source": "instrumental stem"
+      },
+      "end": 81.52,
+      "lyrics_sha1": "0057c0516b697cfcf85c7b20866c3c4cc66dac87"
+    },
+    "vocals": {
+      "status": "generated",
+      "job_id": "local:7da84ec1fe51",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "7da84ec1fe51adcd171d9ba42fa6bb975f439555",
+      "of": "0057c0516b697cfcf85c7b20866c3c4cc66dac87",
+      "history": [
+        {
+          "job_id": "local:7da84ec1fe51",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:29Z",
+          "credits": 0
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 109.9568,
+    "lyrics": [
+      {
+        "text": "말은 다그닥",
+        "section": "Chorus",
+        "words": [
+          [
+            "말은",
+            9.041,
+            9.624
+          ],
+          [
+            "다그닥",
+            9.685,
+            9.939
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "닭은 꼬꼬",
+        "section": "Chorus",
+        "words": [
+          [
+            "닭은",
+            11.012,
+            11.845
+          ],
+          [
+            "꼬꼬",
+            11.85,
+            12.034
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "다그닥 꼬꼬",
+        "section": "Chorus",
+        "words": [
+          [
+            "다그닥",
+            13.182,
+            13.99
+          ],
+          [
+            "꼬꼬",
+            13.99,
+            14.224
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "발 맞춰 콩콩",
+        "section": "Chorus",
+        "words": [
+          [
+            "발",
+            15.377,
+            15.617
+          ],
+          [
+            "맞춰",
+            15.876,
+            16.14
+          ],
+          [
+            "콩콩",
+            16.14,
+            16.554
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "말아 안녕",
+        "section": "Verse 1",
+        "words": [
+          [
+            "말아",
+            17.776,
+            18.315
+          ],
+          [
+            "안녕",
+            18.39,
+            19.732
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "갈기가 살랑",
+        "section": "Verse 1",
+        "words": [
+          [
+            "갈기가",
+            22.09,
+            22.171
+          ],
+          [
+            "살랑",
+            22.171,
+            22.496
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "왼발 오른발",
+        "section": "Verse 1",
+        "words": [
+          [
+            "왼발",
+            22.496,
+            22.775
+          ],
+          [
+            "오른발",
+            22.775,
+            23.613
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "천천히 콩콩",
+        "section": "Verse 1",
+        "words": [
+          [
+            "천천히",
+            24.89,
+            25.409
+          ],
+          [
+            "콩콩",
+            25.409,
+            25.623
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "말은 다그닥",
+        "section": "Chorus",
+        "words": [
+          [
+            "말은",
+            26.506,
+            26.99
+          ],
+          [
+            "다그닥",
+            27.394,
+            27.933
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "닭은 꼬꼬",
+        "section": "Chorus",
+        "words": [
+          [
+            "닭은",
+            28.432,
+            29.199
+          ],
+          [
+            "꼬꼬",
+            29.305,
+            29.48
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "다그닥 꼬꼬",
+        "section": "Chorus",
+        "words": [
+          [
+            "다그닥",
+            30.607,
+            31.356
+          ],
+          [
+            "꼬꼬",
+            32.024,
+            32.762
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "발 맞춰 콩콩",
+        "section": "Chorus",
+        "words": [
+          [
+            "발",
+            32.817,
+            33.061
+          ],
+          [
+            "맞춰",
+            33.336,
+            33.61
+          ],
+          [
+            "콩콩",
+            33.61,
+            34.009
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "닭아 안녕",
+        "section": "Verse 2",
+        "words": [
+          [
+            "닭아",
+            35.286,
+            35.806
+          ],
+          [
+            "안녕",
+            35.85,
+            37.177
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "깃털이 보들",
+        "section": "Verse 2",
+        "words": [
+          [
+            "깃털이",
+            37.432,
+            38.03
+          ],
+          [
+            "보들",
+            38.03,
+            38.509
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "고개를 까딱",
+        "section": "Verse 2",
+        "words": [
+          [
+            "고개를",
+            39.342,
+            40.195
+          ],
+          [
+            "까딱",
+            40.195,
+            40.425
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "함께 까딱까딱",
+        "section": "Verse 2",
+        "words": [
+          [
+            "함께",
+            41.248,
+            41.832
+          ],
+          [
+            "까딱까딱",
+            42.121,
+            42.216
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "말은 다그닥",
+        "section": "Final chorus",
+        "words": [
+          [
+            "말은",
+            52.662,
+            53.222
+          ],
+          [
+            "다그닥",
+            53.59,
+            54.104
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "닭은 꼬꼬",
+        "section": "Final chorus",
+        "words": [
+          [
+            "닭은",
+            54.642,
+            55.423
+          ],
+          [
+            "꼬꼬",
+            55.496,
+            55.675
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "다그닥 꼬꼬",
+        "section": "Final chorus",
+        "words": [
+          [
+            "다그닥",
+            56.803,
+            57.625
+          ],
+          [
+            "꼬꼬",
+            57.676,
+            57.885
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "발 맞춰 콩콩",
+        "section": "Final chorus",
+        "words": [
+          [
+            "발",
+            59.003,
+            59.26
+          ],
+          [
+            "맞춰",
+            59.516,
+            60.098
+          ],
+          [
+            "콩콩",
+            60.31,
+            60.524
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "말아 또 만나",
+        "section": "Outro",
+        "words": [
+          [
+            "말아",
+            61.951,
+            63.559
+          ],
+          [
+            "또",
+            63.687,
+            64.226
+          ],
+          [
+            "만나",
+            64.246,
+            65.174
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "닭아 또 만나",
+        "section": "Outro",
+        "words": [
+          [
+            "닭아",
+            66.316,
+            67.913
+          ],
+          [
+            "또",
+            68.057,
+            68.536
+          ],
+          [
+            "만나",
+            68.536,
+            69.633
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "농장에서 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "농장에서",
+            70.706,
+            72.706
+          ],
+          [
+            "안녕",
+            72.907,
+            73.405
+          ]
+        ],
+        "official_success_fraction": 1.0
+      }
+    ]
   },
   "cuts": [
     {
-      "id": "c01",
-      "scene": 1,
-      "type": "V",
-      "bars": 1,
-      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
-      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
-      "clip_model": "seedance_2_0_mini",
-      "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "c6843b9b-693d-4a53-b19c-d77caf4ff298",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021120_c6843b9b-693d-4a53-b19c-d77caf4ff298.mp4",
-          "source_episode": "ep06",
-          "source_cut": "c15",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "94acb7bb-fec2-4be9-96b5-70ec765dcc99",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014018_94acb7bb-fec2-4be9-96b5-70ec765dcc99.png",
-          "source_episode": "ep06",
-          "source_cut": "c15",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
-      "lipsync": false,
-      "narration": {
-        "ko": ""
-      },
-      "keyword": {
-        "ko": "말"
-      },
-      "source_episode": "ep06",
-      "source_cut": "c15",
-      "text_at": 0,
-      "text_pos": "bottom",
-      "transition": "cut",
-      "inset": 0,
-      "fill": "hold",
-      "momo": false
-    },
-    {
-      "id": "c02",
-      "scene": 2,
-      "type": "V",
-      "bars": 1,
-      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
-      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
-      "clip_model": "seedance_2_0_mini",
-      "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "e1f58b0e-07b6-42f8-ad70-dbbf17b5b026",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_e1f58b0e-07b6-42f8-ad70-dbbf17b5b026.mp4",
-          "source_episode": "ep06",
-          "source_cut": "c22",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "67be13ee-4788-472a-acfe-f9dda60ae54e",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014415_67be13ee-4788-472a-acfe-f9dda60ae54e.png",
-          "source_episode": "ep06",
-          "source_cut": "c22",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
-      "lipsync": false,
-      "narration": {
-        "ko": ""
-      },
-      "keyword": {
-        "ko": "닭"
-      },
-      "source_episode": "ep06",
-      "source_cut": "c22",
-      "text_at": 0,
-      "text_pos": "bottom",
-      "transition": "cut",
-      "inset": 0,
-      "fill": "hold",
-      "momo": false
-    },
-    {
       "id": "c03",
-      "scene": 3,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
@@ -221,7 +654,1003 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "cut_at": 7.041,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c01",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "c6843b9b-693d-4a53-b19c-d77caf4ff298",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021120_c6843b9b-693d-4a53-b19c-d77caf4ff298.mp4",
+          "source_episode": "ep06",
+          "source_cut": "c15",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "94acb7bb-fec2-4be9-96b5-70ec765dcc99",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014018_94acb7bb-fec2-4be9-96b5-70ec765dcc99.png",
+          "source_episode": "ep06",
+          "source_cut": "c15",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 8.941,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c02",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "e1f58b0e-07b6-42f8-ad70-dbbf17b5b026",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_e1f58b0e-07b6-42f8-ad70-dbbf17b5b026.mp4",
+          "source_episode": "ep06",
+          "source_cut": "c22",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "67be13ee-4788-472a-acfe-f9dda60ae54e",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014415_67be13ee-4788-472a-acfe-f9dda60ae54e.png",
+          "source_episode": "ep06",
+          "source_cut": "c22",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 10.912,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c04",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 13.102,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c05",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 15.389,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c06",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 17.676,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c07",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 19.843,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c08",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 22.01,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c09",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 24.208,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c10",
+      "scene": 7,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 26.406,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c11",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 28.332,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c12",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.81
+      },
+      "cut_at": 30.527,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c13",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 32.8565,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c14",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 35.186,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c15",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 37.352,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c16",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 40.394,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c17",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.398
+      },
+      "cut_at": 43.436,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c18",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 46.478,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c19",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 49.52,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c20",
+      "scene": 12,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 52.562,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c21",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 54.542,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c22",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 56.723,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c23",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 59.287,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c24",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 61.851,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c25",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 64.0335,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c26",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 66.216,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c27",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 68.421,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c28",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.81
+      },
+      "cut_at": 70.626,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c29",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 73.3495,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c30",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.7165
+      },
+      "cut_at": 76.073,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c31",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 78.7965,
+      "source_generation_cut": "c03"
     }
   ]
 }
