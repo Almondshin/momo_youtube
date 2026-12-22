@@ -1,0 +1,282 @@
+[
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 1.628,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c03",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.27,
+    "start": 1.628,
+    "end": 4.476,
+    "keyword": "배",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.0,
+    "start": 4.476,
+    "end": 5.638,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c04",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.27,
+    "start": 5.638,
+    "end": 8.412,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c05",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.54,
+    "start": 8.412,
+    "end": 11.186,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c06",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.81,
+    "start": 11.186,
+    "end": 13.206,
+    "keyword": "배",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.0,
+    "start": 13.206,
+    "end": 15.6155,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c08",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.54,
+    "start": 15.6155,
+    "end": 18.025,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c09",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.27,
+    "start": 18.025,
+    "end": 20.265,
+    "keyword": "배",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c10",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.54,
+    "start": 20.265,
+    "end": 22.505,
+    "keyword": "배",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c11",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.81,
+    "start": 22.505,
+    "end": 23.718,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c12",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.0,
+    "start": 23.718,
+    "end": 26.364,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.81,
+    "start": 26.364,
+    "end": 29.01,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c14",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.27,
+    "start": 29.01,
+    "end": 31.25,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c15",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.54,
+    "start": 31.25,
+    "end": 33.3705,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c16",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.0,
+    "start": 33.3705,
+    "end": 35.491,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c17",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.47,
+    "start": 35.491,
+    "end": 38.903,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c18",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.0,
+    "start": 38.903,
+    "end": 42.315,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c19",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.27,
+    "start": 42.315,
+    "end": 45.074,
+    "keyword": "배",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c20",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.27,
+    "start": 45.074,
+    "end": 46.331,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c21",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.54,
+    "start": 46.331,
+    "end": 49.075,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c22",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.54,
+    "start": 49.075,
+    "end": 51.819,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c23",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.81,
+    "start": 51.819,
+    "end": 53.809,
+    "keyword": "배",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c24",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.81,
+    "start": 53.809,
+    "end": 56.034,
+    "keyword": "비행기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c25",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.0,
+    "start": 56.034,
+    "end": 58.8679,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c26",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.0,
+    "start": 58.8679,
+    "end": 61.7018,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c02",
+    "source_cut": "c19",
+    "at": 0.27,
+    "start": 61.7018,
+    "end": 64.5357,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c28",
+    "source": "c01",
+    "source_cut": "c17",
+    "at": 0.27,
+    "start": 64.5357,
+    "end": 67.3696,
+    "keyword": "",
+    "source_window_end": 3.942
+  }
+]

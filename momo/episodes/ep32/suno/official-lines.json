@@ -1,0 +1,583 @@
+[
+  {
+    "text": "Float, little boat",
+    "section": "Chorus",
+    "words": [
+      [
+        "Float,",
+        2.853,
+        3.256
+      ],
+      [
+        "little",
+        3.447,
+        3.927
+      ],
+      [
+        "boat",
+        3.966,
+        4.286
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Fly, little plane",
+    "section": "Chorus",
+    "words": [
+      [
+        "Fly,",
+        4.665,
+        5.072
+      ],
+      [
+        "little",
+        5.441,
+        5.921
+      ],
+      [
+        "plane",
+        5.948,
+        6.348
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Down on the water",
+    "section": "Chorus",
+    "words": [
+      [
+        "Down",
+        6.968,
+        7.44
+      ],
+      [
+        "on",
+        7.47,
+        7.63
+      ],
+      [
+        "the",
+        7.698,
+        7.926
+      ],
+      [
+        "water",
+        7.926,
+        8.384
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Up we go again",
+    "section": "Chorus",
+    "words": [
+      [
+        "Up",
+        8.795,
+        8.955
+      ],
+      [
+        "we",
+        9.168,
+        9.436
+      ],
+      [
+        "go",
+        9.436,
+        9.846
+      ],
+      [
+        "again",
+        9.846,
+        10.246
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Boat with a chimney",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Boat",
+        11.991,
+        12.324
+      ],
+      [
+        "with",
+        12.506,
+        12.779
+      ],
+      [
+        "a",
+        12.779,
+        12.885
+      ],
+      [
+        "chimney",
+        12.906,
+        13.741
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Boat on the blue",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Boat",
+        14.036,
+        14.303
+      ],
+      [
+        "on",
+        14.303,
+        14.72
+      ],
+      [
+        "the",
+        14.744,
+        14.871
+      ],
+      [
+        "blue",
+        14.871,
+        15.195
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Rock to the left",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Rock",
+        15.919,
+        16.34
+      ],
+      [
+        "to",
+        16.462,
+        16.661
+      ],
+      [
+        "the",
+        16.743,
+        16.919
+      ],
+      [
+        "left",
+        16.919,
+        17.333
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "I can rock with you",
+    "section": "Verse 1",
+    "words": [
+      [
+        "I",
+        17.503,
+        17.583
+      ],
+      [
+        "can",
+        17.792,
+        17.994
+      ],
+      [
+        "rock",
+        17.994,
+        18.391
+      ],
+      [
+        "with",
+        18.497,
+        18.925
+      ],
+      [
+        "you",
+        18.925,
+        19.167
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Float, little boat",
+    "section": "Chorus",
+    "words": [
+      [
+        "Float,",
+        22.961,
+        23.398
+      ],
+      [
+        "little",
+        23.543,
+        24.023
+      ],
+      [
+        "boat",
+        24.061,
+        24.392
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Fly, little plane",
+    "section": "Chorus",
+    "words": [
+      [
+        "Fly,",
+        24.757,
+        25.195
+      ],
+      [
+        "little",
+        25.536,
+        26.016
+      ],
+      [
+        "plane",
+        26.041,
+        26.441
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Down on the water",
+    "section": "Chorus",
+    "words": [
+      [
+        "Down",
+        27.046,
+        27.534
+      ],
+      [
+        "on",
+        27.562,
+        27.722
+      ],
+      [
+        "the",
+        27.789,
+        28.013
+      ],
+      [
+        "water",
+        28.013,
+        28.48
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Up we go again",
+    "section": "Chorus",
+    "words": [
+      [
+        "Up",
+        28.885,
+        29.045
+      ],
+      [
+        "we",
+        29.26,
+        29.526
+      ],
+      [
+        "go",
+        29.526,
+        29.925
+      ],
+      [
+        "again",
+        29.925,
+        30.325
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Plane with two wings",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Plane",
+        41.058,
+        41.343
+      ],
+      [
+        "with",
+        41.343,
+        41.591
+      ],
+      [
+        "two",
+        41.591,
+        41.965
+      ],
+      [
+        "wings",
+        42.08,
+        42.725
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Plane in the sky",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Plane",
+        45.054,
+        45.396
+      ],
+      [
+        "in",
+        45.396,
+        45.589
+      ],
+      [
+        "the",
+        45.589,
+        45.921
+      ],
+      [
+        "sky",
+        45.921,
+        46.636
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Stretch out your arms",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Stretch",
+        49.033,
+        49.382
+      ],
+      [
+        "out",
+        49.382,
+        49.677
+      ],
+      [
+        "your",
+        49.677,
+        50.093
+      ],
+      [
+        "arms",
+        50.142,
+        50.623
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Now we can fly",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Now",
+        52.619,
+        53.089
+      ],
+      [
+        "we",
+        53.155,
+        53.611
+      ],
+      [
+        "can",
+        53.611,
+        53.883
+      ],
+      [
+        "fly",
+        54.019,
+        54.473
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Float, little boat",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Float,",
+        58.079,
+        58.516
+      ],
+      [
+        "little",
+        58.658,
+        59.138
+      ],
+      [
+        "boat",
+        59.178,
+        59.515
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Fly, little plane",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Fly,",
+        59.802,
+        60.382
+      ],
+      [
+        "little",
+        60.635,
+        61.115
+      ],
+      [
+        "plane",
+        61.151,
+        61.551
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Down on the water",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Down",
+        62.117,
+        62.654
+      ],
+      [
+        "on",
+        62.68,
+        62.84
+      ],
+      [
+        "the",
+        62.895,
+        63.135
+      ],
+      [
+        "water",
+        63.136,
+        63.568
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Up we go again",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Up",
+        64.003,
+        64.334
+      ],
+      [
+        "we",
+        64.354,
+        64.632
+      ],
+      [
+        "go",
+        64.632,
+        65.042
+      ],
+      [
+        "again",
+        65.042,
+        65.442
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Boat, wave goodbye",
+    "section": "Outro",
+    "words": [
+      [
+        "Boat,",
+        67.202,
+        67.663
+      ],
+      [
+        "wave",
+        68.141,
+        68.571
+      ],
+      [
+        "goodbye",
+        68.817,
+        69.377
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Plane, wave goodbye",
+    "section": "Outro",
+    "words": [
+      [
+        "Plane,",
+        71.171,
+        71.955
+      ],
+      [
+        "wave",
+        72.154,
+        72.572
+      ],
+      [
+        "goodbye",
+        72.82,
+        73.38
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Home we go",
+    "section": "Outro",
+    "words": [
+      [
+        "Home",
+        75.146,
+        76.174
+      ],
+      [
+        "we",
+        76.192,
+        77.27
+      ],
+      [
+        "go",
+        77.27,
+        77.684
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

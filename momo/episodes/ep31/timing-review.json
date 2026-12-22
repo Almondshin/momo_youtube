@@ -1,0 +1,125 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": 11,
+    "p90_abs": 164
+  },
+  "resolved_words": 60,
+  "total_words": 64,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 1,
+      "t": 4.576,
+      "section": "Chorus",
+      "beat": 3.94,
+      "median": 3.34,
+      "beats": 0.6,
+      "text": "비행기는 슝"
+    },
+    {
+      "kind": "phase",
+      "line": 2,
+      "t": 5.718,
+      "section": "Chorus",
+      "beat": 1.96,
+      "median": 3.34,
+      "beats": -1.37,
+      "text": "두 팔을 활짝"
+    },
+    {
+      "kind": "lag",
+      "line": 2,
+      "t": 6.801,
+      "word": "활짝",
+      "t0": 7.395,
+      "ms": 594,
+      "text": "두 팔을 활짝"
+    },
+    {
+      "kind": "lag",
+      "line": 3,
+      "t": 8.517,
+      "word": "한",
+      "t0": 8.991,
+      "ms": 474,
+      "text": "한 번 더 슝"
+    },
+    {
+      "kind": "phase",
+      "line": 9,
+      "t": 22.605,
+      "section": "Chorus",
+      "beat": 3.92,
+      "median": 3.34,
+      "beats": 0.58,
+      "text": "비행기는 슝"
+    },
+    {
+      "kind": "phase",
+      "line": 10,
+      "t": 23.798,
+      "section": "Chorus",
+      "beat": 2.03,
+      "median": 3.34,
+      "beats": -1.3,
+      "text": "두 팔을 활짝"
+    },
+    {
+      "kind": "lag",
+      "line": 11,
+      "t": 26.546,
+      "word": "한",
+      "t0": 27.025,
+      "ms": 479,
+      "text": "한 번 더 슝"
+    },
+    {
+      "kind": "phase",
+      "line": 14,
+      "t": 34.229,
+      "section": "Verse 2",
+      "beat": 0.53,
+      "median": 3.42,
+      "beats": 1.11,
+      "text": "두 팔을 펴고서"
+    },
+    {
+      "kind": "phase",
+      "line": 17,
+      "t": 45.174,
+      "section": "Final chorus",
+      "beat": 3.95,
+      "median": 3.42,
+      "beats": 0.53,
+      "text": "비행기는 슝"
+    },
+    {
+      "kind": "phase",
+      "line": 18,
+      "t": 46.411,
+      "section": "Final chorus",
+      "beat": 2.14,
+      "median": 3.42,
+      "beats": -1.27,
+      "text": "두 팔을 활짝"
+    },
+    {
+      "kind": "lag",
+      "line": 19,
+      "t": 49.095,
+      "word": "한",
+      "t0": 49.589,
+      "ms": 494,
+      "text": "한 번 더 슝"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 64,
+    "heard_words": 63,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

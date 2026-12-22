@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep32",
-  "status": "planning",
+  "status": "uploaded",
   "languages": [
     "en"
   ],
@@ -59,7 +59,7 @@
     "paired_episode": "ep31",
     "shared_visual_owner": "ep31",
     "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
-    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "status_note": "Passed final audio, picture, keyword and reuse checks.",
     "v_over_reason": "Source shots recur on sung keyword changes.",
     "reviewed_visual_windows": {
       "c01": {
@@ -71,11 +71,706 @@
         "to_s": 3.942
       }
     },
-    "visual_handoff": "배가 수면에서 흔들리는 장면 뒤에 비행기의 날개가 보이는 장면을 붙인다."
+    "visual_handoff": "배가 수면에서 흔들리는 장면 뒤에 비행기의 날개가 보이는 장면을 붙인다.",
+    "selected_song": "a4a8cb23-b4f6-40b3-bbde-d22930f36d11",
+    "actual_source_count": 2,
+    "delivery_end_source_s": 81.84,
+    "agent_visual_review_sha256": "974f3c69a3d1271b5a4a8ed02bb9afbf2c7636895701be4ba038f0040607b32c",
+    "agent_review_date": "2026-12-22",
+    "final_qa": "final-technical-review.json"
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {}
+    "track": {
+      "status": "generated",
+      "job_id": "local:f0e17e0bfa3b",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "f0e17e0bfa3bfda8176ff2351770136b751e116b",
+      "tool": "suno",
+      "source_file": "original.wav",
+      "duration": 81.84,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:f0e17e0bfa3b",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:28Z",
+          "credits": 0
+        }
+      ],
+      "analysis": {
+        "bpm": 119.5874,
+        "beat0": 0.4557,
+        "downbeat0": 1.9609,
+        "confidence": 1.544,
+        "downbeats": [
+          1.9609,
+          3.9678,
+          5.9747,
+          7.9816,
+          9.9885,
+          11.9954,
+          14.0023,
+          16.0092,
+          18.0161,
+          20.023,
+          22.0299,
+          24.0368,
+          26.0437,
+          28.0506,
+          30.0575,
+          32.0644,
+          34.0713,
+          36.0782,
+          38.0851,
+          40.092,
+          42.0989,
+          44.1058,
+          46.1127,
+          48.1196,
+          50.1265,
+          52.1334,
+          54.1403,
+          56.1472,
+          58.1541,
+          60.161,
+          62.1679,
+          64.1748,
+          66.1817,
+          68.1886,
+          70.1955,
+          72.2024,
+          74.2093,
+          76.2162,
+          78.2231,
+          80.23
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            -8.8,
+            4.9,
+            3.4,
+            1.9,
+            -26.6
+          ],
+          "trend_ms": -15.4
+        },
+        "source": "instrumental stem"
+      },
+      "end": 81.84,
+      "lyrics_sha1": "f0e17e0bfa3bfda8176ff2351770136b751e116b"
+    },
+    "vocals": {
+      "status": "generated",
+      "job_id": "local:3d31e4cd13a5",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "3d31e4cd13a57f0e152a0d5d7bd72f284670d9b1",
+      "of": "f0e17e0bfa3bfda8176ff2351770136b751e116b",
+      "history": [
+        {
+          "job_id": "local:3d31e4cd13a5",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:28Z",
+          "credits": 0
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 119.5874,
+    "lyrics": [
+      {
+        "text": "Float, little boat",
+        "section": "Chorus",
+        "words": [
+          [
+            "Float,",
+            2.7,
+            3.294
+          ],
+          [
+            "little",
+            3.389,
+            3.908
+          ],
+          [
+            "boat",
+            3.943,
+            4.202
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Fly, little plane",
+        "section": "Chorus",
+        "words": [
+          [
+            "Fly,",
+            4.556,
+            5.332
+          ],
+          [
+            "little",
+            5.369,
+            5.838
+          ],
+          [
+            "plane",
+            5.838,
+            6.417
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Down on the water",
+        "section": "Chorus",
+        "words": [
+          [
+            "Down",
+            6.876,
+            7.378
+          ],
+          [
+            "on",
+            7.45,
+            7.678
+          ],
+          [
+            "the",
+            7.983,
+            8.033
+          ],
+          [
+            "water",
+            8.033,
+            8.612
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Up we go again",
+        "section": "Chorus",
+        "words": [
+          [
+            "Up",
+            8.717,
+            9.09
+          ],
+          [
+            "we",
+            9.201,
+            9.45
+          ],
+          [
+            "go",
+            9.45,
+            9.86
+          ],
+          [
+            "again",
+            9.944,
+            10.423
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Boat with a chimney",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Boat",
+            11.949,
+            12.464
+          ],
+          [
+            "with",
+            12.483,
+            12.738
+          ],
+          [
+            "a",
+            12.738,
+            12.865
+          ],
+          [
+            "chimney",
+            12.892,
+            13.86
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Boat on the blue",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Boat",
+            14.0,
+            14.267
+          ],
+          [
+            "on",
+            14.274,
+            14.715
+          ],
+          [
+            "the",
+            14.763,
+            14.89
+          ],
+          [
+            "blue",
+            14.953,
+            15.392
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Rock to the left",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Rock",
+            15.841,
+            16.384
+          ],
+          [
+            "to",
+            16.434,
+            16.539
+          ],
+          [
+            "the",
+            16.539,
+            16.715
+          ],
+          [
+            "left",
+            16.759,
+            17.183
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "I can rock with you",
+        "section": "Verse 1",
+        "words": [
+          [
+            "I",
+            17.477,
+            17.721
+          ],
+          [
+            "can",
+            17.721,
+            17.923
+          ],
+          [
+            "rock",
+            18.051,
+            18.51
+          ],
+          [
+            "with",
+            18.51,
+            18.938
+          ],
+          [
+            "you",
+            18.964,
+            19.617
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Float, little boat",
+        "section": "Chorus",
+        "words": [
+          [
+            "Float,",
+            22.8,
+            23.382
+          ],
+          [
+            "little",
+            23.498,
+            24.016
+          ],
+          [
+            "boat",
+            24.027,
+            24.346
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Fly, little plane",
+        "section": "Chorus",
+        "words": [
+          [
+            "Fly,",
+            24.661,
+            25.44
+          ],
+          [
+            "little",
+            25.793,
+            25.963
+          ],
+          [
+            "plane",
+            25.963,
+            26.387
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Down on the water",
+        "section": "Chorus",
+        "words": [
+          [
+            "Down",
+            27.01,
+            27.526
+          ],
+          [
+            "on",
+            27.589,
+            27.816
+          ],
+          [
+            "the",
+            28.058,
+            28.108
+          ],
+          [
+            "water",
+            28.108,
+            28.597
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Up we go again",
+        "section": "Chorus",
+        "words": [
+          [
+            "Up",
+            28.791,
+            29.166
+          ],
+          [
+            "we",
+            29.26,
+            29.52
+          ],
+          [
+            "go",
+            29.52,
+            29.919
+          ],
+          [
+            "again",
+            29.983,
+            30.497
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Plane with two wings",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Plane",
+            41.113,
+            41.398
+          ],
+          [
+            "with",
+            41.567,
+            41.697
+          ],
+          [
+            "two",
+            41.697,
+            42.116
+          ],
+          [
+            "wings",
+            42.116,
+            42.515
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Plane in the sky",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Plane",
+            45.104,
+            45.379
+          ],
+          [
+            "in",
+            45.379,
+            45.543
+          ],
+          [
+            "the",
+            45.543,
+            45.875
+          ],
+          [
+            "sky",
+            46.047,
+            48.047
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Stretch out your arms",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Stretch",
+            49.055,
+            49.305
+          ],
+          [
+            "out",
+            49.305,
+            49.6
+          ],
+          [
+            "your",
+            49.634,
+            50.099
+          ],
+          [
+            "arms",
+            50.148,
+            52.148
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Now we can fly",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Now",
+            52.552,
+            53.088
+          ],
+          [
+            "we",
+            53.53,
+            53.65
+          ],
+          [
+            "can",
+            53.65,
+            53.904
+          ],
+          [
+            "fly",
+            53.904,
+            55.904
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Float, little boat",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Float,",
+            58.149,
+            58.658
+          ],
+          [
+            "little",
+            58.658,
+            59.152
+          ],
+          [
+            "boat",
+            59.152,
+            59.387
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Fly, little plane",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Fly,",
+            59.755,
+            60.588
+          ],
+          [
+            "little",
+            60.639,
+            61.148
+          ],
+          [
+            "plane",
+            61.148,
+            61.647
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Down on the water",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Down",
+            62.086,
+            62.649
+          ],
+          [
+            "on",
+            62.664,
+            62.879
+          ],
+          [
+            "the",
+            62.879,
+            63.12
+          ],
+          [
+            "water",
+            63.422,
+            63.742
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Up we go again",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Up",
+            63.891,
+            64.242
+          ],
+          [
+            "we",
+            64.395,
+            64.62
+          ],
+          [
+            "go",
+            64.62,
+            65.03
+          ],
+          [
+            "again",
+            65.109,
+            65.637
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Boat, wave goodbye",
+        "section": "Outro",
+        "words": [
+          [
+            "Boat,",
+            67.104,
+            68.043
+          ],
+          [
+            "wave",
+            68.077,
+            68.753
+          ],
+          [
+            "goodbye",
+            68.905,
+            69.783
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Plane, wave goodbye",
+        "section": "Outro",
+        "words": [
+          [
+            "Plane,",
+            71.02,
+            72.003
+          ],
+          [
+            "wave",
+            72.168,
+            72.834
+          ],
+          [
+            "goodbye",
+            72.896,
+            73.53
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Home we go",
+        "section": "Outro",
+        "words": [
+          [
+            "Home",
+            75.071,
+            76.117
+          ],
+          [
+            "we",
+            76.192,
+            77.27
+          ],
+          [
+            "go",
+            77.346,
+            79.346
+          ]
+        ],
+        "official_success_fraction": 1.0
+      }
+    ]
   },
   "cuts": [
     {
@@ -114,7 +809,7 @@
         "en": ""
       },
       "keyword": {
-        "en": "BOAT"
+        "en": ""
       },
       "source_episode": "ep09",
       "source_cut": "c17",
@@ -123,11 +818,13 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "cut_at": 0.0,
+      "source_generation_cut": "c01"
     },
     {
       "id": "c02",
-      "scene": 2,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
@@ -161,6 +858,354 @@
         "en": ""
       },
       "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 1.9215,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c03",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 3.843,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c04",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 5.738,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c05",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 6.796,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c06",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 9.3225,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c07",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 11.849,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c08",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 13.805,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c09",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 15.761,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c10",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 18.483,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c11",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 21.205,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c12",
+      "scene": 7,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 23.927,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c13",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
         "en": "PLANE"
       },
       "source_episode": "ep09",
@@ -170,7 +1215,653 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 25.863,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c14",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 26.93,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c15",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 30.4508,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c16",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.3613
+      },
+      "cut_at": 33.9715,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c17",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 37.4922,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c18",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 41.013,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c19",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 43.667,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c20",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 46.321,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c21",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.523
+      },
+      "cut_at": 48.975,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c22",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.523
+      },
+      "cut_at": 52.334,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c23",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.523
+      },
+      "cut_at": 55.693,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c24",
+      "scene": 12,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 59.052,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c25",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 61.048,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c26",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 62.006,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c27",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 64.505,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c28",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 67.004,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c29",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOAT"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 68.962,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c30",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 70.92,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c31",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "PLANE"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 72.9555,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c32",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 74.991,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c33",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.4575
+      },
+      "cut_at": 78.4155,
+      "source_generation_cut": "c01"
     }
   ]
 }

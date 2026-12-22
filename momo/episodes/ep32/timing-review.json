@@ -1,0 +1,39 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -16,
+    "p90_abs": 158
+  },
+  "resolved_words": 80,
+  "total_words": 84,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 17.477,
+      "section": "Verse 1",
+      "beat": 2.93,
+      "median": 3.79,
+      "beats": -0.86,
+      "text": "I can rock with you"
+    },
+    {
+      "kind": "phase",
+      "line": 15,
+      "t": 52.552,
+      "section": "Verse 2",
+      "beat": 0.83,
+      "median": 1.93,
+      "beats": -1.09,
+      "text": "Now we can fly"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 84,
+    "heard_words": 85,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

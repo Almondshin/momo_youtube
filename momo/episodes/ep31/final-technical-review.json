@@ -1,0 +1,37 @@
+{
+  "episode": "ep31",
+  "duration": 67.366667,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "67.366667",
+      "nb_frames": "2021"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "67.366667",
+      "nb_frames": "3159"
+    }
+  ],
+  "signal_events": [
+    "[Parsed_silencedetect_0 @ 0x783f02dbc0] silence_start: 66.733729",
+    "[Parsed_silencedetect_0 @ 0x783f02dbc0] silence_end: 67.366667 | silence_duration: 0.632937"
+  ],
+  "integrated_lufs": "-14.03",
+  "true_peak_dbtp": "-2.67",
+  "last_frame_sample_s": 67.31666700000001,
+  "sha256": "dee28999c92d0b752f3b191e1302be3a002f5619f9b02ae7584302e723e34d6d",
+  "picture_check": "Reviewed every cut midpoint, last visible frame and thumbnail; displayed nouns match the images.",
+  "source_window_max_s": 3.882,
+  "review_status": "passed",
+  "sound_check": "Selected by official listening, verified with official alignment, local vocal recognition and final encoded signal scan.",
+  "checked_at": "2026-12-22T12:38:48+09:00"
+}

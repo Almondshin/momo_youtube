@@ -32,7 +32,7 @@ Output #0, null, to 'pipe:':
       handler_name    : SoundHandler
 [Parsed_silencedetect_0 @ 0x75fac0e340] silence_start: 78.795667
 [Parsed_silencedetect_0 @ 0x75fac0e340] silence_end: 79.266667 | silence_duration: 0.471
-[Parsed_loudnorm_1 @ 0x75fac0e400] 
+[Parsed_loudnorm_1 @ 0x75fac0e400]
 {
 	"input_i" : "-14.02",
 	"input_tp" : "-1.82",
@@ -46,4 +46,4 @@ Output #0, null, to 'pipe:':
 	"target_offset" : "-0.16"
 }
 [out#0/null @ 0x75fac0c780] video:985KiB audio:59450KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-frame= 2378 fps=265 q=-0.0 Lsize=N/A time=00:01:19.30 bitrate=N/A speed=8.85x elapsed=0:00:08.96    
+frame= 2378 fps=265 q=-0.0 Lsize=N/A time=00:01:19.30 bitrate=N/A speed=8.85x elapsed=0:00:08.96

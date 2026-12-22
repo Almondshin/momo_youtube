@@ -1,0 +1,616 @@
+{
+ "lines": [
+  {
+   "text": "Float, little boat",
+   "section": "Chorus",
+   "words": [
+    [
+     "Float,",
+     2.52,
+     3.36
+    ],
+    [
+     "little",
+     3.48,
+     3.78
+    ],
+    [
+     "boat",
+     3.78,
+     4.18
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Fly, little plane",
+   "section": "Chorus",
+   "words": [
+    [
+     "Fly,",
+     4.18,
+     4.88
+    ],
+    [
+     "little",
+     5.42,
+     5.76
+    ],
+    [
+     "plane",
+     5.76,
+     6.22
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Down on the water",
+   "section": "Chorus",
+   "words": [
+    [
+     "Down",
+     6.22,
+     7.14
+    ],
+    [
+     "on",
+     7.14,
+     7.64
+    ],
+    [
+     "the",
+     7.64,
+     7.86
+    ],
+    [
+     "water",
+     7.86,
+     8.36
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Up we go again",
+   "section": "Chorus",
+   "words": [
+    [
+     "Up",
+     8.36,
+     8.94
+    ],
+    [
+     "we",
+     8.94,
+     9.34
+    ],
+    [
+     "go",
+     9.34,
+     9.64
+    ],
+    [
+     "again",
+     9.64,
+     10.26
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Boat with a chimney",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Boat",
+     10.26,
+     12.26
+    ],
+    [
+     "with",
+     12.36,
+     12.66
+    ],
+    [
+     "a",
+     12.66,
+     12.96
+    ],
+    [
+     "chimney",
+     12.96,
+     13.52
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Boat on the blue",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Boat",
+     13.52,
+     14.26
+    ],
+    [
+     "on",
+     14.26,
+     14.6
+    ],
+    [
+     "the",
+     14.6,
+     14.84
+    ],
+    [
+     "blue",
+     14.84,
+     15.22
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Rock to the left",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Rock",
+     15.22,
+     16.2
+    ],
+    [
+     "to",
+     16.2,
+     16.62
+    ],
+    [
+     "the",
+     16.62,
+     16.84
+    ],
+    [
+     "left",
+     16.84,
+     17.32
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "I can rock with you",
+   "section": "Verse 1",
+   "words": [
+    [
+     "I",
+     17.32,
+     17.64
+    ],
+    [
+     "can",
+     17.64,
+     17.86
+    ],
+    [
+     "rock",
+     17.86,
+     18.2
+    ],
+    [
+     "with",
+     18.2,
+     18.8
+    ],
+    [
+     "you",
+     18.8,
+     19.38
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Float, little boat",
+   "section": "Chorus",
+   "words": [
+    [
+     "Float,",
+     19.38,
+     21.38
+    ],
+    [
+     "little",
+     23.62,
+     23.9
+    ],
+    [
+     "boat",
+     23.9,
+     24.36
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Fly, little plane",
+   "section": "Chorus",
+   "words": [
+    [
+     "Fly,",
+     24.36,
+     24.96
+    ],
+    [
+     "little",
+     24.98,
+     25.84
+    ],
+    [
+     "plane",
+     25.84,
+     26.26
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Down on the water",
+   "section": "Chorus",
+   "words": [
+    [
+     "Down",
+     26.26,
+     27.32
+    ],
+    [
+     "on",
+     27.32,
+     27.76
+    ],
+    [
+     "the",
+     27.76,
+     27.94
+    ],
+    [
+     "water",
+     27.94,
+     28.42
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Up we go again",
+   "section": "Chorus",
+   "words": [
+    [
+     "Up",
+     28.42,
+     29.02
+    ],
+    [
+     "we",
+     29.02,
+     29.42
+    ],
+    [
+     "go",
+     29.42,
+     29.72
+    ],
+    [
+     "again",
+     29.72,
+     29.98
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Plane with two wings",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Plane",
+     40.48,
+     41.3
+    ],
+    [
+     "with",
+     41.3,
+     41.5
+    ],
+    [
+     "two",
+     41.5,
+     41.86
+    ],
+    [
+     "wings",
+     41.86,
+     42.52
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Plane in the sky",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Plane",
+     42.58,
+     44.58
+    ],
+    [
+     "in",
+     45.26,
+     45.56
+    ],
+    [
+     "the",
+     45.56,
+     45.84
+    ],
+    [
+     "sky",
+     45.84,
+     46.34
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Stretch out your arms",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Stretch",
+     48.36,
+     49.18
+    ],
+    [
+     "out",
+     49.18,
+     49.54
+    ],
+    [
+     "your",
+     49.54,
+     49.94
+    ],
+    [
+     "arms",
+     49.94,
+     51.94
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Now we can fly",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Now",
+     52.64,
+     52.86
+    ],
+    [
+     "we",
+     52.86,
+     53.36
+    ],
+    [
+     "can",
+     53.36,
+     53.78
+    ],
+    [
+     "fly",
+     53.8,
+     54.18
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Float, little boat",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Float,",
+     58.16,
+     58.34
+    ],
+    [
+     "little",
+     58.34,
+     58.98
+    ],
+    [
+     "boat",
+     58.98,
+     59.5
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Fly, little plane",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Fly,",
+     59.68,
+     60.32
+    ],
+    [
+     "little",
+     60.32,
+     60.94
+    ],
+    [
+     "plane",
+     60.94,
+     61.46
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Down on the water",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Down",
+     61.76,
+     62.48
+    ],
+    [
+     "on",
+     62.48,
+     62.88
+    ],
+    [
+     "the",
+     62.88,
+     63.04
+    ],
+    [
+     "water",
+     63.04,
+     63.56
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Up we go again",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Up",
+     63.8,
+     64.14
+    ],
+    [
+     "we",
+     64.14,
+     64.54
+    ],
+    [
+     "go",
+     64.54,
+     64.84
+    ],
+    [
+     "again",
+     64.84,
+     65.46
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Boat, wave goodbye",
+   "section": "Outro",
+   "words": [
+    [
+     "Boat,",
+     66.68,
+     67.72
+    ],
+    [
+     "wave",
+     68.2,
+     68.4
+    ],
+    [
+     "goodbye",
+     68.4,
+     69.12
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Plane, wave goodbye",
+   "section": "Outro",
+   "words": [
+    [
+     "Plane,",
+     70.82,
+     71.46
+    ],
+    [
+     "wave",
+     71.46,
+     72.46
+    ],
+    [
+     "goodbye",
+     72.46,
+     73.1
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Home we go",
+   "section": "Outro",
+   "words": [
+    [
+     "Home",
+     74.98,
+     75.44
+    ],
+    [
+     "we",
+     75.44,
+     76.58
+    ],
+    [
+     "go",
+     76.58,
+     77.56
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  }
+ ],
+ "report": {
+  "lyric_words": 84,
+  "heard_words": 85,
+  "matched": 1.0,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}
