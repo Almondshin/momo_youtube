@@ -1,0 +1,332 @@
+[
+  {
+    "cut": "c03",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 1.154,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 1.154,
+    "end": 2.935,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 2.935,
+    "end": 5.155,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c04",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.27,
+    "start": 5.155,
+    "end": 7.744,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c05",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 7.744,
+    "end": 10.333,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c06",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 10.333,
+    "end": 12.922,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 12.922,
+    "end": 15.5027,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c08",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.81,
+    "start": 15.5027,
+    "end": 18.0833,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c09",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 18.0833,
+    "end": 20.664,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c10",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.54,
+    "start": 20.664,
+    "end": 23.3147,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c11",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 23.3147,
+    "end": 25.9653,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c12",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 25.9653,
+    "end": 28.616,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 28.616,
+    "end": 30.387,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c14",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 30.387,
+    "end": 32.622,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c15",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.81,
+    "start": 32.622,
+    "end": 35.3093,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c16",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.81,
+    "start": 35.3093,
+    "end": 37.9967,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c17",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 37.9967,
+    "end": 40.684,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c18",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 40.684,
+    "end": 43.3013,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c19",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 43.3013,
+    "end": 45.9187,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c20",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 45.9187,
+    "end": 48.536,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c21",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.0,
+    "start": 48.536,
+    "end": 51.0237,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c22",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 51.0237,
+    "end": 53.5113,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c23",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 53.5113,
+    "end": 55.999,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c24",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 55.999,
+    "end": 57.825,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c25",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 57.825,
+    "end": 60.03,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c26",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.27,
+    "start": 60.03,
+    "end": 63.305,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c27",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 63.305,
+    "end": 66.58,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c28",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.81,
+    "start": 66.58,
+    "end": 68.563,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c29",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 68.563,
+    "end": 70.546,
+    "keyword": "해",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c30",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 70.546,
+    "end": 72.494,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c31",
+    "source": "c02",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 72.494,
+    "end": 74.442,
+    "keyword": "구름",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c32",
+    "source": "c03",
+    "source_cut": "c22",
+    "at": 0.301,
+    "start": 74.442,
+    "end": 78.031,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c33",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 78.031,
+    "end": 81.62,
+    "keyword": "",
+    "source_window_end": 3.942
+  }
+]

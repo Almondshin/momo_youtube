@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep39",
-  "status": "planning",
+  "status": "assembled",
   "languages": [
     "ko"
   ],
@@ -59,7 +59,7 @@
     "paired_episode": "ep40",
     "shared_visual_owner": "ep39",
     "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
-    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "status_note": "Final master approved. Awaiting YouTube channel daily upload limit reset.",
     "v_over_reason": "Source shots recur on sung keyword changes.",
     "reviewed_visual_windows": {
       "c01": {
@@ -75,110 +75,544 @@
         "to_s": 3.95
       }
     },
-    "visual_handoff": "해가 반짝인 뒤 흰 구름이 보이는 장면으로, 구름 아래에서 더키가 움직이는 장면으로 이어 간다."
+    "visual_handoff": "해가 반짝인 뒤 흰 구름이 보이는 장면으로, 구름 아래에서 더키가 움직이는 장면으로 이어 간다.",
+    "delivery_end_source_s": 81.62,
+    "selected_song": "d99672c9-d53a-44d2-b252-05580941d9fe",
+    "actual_source_count": 3,
+    "agent_visual_review_sha256": "c48823423dbbe31eff3fbd95586ffd044ee9478236d9c5e86e170fde83e6b389",
+    "agent_review_date": "2026-12-22",
+    "final_qa": "final-technical-review.json"
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {}
+    "track": {
+      "status": "generated",
+      "job_id": "local:0a7b30b5b48a",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "0a7b30b5b48ab2026a5fbf3de49fbb8b51fbf259",
+      "tool": "suno",
+      "source_file": "original.wav",
+      "duration": 82.32,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:0a7b30b5b48a",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:31Z",
+          "credits": 0
+        }
+      ],
+      "analysis": {
+        "bpm": 122.6177,
+        "beat0": 0.4644,
+        "downbeat0": 1.4431,
+        "confidence": 1.594,
+        "downbeats": [
+          1.4431,
+          3.4004,
+          5.3577,
+          7.315,
+          9.2723,
+          11.2296,
+          13.1869,
+          15.1442,
+          17.1015,
+          19.0588,
+          21.0161,
+          22.9734,
+          24.9307,
+          26.888,
+          28.8453,
+          30.8026,
+          32.7599,
+          34.7173,
+          36.6746,
+          38.6319,
+          40.5892,
+          42.5465,
+          44.5038,
+          46.4611,
+          48.4184,
+          50.3757,
+          52.333,
+          54.2903,
+          56.2476,
+          58.2049,
+          60.1622,
+          62.1195,
+          64.0768,
+          66.0341,
+          67.9914,
+          69.9487,
+          71.906,
+          73.8633,
+          75.8206,
+          77.7779,
+          79.7352,
+          81.6925
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            -50.6,
+            -15.4,
+            1.9,
+            6.2,
+            -2.2,
+            -14.6
+          ],
+          "trend_ms": 32.0
+        },
+        "source": "instrumental stem"
+      },
+      "end": 81.62,
+      "lyrics_sha1": "0a7b30b5b48ab2026a5fbf3de49fbb8b51fbf259"
+    },
+    "vocals": {
+      "status": "generated",
+      "job_id": "local:b4aec5d9bc8f",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "b4aec5d9bc8fefd7cee1467afb34bdce89f1afeb",
+      "of": "0a7b30b5b48ab2026a5fbf3de49fbb8b51fbf259",
+      "history": [
+        {
+          "job_id": "local:b4aec5d9bc8f",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:31Z",
+          "credits": 0
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 122.6177,
+    "lyrics": [
+      {
+        "text": "해가 방긋",
+        "section": "Chorus",
+        "words": [
+          [
+            "해가",
+            1.254,
+            1.834
+          ],
+          [
+            "방긋",
+            1.867,
+            2.331
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "구름 둥실",
+        "section": "Chorus",
+        "words": [
+          [
+            "구름",
+            3.035,
+            3.786
+          ],
+          [
+            "둥실",
+            3.838,
+            4.317
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋방긋 둥실둥실",
+        "section": "Chorus",
+        "words": [
+          [
+            "방긋방긋",
+            5.235,
+            6.199
+          ],
+          [
+            "둥실둥실",
+            6.257,
+            6.472
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "하늘에서 안녕",
+        "section": "Chorus",
+        "words": [
+          [
+            "하늘에서",
+            7.295,
+            8.213
+          ],
+          [
+            "안녕",
+            8.213,
+            8.418
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "해가 떴어요",
+        "section": "Verse 1",
+        "words": [
+          [
+            "해가",
+            13.022,
+            13.785
+          ],
+          [
+            "떴어요",
+            14.354,
+            15.137
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "노란 해를 봐",
+        "section": "Verse 1",
+        "words": [
+          [
+            "노란",
+            16.853,
+            17.545
+          ],
+          [
+            "해를",
+            17.851,
+            18.774
+          ],
+          [
+            "봐",
+            18.774,
+            19.178
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "손가락 동그라미",
+        "section": "Verse 1",
+        "words": [
+          [
+            "손가락",
+            20.744,
+            22.682
+          ],
+          [
+            "동그라미",
+            22.685,
+            24.227
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋 웃어요",
+        "section": "Verse 1",
+        "words": [
+          [
+            "방긋",
+            24.815,
+            25.68
+          ],
+          [
+            "웃어요",
+            25.883,
+            26.841
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "해가 방긋",
+        "section": "Chorus",
+        "words": [
+          [
+            "해가",
+            28.716,
+            29.286
+          ],
+          [
+            "방긋",
+            29.32,
+            29.49
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "구름 둥실",
+        "section": "Chorus",
+        "words": [
+          [
+            "구름",
+            30.487,
+            31.226
+          ],
+          [
+            "둥실",
+            31.291,
+            31.54
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋방긋 둥실둥실",
+        "section": "Chorus",
+        "words": [
+          [
+            "방긋방긋",
+            32.702,
+            33.669
+          ],
+          [
+            "둥실둥실",
+            33.71,
+            33.93
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "하늘에서 안녕",
+        "section": "Chorus",
+        "words": [
+          [
+            "하늘에서",
+            34.653,
+            35.636
+          ],
+          [
+            "안녕",
+            35.671,
+            35.86
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "구름이 보여요",
+        "section": "Verse 2",
+        "words": [
+          [
+            "구름이",
+            40.784,
+            41.537
+          ],
+          [
+            "보여요",
+            41.592,
+            42.964
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "하얀 구름 봐",
+        "section": "Verse 2",
+        "words": [
+          [
+            "하얀",
+            44.366,
+            45.382
+          ],
+          [
+            "구름",
+            45.433,
+            46.13
+          ],
+          [
+            "봐",
+            46.237,
+            46.666
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "두 손을 살랑살랑",
+        "section": "Verse 2",
+        "words": [
+          [
+            "두",
+            48.616,
+            48.886
+          ],
+          [
+            "손을",
+            48.886,
+            49.326
+          ],
+          [
+            "살랑살랑",
+            49.349,
+            49.798
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "가볍게 흔들어",
+        "section": "Verse 2",
+        "words": [
+          [
+            "가볍게",
+            50.617,
+            51.375
+          ],
+          [
+            "흔들어",
+            51.395,
+            53.395
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "해가 방긋",
+        "section": "Final chorus",
+        "words": [
+          [
+            "해가",
+            56.099,
+            56.677
+          ],
+          [
+            "방긋",
+            56.708,
+            57.147
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "구름 둥실",
+        "section": "Final chorus",
+        "words": [
+          [
+            "구름",
+            57.925,
+            58.585
+          ],
+          [
+            "둥실",
+            58.678,
+            59.042
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋방긋 둥실둥실",
+        "section": "Final chorus",
+        "words": [
+          [
+            "방긋방긋",
+            60.11,
+            61.052
+          ],
+          [
+            "둥실둥실",
+            61.118,
+            61.322
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "하늘에서 안녕",
+        "section": "Final chorus",
+        "words": [
+          [
+            "하늘에서",
+            62.115,
+            63.063
+          ],
+          [
+            "안녕",
+            63.063,
+            63.263
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "해님 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "해님",
+            66.68,
+            67.493
+          ],
+          [
+            "안녕",
+            67.548,
+            69.548
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "구름 안녕",
+        "section": "Outro",
+        "words": [
+          [
+            "구름",
+            70.646,
+            71.349
+          ],
+          [
+            "안녕",
+            71.349,
+            72.647
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "내일 다시 봐",
+        "section": "Outro",
+        "words": [
+          [
+            "내일",
+            74.522,
+            75.717
+          ],
+          [
+            "다시",
+            75.769,
+            77.769
+          ],
+          [
+            "봐",
+            79.456,
+            79.83
+          ]
+        ],
+        "official_success_fraction": 1.0
+      }
+    ]
   },
   "cuts": [
     {
-      "id": "c01",
-      "scene": 1,
-      "type": "V",
-      "bars": 1,
-      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
-      "motion": "the sun glows and twinkles gently with soft warm sparkles",
-      "clip_model": "seedance_2_0_mini",
-      "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "eeaaec89-f8b4-4991-af3e-053bd17930ca",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_122146_eeaaec89-f8b4-4991-af3e-053bd17930ca.mp4",
-          "source_episode": "ep04",
-          "source_cut": "c09",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "31a78f06-12aa-46ba-a5bd-0a2c9c68c8a5",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_121022_31a78f06-12aa-46ba-a5bd-0a2c9c68c8a5.png",
-          "source_episode": "ep04",
-          "source_cut": "c09",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
-      "lipsync": false,
-      "narration": {
-        "ko": ""
-      },
-      "keyword": {
-        "ko": "해"
-      },
-      "source_episode": "ep04",
-      "source_cut": "c09",
-      "text_at": 0,
-      "text_pos": "bottom",
-      "transition": "cut",
-      "inset": 0,
-      "fill": "hold",
-      "momo": false
-    },
-    {
-      "id": "c02",
-      "scene": 2,
-      "type": "V",
-      "bars": 1,
-      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
-      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
-      "clip_model": "seedance_2_0_mini",
-      "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "532f9c3a-2444-44a9-80ae-e0829b46f98e",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_123253_532f9c3a-2444-44a9-80ae-e0829b46f98e.mp4",
-          "source_episode": "ep04",
-          "source_cut": "c10",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "ba62ed8d-b566-45a5-9d71-b8e0c18f943a",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_121110_ba62ed8d-b566-45a5-9d71-b8e0c18f943a.png",
-          "source_episode": "ep04",
-          "source_cut": "c10",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
-      "lipsync": false,
-      "narration": {
-        "ko": ""
-      },
-      "keyword": {
-        "ko": "구름"
-      },
-      "source_episode": "ep04",
-      "source_cut": "c10",
-      "text_at": 0,
-      "text_pos": "bottom",
-      "transition": "cut",
-      "inset": 0,
-      "fill": "hold",
-      "momo": false
-    },
-    {
       "id": "c03",
-      "scene": 3,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
@@ -221,7 +655,1067 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "cut_at": 0.0,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c01",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "eeaaec89-f8b4-4991-af3e-053bd17930ca",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_122146_eeaaec89-f8b4-4991-af3e-053bd17930ca.mp4",
+          "source_episode": "ep04",
+          "source_cut": "c09",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "31a78f06-12aa-46ba-a5bd-0a2c9c68c8a5",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_121022_31a78f06-12aa-46ba-a5bd-0a2c9c68c8a5.png",
+          "source_episode": "ep04",
+          "source_cut": "c09",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 1.154,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c02",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "532f9c3a-2444-44a9-80ae-e0829b46f98e",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_123253_532f9c3a-2444-44a9-80ae-e0829b46f98e.mp4",
+          "source_episode": "ep04",
+          "source_cut": "c10",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "ba62ed8d-b566-45a5-9d71-b8e0c18f943a",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_121110_ba62ed8d-b566-45a5-9d71-b8e0c18f943a.png",
+          "source_episode": "ep04",
+          "source_cut": "c10",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 2.935,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c04",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 5.155,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c05",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 7.744,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c06",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 10.333,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c07",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 12.922,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c08",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 15.5027,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c09",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 18.0833,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c10",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 20.664,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c11",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 23.3147,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c12",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 25.9653,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c13",
+      "scene": 7,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 28.616,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c14",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 30.387,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c15",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.81
+      },
+      "cut_at": 32.622,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c16",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 35.3093,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c17",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 37.9967,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c18",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 40.684,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c19",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 43.3013,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c20",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 45.9187,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c21",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 48.536,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c22",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 51.0237,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c23",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 53.5113,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c24",
+      "scene": 12,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 55.999,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c25",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 57.825,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c26",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 60.03,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c27",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 63.305,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c28",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 66.58,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c29",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "해"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 68.563,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c30",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 70.546,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c31",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+      "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "구름"
+      },
+      "source_episode": "ep04",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 72.494,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c32",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.301
+      },
+      "cut_at": 74.442,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c33",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+      "motion": "the sun glows and twinkles gently with soft warm sparkles",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep04",
+      "source_cut": "c09",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 78.031,
+      "source_generation_cut": "c01"
     }
   ]
 }

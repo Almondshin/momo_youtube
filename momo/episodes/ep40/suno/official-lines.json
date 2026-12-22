@@ -1,0 +1,543 @@
+[
+  {
+    "text": "Sun up high",
+    "section": "Chorus",
+    "words": [
+      [
+        "Sun",
+        2.58,
+        3.109
+      ],
+      [
+        "up",
+        3.386,
+        3.716
+      ],
+      [
+        "high",
+        3.789,
+        4.114
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Cloud drifts by",
+    "section": "Chorus",
+    "words": [
+      [
+        "Cloud",
+        4.96,
+        5.47
+      ],
+      [
+        "drifts",
+        5.562,
+        6.076
+      ],
+      [
+        "by",
+        6.162,
+        6.322
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave to the sun",
+    "section": "Chorus",
+    "words": [
+      [
+        "Wave",
+        7.332,
+        7.909
+      ],
+      [
+        "to",
+        7.909,
+        8.161
+      ],
+      [
+        "the",
+        8.235,
+        8.398
+      ],
+      [
+        "sun",
+        8.398,
+        8.803
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave to the sky",
+    "section": "Chorus",
+    "words": [
+      [
+        "Wave",
+        9.644,
+        10.209
+      ],
+      [
+        "to",
+        10.209,
+        10.418
+      ],
+      [
+        "the",
+        10.49,
+        10.703
+      ],
+      [
+        "sky",
+        10.703,
+        11.042
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Sun up high",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Sun",
+        11.936,
+        12.473
+      ],
+      [
+        "up",
+        12.667,
+        12.827
+      ],
+      [
+        "high",
+        13.06,
+        13.441
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Warm and bright",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Warm",
+        14.298,
+        14.96
+      ],
+      [
+        "and",
+        14.968,
+        15.282
+      ],
+      [
+        "bright",
+        15.42,
+        15.9
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Stretch your arms",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Stretch",
+        16.511,
+        17.257
+      ],
+      [
+        "your",
+        17.257,
+        17.76
+      ],
+      [
+        "arms",
+        17.799,
+        18.638
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Into the light",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Into",
+        19.129,
+        19.643
+      ],
+      [
+        "the",
+        19.812,
+        20.052
+      ],
+      [
+        "light",
+        20.052,
+        20.452
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Sun up high",
+    "section": "Chorus",
+    "words": [
+      [
+        "Sun",
+        21.213,
+        21.85
+      ],
+      [
+        "up",
+        21.966,
+        22.126
+      ],
+      [
+        "high",
+        22.361,
+        22.774
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Cloud drifts by",
+    "section": "Chorus",
+    "words": [
+      [
+        "Cloud",
+        23.543,
+        24.137
+      ],
+      [
+        "drifts",
+        24.137,
+        24.682
+      ],
+      [
+        "by",
+        24.744,
+        24.904
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave to the sun",
+    "section": "Chorus",
+    "words": [
+      [
+        "Wave",
+        25.9,
+        26.476
+      ],
+      [
+        "to",
+        26.476,
+        26.814
+      ],
+      [
+        "the",
+        26.815,
+        26.971
+      ],
+      [
+        "sun",
+        26.971,
+        27.347
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave to the sky",
+    "section": "Chorus",
+    "words": [
+      [
+        "Wave",
+        28.213,
+        28.789
+      ],
+      [
+        "to",
+        28.789,
+        29.053
+      ],
+      [
+        "the",
+        29.066,
+        29.28
+      ],
+      [
+        "sky",
+        29.28,
+        29.676
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Cloud so soft",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Cloud",
+        39.78,
+        40.352
+      ],
+      [
+        "so",
+        40.361,
+        40.814
+      ],
+      [
+        "soft",
+        40.814,
+        41.458
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Cloud so white",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Cloud",
+        42.035,
+        42.598
+      ],
+      [
+        "so",
+        42.598,
+        43.172
+      ],
+      [
+        "white",
+        43.172,
+        43.583
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Sway to the left",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Sway",
+        44.258,
+        44.974
+      ],
+      [
+        "to",
+        44.993,
+        45.24
+      ],
+      [
+        "the",
+        45.302,
+        45.498
+      ],
+      [
+        "left",
+        45.498,
+        45.998
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Sway to the right",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Sway",
+        46.654,
+        47.294
+      ],
+      [
+        "to",
+        47.3,
+        47.55
+      ],
+      [
+        "the",
+        47.622,
+        47.889
+      ],
+      [
+        "right",
+        47.889,
+        48.289
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Sun up high",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Sun",
+        48.978,
+        49.582
+      ],
+      [
+        "up",
+        49.719,
+        50.128
+      ],
+      [
+        "high",
+        50.128,
+        50.589
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Cloud drifts by",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Cloud",
+        51.379,
+        51.975
+      ],
+      [
+        "drifts",
+        51.975,
+        52.536
+      ],
+      [
+        "by",
+        52.536,
+        53.054
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave to the sun",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Wave",
+        53.681,
+        54.294
+      ],
+      [
+        "to",
+        54.294,
+        54.574
+      ],
+      [
+        "the",
+        54.577,
+        54.73
+      ],
+      [
+        "sun",
+        54.73,
+        55.333
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave to the sky",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Wave",
+        56.001,
+        57.177
+      ],
+      [
+        "to",
+        57.177,
+        57.756
+      ],
+      [
+        "the",
+        57.756,
+        58.236
+      ],
+      [
+        "sky",
+        58.236,
+        58.945
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Goodbye, sun",
+    "section": "Outro",
+    "words": [
+      [
+        "Goodbye,",
+        61.78,
+        62.814
+      ],
+      [
+        "sun",
+        62.814,
+        63.688
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Goodbye, cloud",
+    "section": "Outro",
+    "words": [
+      [
+        "Goodbye,",
+        66.357,
+        67.528
+      ],
+      [
+        "cloud",
+        67.528,
+        68.745
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave without a sound",
+    "section": "Outro",
+    "words": [
+      [
+        "Wave",
+        69.907,
+        72.173
+      ],
+      [
+        "without",
+        72.173,
+        73.44
+      ],
+      [
+        "a",
+        73.44,
+        74.408
+      ],
+      [
+        "sound",
+        74.408,
+        75.461
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

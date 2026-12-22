@@ -1,0 +1,16 @@
+{
+  "automation_id": "1a9ff939-b41d-4eca-bd80-522cbd58f510",
+  "name": "모모타임 12월 21일 해와 구름 업로드 재개",
+  "enabled": true,
+  "next_run_seoul": "2026-12-23T13:00:00+09:00",
+  "workspace_path": "/Users/dream/dev/momo_youtube",
+  "scope": [
+    "ep39",
+    "ep40"
+  ],
+  "generation_allowed": false,
+  "run_verified": false,
+  "execution": "Orca local workspace",
+  "result_destination": "Orca automation run in the existing local workspace",
+  "one_date_precheck": true
+}

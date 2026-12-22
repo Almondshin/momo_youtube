@@ -1,0 +1,39 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -10,
+    "p90_abs": 137
+  },
+  "resolved_words": 76,
+  "total_words": 76,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 19.333,
+      "section": "Verse 1",
+      "beat": 0.07,
+      "median": 3.22,
+      "beats": 0.85,
+      "text": "Into the light"
+    },
+    {
+      "kind": "phase",
+      "line": 22,
+      "t": 69.838,
+      "section": "Outro",
+      "beat": 3.2,
+      "median": 1.42,
+      "beats": 1.78,
+      "text": "Wave without a sound"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 76,
+    "heard_words": 76,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -31,
+    "p90_abs": 97
+  },
+  "resolved_words": 50,
+  "total_words": 50,
+  "review_flags": [
+    {
+      "kind": "lag",
+      "line": 5,
+      "t": 16.539,
+      "word": "노란",
+      "t0": 16.853,
+      "ms": 314,
+      "text": "노란 해를 봐"
+    },
+    {
+      "kind": "phase",
+      "line": 13,
+      "t": 44.366,
+      "section": "Verse 2",
+      "beat": 3.72,
+      "median": 0.4,
+      "beats": -0.68,
+      "text": "하얀 구름 봐"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 50,
+    "heard_words": 50,
+    "matched": 0.96,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

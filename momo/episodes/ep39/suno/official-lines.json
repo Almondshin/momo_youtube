@@ -1,0 +1,413 @@
+[
+  {
+    "text": "해가 방긋",
+    "section": "Chorus",
+    "words": [
+      [
+        "해가",
+        1.33,
+        1.763
+      ],
+      [
+        "방긋",
+        1.91,
+        2.652
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "구름 둥실",
+    "section": "Chorus",
+    "words": [
+      [
+        "구름",
+        3.095,
+        3.712
+      ],
+      [
+        "둥실",
+        3.846,
+        4.508
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "방긋방긋 둥실둥실",
+    "section": "Chorus",
+    "words": [
+      [
+        "방긋방긋",
+        5.273,
+        6.188
+      ],
+      [
+        "둥실둥실",
+        6.237,
+        7.239
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "하늘에서 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "하늘에서",
+        7.287,
+        8.108
+      ],
+      [
+        "안녕",
+        8.265,
+        8.743
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "해가 떴어요",
+    "section": "Verse 1",
+    "words": [
+      [
+        "해가",
+        13.094,
+        13.615
+      ],
+      [
+        "떴어요",
+        13.857,
+        15.02
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "노란 해를 봐",
+    "section": "Verse 1",
+    "words": [
+      [
+        "노란",
+        17.076,
+        17.76
+      ],
+      [
+        "해를",
+        17.768,
+        18.579
+      ],
+      [
+        "봐",
+        18.765,
+        18.845
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손가락 동그라미",
+    "section": "Verse 1",
+    "words": [
+      [
+        "손가락",
+        20.761,
+        22.063
+      ],
+      [
+        "동그라미",
+        22.699,
+        24.112
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "방긋 웃어요",
+    "section": "Verse 1",
+    "words": [
+      [
+        "방긋",
+        24.956,
+        25.728
+      ],
+      [
+        "웃어요",
+        25.821,
+        26.733
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "해가 방긋",
+    "section": "Chorus",
+    "words": [
+      [
+        "해가",
+        28.782,
+        29.212
+      ],
+      [
+        "방긋",
+        29.352,
+        30.059
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "구름 둥실",
+    "section": "Chorus",
+    "words": [
+      [
+        "구름",
+        30.562,
+        31.214
+      ],
+      [
+        "둥실",
+        31.301,
+        32.02
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "방긋방긋 둥실둥실",
+    "section": "Chorus",
+    "words": [
+      [
+        "방긋방긋",
+        32.731,
+        33.642
+      ],
+      [
+        "둥실둥실",
+        33.698,
+        34.733
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "하늘에서 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "하늘에서",
+        34.741,
+        35.592
+      ],
+      [
+        "안녕",
+        35.724,
+        36.598
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "구름이 보여요",
+    "section": "Verse 2",
+    "words": [
+      [
+        "구름이",
+        40.809,
+        41.476
+      ],
+      [
+        "보여요",
+        41.562,
+        42.667
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "하얀 구름 봐",
+    "section": "Verse 2",
+    "words": [
+      [
+        "하얀",
+        44.495,
+        45.254
+      ],
+      [
+        "구름",
+        45.511,
+        46.173
+      ],
+      [
+        "봐",
+        46.208,
+        46.425
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "두 손을 살랑살랑",
+    "section": "Verse 2",
+    "words": [
+      [
+        "두",
+        48.615,
+        48.894
+      ],
+      [
+        "손을",
+        48.898,
+        49.338
+      ],
+      [
+        "살랑살랑",
+        49.338,
+        50.351
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "가볍게 흔들어",
+    "section": "Verse 2",
+    "words": [
+      [
+        "가볍게",
+        50.621,
+        51.251
+      ],
+      [
+        "흔들어",
+        51.379,
+        52.32
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "해가 방긋",
+    "section": "Final chorus",
+    "words": [
+      [
+        "해가",
+        56.216,
+        56.639
+      ],
+      [
+        "방긋",
+        56.794,
+        57.517
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "구름 둥실",
+    "section": "Final chorus",
+    "words": [
+      [
+        "구름",
+        58,
+        58.614
+      ],
+      [
+        "둥실",
+        58.66,
+        59.431
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "방긋방긋 둥실둥실",
+    "section": "Final chorus",
+    "words": [
+      [
+        "방긋방긋",
+        60.169,
+        61.111
+      ],
+      [
+        "둥실둥실",
+        61.111,
+        62.093
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "하늘에서 안녕",
+    "section": "Final chorus",
+    "words": [
+      [
+        "하늘에서",
+        62.128,
+        62.974
+      ],
+      [
+        "안녕",
+        63.136,
+        63.633
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "해님 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "해님",
+        66.747,
+        67.533
+      ],
+      [
+        "안녕",
+        67.56,
+        68.035
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "구름 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "구름",
+        70.714,
+        71.444
+      ],
+      [
+        "안녕",
+        71.444,
+        71.949
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "내일 다시 봐",
+    "section": "Outro",
+    "words": [
+      [
+        "내일",
+        74.615,
+        75.725
+      ],
+      [
+        "다시",
+        75.81,
+        76.919
+      ],
+      [
+        "봐",
+        79.432,
+        79.534
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

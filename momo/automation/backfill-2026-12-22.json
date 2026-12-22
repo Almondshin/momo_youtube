@@ -1,6 +1,6 @@
 {
   "request_date": "2026-12-22",
-  "status": "producing_masters_after_channel_recovery",
+  "status": "10_public_verified_2_ready_channel_upload_limit",
   "channel_id": "UCAI7Voo0OwG-7sr1eZeN7dA",
   "dates": [
     {
@@ -27,6 +27,32 @@
           "ep05",
           "c03"
         ]
+      ],
+      "verified_uploads": [
+        {
+          "ep": "ep29",
+          "language": "ko",
+          "title": "딸기 톡, 포도 톡 | 따라 부르는 유아 동요 | 모모타임",
+          "url": "https://www.youtube.com/watch?v=JGnXWHBgEhY",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLHfQPAU3ZVb8",
+          "playlist_member": true,
+          "duration_seconds": 79.267
+        },
+        {
+          "ep": "ep30",
+          "language": "en",
+          "title": "Little Berry, Hello! | Toddler Sing-Along | Momo Time",
+          "url": "https://www.youtube.com/watch?v=3EeLwnvyO6U",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLTOO0Q-QSj5I",
+          "playlist_member": true,
+          "duration_seconds": 80.967
+        }
       ]
     },
     {
@@ -45,6 +71,32 @@
           "ep09",
           "c19"
         ]
+      ],
+      "verified_uploads": [
+        {
+          "ep": "ep31",
+          "language": "ko",
+          "title": "배는 둥실, 비행기는 슝 | 따라 부르는 유아 동요 | 모모타임",
+          "url": "https://www.youtube.com/watch?v=C0OZneOayk8",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLHfQPAU3ZVb8",
+          "playlist_member": true,
+          "duration_seconds": 67.367
+        },
+        {
+          "ep": "ep32",
+          "language": "en",
+          "title": "Float, Little Boat | Toddler Sing-Along | Momo Time",
+          "url": "https://www.youtube.com/watch?v=H9dS_Qj5ND8",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLTOO0Q-QSj5I",
+          "playlist_member": true,
+          "duration_seconds": 81.833
+        }
       ]
     },
     {
@@ -67,6 +119,32 @@
           "ep07",
           "c23"
         ]
+      ],
+      "verified_uploads": [
+        {
+          "ep": "ep33",
+          "language": "ko",
+          "title": "비누야, 거품아 | 따라 부르는 유아 동요 | 모모타임",
+          "url": "https://www.youtube.com/watch?v=jO_JaZjBVo8",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLHfQPAU3ZVb8",
+          "playlist_member": true,
+          "duration_seconds": 80.033
+        },
+        {
+          "ep": "ep34",
+          "language": "en",
+          "title": "Bubble, Bubble, Pop | Toddler Sing-Along | Momo Time",
+          "url": "https://www.youtube.com/watch?v=3lCvD8nwlpg",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLTOO0Q-QSj5I",
+          "playlist_member": true,
+          "duration_seconds": 67.333
+        }
       ]
     },
     {
@@ -89,6 +167,32 @@
           "ep06",
           "c20"
         ]
+      ],
+      "verified_uploads": [
+        {
+          "ep": "ep35",
+          "language": "ko",
+          "title": "말은 다그닥, 닭은 꼬꼬 | 따라 부르는 유아 동요 | 모모타임",
+          "url": "https://www.youtube.com/watch?v=uYEXammJUVE",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLHfQPAU3ZVb8",
+          "playlist_member": true,
+          "duration_seconds": 74.467
+        },
+        {
+          "ep": "ep36",
+          "language": "en",
+          "title": "A Nod from the Hen | Toddler Sing-Along | Momo Time",
+          "url": "https://www.youtube.com/watch?v=CFwuHAr1jJs",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLTOO0Q-QSj5I",
+          "playlist_member": true,
+          "duration_seconds": 81.833
+        }
       ]
     },
     {
@@ -115,6 +219,32 @@
           "ep10",
           "c25"
         ]
+      ],
+      "verified_uploads": [
+        {
+          "ep": "ep37",
+          "language": "ko",
+          "title": "책 한 권, 곰 인형 하나 | 따라 부르는 유아 동요 | 모모타임",
+          "url": "https://www.youtube.com/watch?v=aV2FcvtpcTI",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLHfQPAU3ZVb8",
+          "playlist_member": true,
+          "duration_seconds": 75.3
+        },
+        {
+          "ep": "ep38",
+          "language": "en",
+          "title": "Teddy, Meet My Book | Toddler Sing-Along | Momo Time",
+          "url": "https://www.youtube.com/watch?v=wZLyGmBh4bY",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLTOO0Q-QSj5I",
+          "playlist_member": true,
+          "duration_seconds": 80.8
+        }
       ]
     },
     {
@@ -137,12 +267,13 @@
           "ep08",
           "c22"
         ]
-      ]
+      ],
+      "verified_uploads": []
     }
   ],
   "new_generation_requests": 12,
   "new_downloads": 12,
-  "new_uploads": 0,
+  "new_uploads": 10,
   "suno_preflight": {
     "generation_credits": 2500,
     "download_credits": 20
@@ -152,8 +283,8 @@
     "credits": 1210.37
   },
   "youtube_preflight": {
-    "en": "invalid_grant: Bad Request",
-    "ko": "invalid_grant: Bad Request"
+    "ko": "Momo Time UCAI7Voo0OwG-7sr1eZeN7dA verified",
+    "en": "Momo Time UCAI7Voo0OwG-7sr1eZeN7dA verified"
   },
   "reviewer": "agent",
   "prepared_lyrics": 12,
@@ -169,7 +300,7 @@
     "status": "failed",
     "error_raw": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
   },
-  "resume": "Verify same channel in both languages and compare against remote uploads before submitting pending official Suno requests. Use saved per-episode idempotency keys. Confirm each WAV download in the existing balance under standing authorization 2026-11-16.",
+  "resume": "Resume the saved ep39 and ep40 masters in the registered local Orca automation after the documented YouTube 24-hour wait. First compare local and remote upload records. No new media generation or download needed.",
   "oauth_recheck_after_user_report": {
     "checked_at": "2026-12-22T12:24:05+09:00",
     "status": "no_new_credentials_saved",
@@ -229,5 +360,89 @@
       "reason": "rate_limited",
       "retry_after_seconds": 1
     }
-  ]
+  ],
+  "rendered_master_count": 12,
+  "api_verified_public_count": 10,
+  "last_verified_at": "2026-12-22T12:46:48+09:00",
+  "unattended_execution_verified": false,
+  "initial_youtube_preflight": {
+    "en": "invalid_grant: Bad Request",
+    "ko": "invalid_grant: Bad Request"
+  },
+  "balance_receipt": "backfill-balances-2026-12-22.json",
+  "agent_qa": {
+    "rendered_masters": 12,
+    "final_video_format": "1920x1080 H.264 at 30 fps with 48 kHz stereo AAC",
+    "separate_vocal_recognition": true,
+    "official_word_alignment": true,
+    "per_cut_and_final_frame_review": true,
+    "original_suno_wavs_retained": 12,
+    "pipeline_regression_checks": {
+      "passed": 18,
+      "failed": 0,
+      "warnings": 0,
+      "isolated_fixture": true
+    },
+    "shortened_instrumental_breaks": [
+      "ep31",
+      "ep34",
+      "ep37"
+    ]
+  },
+  "api_receipt": "backfill-youtube-verification-2026-12-22.json",
+  "pending_uploads": [
+    {
+      "ep": "ep39",
+      "language": "ko",
+      "title": "해가 방긋, 구름 둥실 | 따라 부르는 유아 동요 | 모모타임",
+      "master": "momo/episodes/ep39/out/ep39_ko.mp4",
+      "sha256": "c48823423dbbe31eff3fbd95586ffd044ee9478236d9c5e86e170fde83e6b389",
+      "duration_seconds": 81.633333,
+      "playlist_id": "PLHfQPAU3ZVb8",
+      "status": "upload_failed_channel_limit",
+      "review_status": "passed"
+    },
+    {
+      "ep": "ep40",
+      "language": "en",
+      "title": "Sun Up High, Cloud Drifts By | Toddler Sing-Along | Momo Time",
+      "master": "momo/episodes/ep40/out/ep40_en.mp4",
+      "sha256": "bae9f29bc42da5fc237d4103992ffa44420b8d4b73e5b169aa2047472eaae4b0",
+      "duration_seconds": 81.6,
+      "playlist_id": "PLTOO0Q-QSj5I",
+      "status": "ready_not_submitted",
+      "review_status": "passed"
+    }
+  ],
+  "last_upload_error": {
+    "episode": "ep39",
+    "language": "ko",
+    "stage": "videos.insert",
+    "http_status": 400,
+    "reason": "uploadLimitExceeded",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "ep40_upload_attempted": false
+  },
+  "resume_automation": {
+    "automation_id": "1a9ff939-b41d-4eca-bd80-522cbd58f510",
+    "name": "모모타임 12월 21일 해와 구름 업로드 재개",
+    "enabled": true,
+    "next_run_seoul": "2026-12-23T13:00:00+09:00",
+    "workspace_path": "/Users/dream/dev/momo_youtube",
+    "scope": [
+      "ep39",
+      "ep40"
+    ],
+    "generation_allowed": false,
+    "run_verified": false,
+    "execution": "Orca local workspace",
+    "result_destination": "Orca automation run in the existing local workspace",
+    "one_date_precheck": true
+  },
+  "costs": {
+    "suno_generation_credits": 120,
+    "suno_download_credits": 12,
+    "higgsfield_credits": 0,
+    "extra_payment": 0
+  }
 }

@@ -8,7 +8,7 @@
   },
   "shared_visual_sets_per_run": 1,
   "expected_runtime": "current Mac awake and Orca running",
-  "activation_status": "enabled_scheduled_production_verified_scheduler_completion_pending",
+  "activation_status": "enabled_channel_upload_limit_backfill_recovery_scheduled",
   "authorizations": [
     "User requested fully automated Monday/Friday production at 09:00 KST, completion-based upload, one channel with language playlists.",
     "2026-11-16: User explicitly delegates all content selection and review; upload without asking for inspection.",
@@ -29,55 +29,48 @@
     "2026-11-27: Suno Pro and Higgsfield Plus official tools connected; YouTube expired credentials reauthorized with existing Google session and same channel. Remote current-date duplicate check passed.",
     "2026-11-27: ep25 KO and ep26 EN API-verified public, made for kids, processing succeeded and in language playlists. Six approved ep03 sources reused; Higgsfield 0/150. Suno generation 20 and downloads 2; balances verified.",
     "2026-11-27 after 09:00: Completed ep25/ep26 reverified through YouTube API and local upload checksums; duplicate generation/upload skipped with zero incremental cost. Scheduler run 3 separately reports hooksReviewBlocked.",
-    "2026-11-30: Scheduled Orca run 4 dispatched and matched this terminal; official Suno and Higgsfield balances and both language channel credentials checked. ep27/ep28 API verified public, made for kids, processed, and in the language playlists. Suno generation 20/downloads 2; reused approved footage, Higgsfield 0/150. Scheduler final lifecycle receipt pending."
+    "2026-11-30: Scheduled Orca run 4 dispatched and matched this terminal; official Suno and Higgsfield balances and both language channel credentials checked. ep27/ep28 API verified public, made for kids, processed, and in the language playlists. Suno generation 20/downloads 2; reused approved footage, Higgsfield 0/150. Scheduler final lifecycle receipt pending.",
+    "2026-12-22: Restored YouTube channel credentials, generated twelve songs and verified ten new public made-for-kids uploads across both playlists. Last two completed masters are queued after uploadLimitExceeded."
   ],
   "blocking_checks": [],
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-22",
   "today": {
-    "date": "2026-11-30",
-    "status": "completed",
-    "run_record": "run-2026-11-30.json",
-    "scheduler_run_id": "26769b6a-5951-4c98-9c4d-43d769160747",
-    "episodes": [
-      "ep27",
-      "ep28"
+    "date": "2026-12-22",
+    "status": "10_public_verified_2_ready_channel_upload_limit",
+    "run_record": "backfill-2026-12-22.json",
+    "rendered_episodes": [
+      "ep29",
+      "ep30",
+      "ep31",
+      "ep32",
+      "ep33",
+      "ep34",
+      "ep35",
+      "ep36",
+      "ep37",
+      "ep38",
+      "ep39",
+      "ep40"
     ],
     "uploaded_episodes": [
-      "ep27",
-      "ep28"
+      "ep29",
+      "ep30",
+      "ep31",
+      "ep32",
+      "ep33",
+      "ep34",
+      "ep35",
+      "ep36",
+      "ep37",
+      "ep38"
     ],
-    "resume_existing_record": true,
-    "avoid_duplicate_today": true,
-    "new_pair_complete": true,
-    "new_pair": [
-      {
-        "ep": "ep27",
-        "language": "ko",
-        "title": "소는 음메, 양은 매애 🐮🐑🐷 | 농장 동물 소리 동요 | 모모타임",
-        "url": "https://www.youtube.com/watch?v=1mwAZG8dEos",
-        "privacy": "public",
-        "made_for_kids": true,
-        "processing_status": "succeeded",
-        "playlist_id": "PLHfQPAU3ZVb8",
-        "duration_seconds": 67.5
-      },
-      {
-        "ep": "ep28",
-        "language": "en",
-        "title": "Who Says Moo? 🐮🐑🐷 | Farm Animal Sounds for Toddlers | Momo Time",
-        "url": "https://www.youtube.com/watch?v=_lKoxHZy2FA",
-        "privacy": "public",
-        "made_for_kids": true,
-        "processing_status": "succeeded",
-        "playlist_id": "PLTOO0Q-QSj5I",
-        "duration_seconds": 76.5
-      }
+    "pending_uploads": [
+      "ep39",
+      "ep40"
     ],
-    "completed_at": "2026-11-30T09:15:27.412117+09:00",
-    "last_verified_at": "2026-11-30T09:15:27.412117+09:00",
     "costs": {
-      "suno_generation_credits": 20,
-      "suno_download_credits": 2,
+      "suno_generation_credits": 120,
+      "suno_download_credits": 12,
       "higgsfield_credits": 0,
       "extra_payment": 0
     }
@@ -85,7 +78,7 @@
   "automation_id": "0946f1d5-d7b6-4828-849c-556bb3797735",
   "enabled": true,
   "scheduler": "Orca local_host_service",
-  "next_scheduled_slot_if_enabled": "2026-12-04T09:00:00+09:00",
+  "next_scheduled_slot_if_enabled": "2026-12-25T09:00:00+09:00",
   "review_policy": "agent_only",
   "upload_privacy": "public",
   "suno_download_policy": {
@@ -93,52 +86,36 @@
     "normal_one_credit_download": "standing_authorized_2026-11-16",
     "extra_purchase": false
   },
-  "next_run_at": "2026-12-04T09:00:00+09:00",
+  "next_run_at": "2026-12-25T09:00:00+09:00",
   "precheck": "/Users/dream/dev/momo_youtube/.venv/bin/python -c 'import sys; sys.path.insert(0,\"/Users/dream/dev/momo_youtube/momo\"); from youtube_check import main; sys.exit(max(main([\"--root\",\"/Users/dream/dev/momo_youtube/momo\",\"--lang\",lang]) for lang in (\"en\",\"ko\")))'",
   "verification_pending": [
-    "Nov 30 scheduled dispatch and both production uploads were verified in run 4. Its scheduler status at audit was dispatched, without a terminal completion receipt. Prior hooksReviewBlocked is historical.",
-    "Long-term unattended OAuth renewal remains unverified."
+    "The December 21 pair awaits actual YouTube upload and processing after the channel limit resets.",
+    "Long-term unattended OAuth renewal and the Dec 23 recovery run have not been verified."
   ],
   "last_completed_production": {
-    "date": "2026-11-30",
+    "date": "2026-12-22",
+    "scope": "December 4, 7, 11, 14 and 18 pairs publicly verified; December 21 pair rendered and pending upload.",
     "uploaded_episodes": [
-      "ep27",
-      "ep28"
+      "ep29",
+      "ep30",
+      "ep31",
+      "ep32",
+      "ep33",
+      "ep34",
+      "ep35",
+      "ep36",
+      "ep37",
+      "ep38"
     ],
-    "production_type": "Scheduled run 4, original bilingual farm animal songs using four approved ep06 visual sources.",
-    "new_pair": [
-      {
-        "ep": "ep27",
-        "language": "ko",
-        "title": "소는 음메, 양은 매애 🐮🐑🐷 | 농장 동물 소리 동요 | 모모타임",
-        "url": "https://www.youtube.com/watch?v=1mwAZG8dEos",
-        "privacy": "public",
-        "made_for_kids": true,
-        "processing_status": "succeeded",
-        "playlist_id": "PLHfQPAU3ZVb8",
-        "duration_seconds": 67.5
-      },
-      {
-        "ep": "ep28",
-        "language": "en",
-        "title": "Who Says Moo? 🐮🐑🐷 | Farm Animal Sounds for Toddlers | Momo Time",
-        "url": "https://www.youtube.com/watch?v=_lKoxHZy2FA",
-        "privacy": "public",
-        "made_for_kids": true,
-        "processing_status": "succeeded",
-        "playlist_id": "PLTOO0Q-QSj5I",
-        "duration_seconds": 76.5
-      }
-    ],
-    "new_pair_complete": true,
+    "run_record": "backfill-2026-12-22.json",
     "unattended_execution_verified": false
   },
-  "last_run_record": "run-2026-11-30.json",
+  "last_run_record": "backfill-2026-12-22.json",
   "scheduler_audit": "scheduler-audit-2026-11-30.json",
   "higgsfield_connection_recheck": "higgsfield-recheck-2026-11-23.json",
   "higgsfield_connection_record": "higgsfield-connection-2026-11-27.json",
-  "next_new_production_slot": "2026-12-04T09:00:00+09:00",
-  "scheduled_today_duplicate_policy": "Nov 30 KO and EN both verified public. Any retry for this date must skip production and upload.",
+  "next_new_production_slot": "2026-12-25T09:00:00+09:00",
+  "scheduled_today_duplicate_policy": "December 4 through 18 pairs are already public. December 21 recordings and both masters are final; reconcile their outstanding uploads before any new generation for those dates.",
   "last_duplicate_recheck": {
     "checked_at": "2026-11-27T00:05:15.693750+00:00",
     "status": "skipped_duplicate_production",
@@ -175,5 +152,15 @@
       "evidence": "connection-recheck-2026-11-27.json",
       "production_impact_today": "none; ep25 and ep26 were already completed and remain public"
     }
-  ]
+  ],
+  "pending_publication": {
+    "episode_ids": [
+      "ep39",
+      "ep40"
+    ],
+    "reason": "uploadLimitExceeded",
+    "scheduled_recovery": "2026-12-23T13:00:00+09:00",
+    "evidence": "backfill-resume-2026-12-23.json",
+    "recovery_before_regeneration": true
+  }
 }

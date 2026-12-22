@@ -1,0 +1,34 @@
+{
+  "episode": "ep39",
+  "duration": 81.633333,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "81.633333",
+      "nb_frames": "2449"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "81.633333",
+      "nb_frames": "3828"
+    }
+  ],
+  "signal_events": [],
+  "integrated_lufs": "-14.04",
+  "true_peak_dbtp": "-1.81",
+  "last_frame_sample_s": 81.583333,
+  "sha256": "c48823423dbbe31eff3fbd95586ffd044ee9478236d9c5e86e170fde83e6b389",
+  "picture_check": "Reviewed every cut midpoint, final frame and thumbnail; sun and cloud captions match the pictured subject.",
+  "source_window_max_s": 3.89,
+  "review_status": "passed",
+  "sound_check": "Official listening, word alignment, separated vocals and final encoded scan reviewed.",
+  "checked_at": "2026-12-22T12:46:10+09:00"
+}
