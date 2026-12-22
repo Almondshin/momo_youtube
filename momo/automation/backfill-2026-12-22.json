@@ -169,5 +169,29 @@
     "status": "failed",
     "error_raw": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
   },
-  "resume": "Verify same channel in both languages and compare against remote uploads before submitting pending official Suno requests. Use saved per-episode idempotency keys. Confirm each WAV download in the existing balance under standing authorization 2026-11-16."
+  "resume": "Verify same channel in both languages and compare against remote uploads before submitting pending official Suno requests. Use saved per-episode idempotency keys. Confirm each WAV download in the existing balance under standing authorization 2026-11-16.",
+  "oauth_recheck_after_user_report": {
+    "checked_at": "2026-12-22T12:24:05+09:00",
+    "status": "no_new_credentials_saved",
+    "errors": {
+      "ko": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+      "en": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+    },
+    "local_form_available": true
+  },
+  "thumbnails": {
+    "prepared": 12,
+    "reviewed": 12,
+    "size": [
+      1280,
+      720
+    ],
+    "text_position_adjusted": [
+      "ep35",
+      "ep36",
+      "ep39",
+      "ep40"
+    ],
+    "generated_media_tracked_in_git": false
+  }
 }
