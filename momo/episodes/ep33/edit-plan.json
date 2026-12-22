@@ -1,0 +1,322 @@
+[
+  {
+    "cut": "c04",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 2.306,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 2.306,
+    "end": 4.386,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.0,
+    "start": 4.386,
+    "end": 6.497,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c05",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.27,
+    "start": 6.497,
+    "end": 8.5345,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c06",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 8.5345,
+    "end": 10.572,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 10.572,
+    "end": 13.194,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c08",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.768,
+    "start": 13.194,
+    "end": 15.816,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c09",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.54,
+    "start": 15.816,
+    "end": 18.7318,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c10",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 18.7318,
+    "end": 21.6475,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c11",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.27,
+    "start": 21.6475,
+    "end": 24.5633,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c12",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.81,
+    "start": 24.5633,
+    "end": 27.479,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 27.479,
+    "end": 29.225,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c14",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.54,
+    "start": 29.225,
+    "end": 31.285,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c15",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.0,
+    "start": 31.285,
+    "end": 33.353,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c16",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 33.353,
+    "end": 35.421,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c17",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.81,
+    "start": 35.421,
+    "end": 37.783,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c18",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.0,
+    "start": 37.783,
+    "end": 40.145,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c19",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.27,
+    "start": 40.145,
+    "end": 42.9015,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c20",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.6335,
+    "start": 42.9015,
+    "end": 45.658,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c21",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 45.658,
+    "end": 47.873,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c22",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.27,
+    "start": 47.873,
+    "end": 49.958,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c23",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.54,
+    "start": 49.958,
+    "end": 53.0435,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c24",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 53.0435,
+    "end": 56.129,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c25",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.54,
+    "start": 56.129,
+    "end": 59.2145,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c26",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.7965,
+    "start": 59.2145,
+    "end": 62.3,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 62.3,
+    "end": 64.3675,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c28",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.81,
+    "start": 64.3675,
+    "end": 66.435,
+    "keyword": "비누",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c29",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.81,
+    "start": 66.435,
+    "end": 68.5155,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c30",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.0,
+    "start": 68.5155,
+    "end": 70.596,
+    "keyword": "거품",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c31",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.0,
+    "start": 70.596,
+    "end": 73.7407,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c32",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 73.7407,
+    "end": 76.8853,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c33",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.27,
+    "start": 76.8853,
+    "end": 80.03,
+    "keyword": "",
+    "source_window_end": 3.95
+  }
+]

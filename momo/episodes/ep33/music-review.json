@@ -1,0 +1,26 @@
+{
+  "reviewer": "agent",
+  "selected_take": 1,
+  "suno_id": "18a858bd-0992-45ac-84e1-a9223c043426",
+  "official_listen_file": "suno/listen-1.json",
+  "official_timed_lines": 23,
+  "independent_vocal_asr": {
+    "lyric_words": 52,
+    "heard_words": 54,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": [
+      {
+        "t0": 0.0,
+        "t1": 1.26,
+        "words": "다음 영상에서 만나요."
+      }
+    ]
+  },
+  "song_start_seconds": 0,
+  "first_aligned_word_s": 2.406,
+  "last_aligned_word_s": 76.886,
+  "duration": 80.03,
+  "targeted_listening": "suno/targeted-review.json"
+}

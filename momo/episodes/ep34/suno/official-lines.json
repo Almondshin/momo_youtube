@@ -1,0 +1,538 @@
+[
+  {
+    "text": "Soap in my hands",
+    "section": "Chorus",
+    "words": [
+      [
+        "Soap",
+        1.462,
+        1.84
+      ],
+      [
+        "in",
+        1.873,
+        2.137
+      ],
+      [
+        "my",
+        2.137,
+        2.386
+      ],
+      [
+        "hands",
+        2.386,
+        2.959
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubbles on top",
+    "section": "Chorus",
+    "words": [
+      [
+        "Bubbles",
+        3.665,
+        4.56
+      ],
+      [
+        "on",
+        4.584,
+        4.759
+      ],
+      [
+        "top",
+        4.835,
+        5.075
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Rub a little circle",
+    "section": "Chorus",
+    "words": [
+      [
+        "Rub",
+        6.071,
+        6.64
+      ],
+      [
+        "a",
+        6.661,
+        6.808
+      ],
+      [
+        "little",
+        6.901,
+        7.454
+      ],
+      [
+        "circle",
+        7.454,
+        8.046
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubble, bubble, pop",
+    "section": "Chorus",
+    "words": [
+      [
+        "Bubble,",
+        8.465,
+        8.945
+      ],
+      [
+        "bubble,",
+        9.317,
+        9.92
+      ],
+      [
+        "pop",
+        9.95,
+        10.19
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Soap goes sliding",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Soap",
+        11.008,
+        11.49
+      ],
+      [
+        "goes",
+        11.656,
+        12.185
+      ],
+      [
+        "sliding",
+        12.185,
+        12.935
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Round and round",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Round",
+        13.153,
+        13.84
+      ],
+      [
+        "and",
+        13.87,
+        14.265
+      ],
+      [
+        "round",
+        14.363,
+        14.763
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Palm to palm",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Palm",
+        15.915,
+        16.235
+      ],
+      [
+        "to",
+        16.518,
+        16.678
+      ],
+      [
+        "palm",
+        16.863,
+        17.183
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "What a funny sound",
+    "section": "Verse 1",
+    "words": [
+      [
+        "What",
+        17.693,
+        18.013
+      ],
+      [
+        "a",
+        18.015,
+        18.198
+      ],
+      [
+        "funny",
+        18.209,
+        18.862
+      ],
+      [
+        "sound",
+        19.071,
+        19.485
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Soap in my hands",
+    "section": "Chorus",
+    "words": [
+      [
+        "Soap",
+        20.584,
+        20.96
+      ],
+      [
+        "in",
+        21.007,
+        21.167
+      ],
+      [
+        "my",
+        21.237,
+        21.471
+      ],
+      [
+        "hands",
+        21.489,
+        22.067
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubbles on top",
+    "section": "Chorus",
+    "words": [
+      [
+        "Bubbles",
+        22.849,
+        23.694
+      ],
+      [
+        "on",
+        23.714,
+        23.933
+      ],
+      [
+        "top",
+        23.979,
+        24.219
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Rub a little circle",
+    "section": "Chorus",
+    "words": [
+      [
+        "Rub",
+        25.208,
+        25.773
+      ],
+      [
+        "a",
+        25.789,
+        25.949
+      ],
+      [
+        "little",
+        26.033,
+        26.584
+      ],
+      [
+        "circle",
+        26.584,
+        27.187
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubble, bubble, pop",
+    "section": "Chorus",
+    "words": [
+      [
+        "Bubble,",
+        27.652,
+        28.132
+      ],
+      [
+        "bubble,",
+        28.456,
+        28.936
+      ],
+      [
+        "pop",
+        29.101,
+        29.341
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubbles go floating",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Bubbles",
+        30.297,
+        30.85
+      ],
+      [
+        "go",
+        30.85,
+        31.145
+      ],
+      [
+        "floating",
+        31.323,
+        32.068
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubbles go pop",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Bubbles",
+        32.384,
+        33.253
+      ],
+      [
+        "go",
+        33.253,
+        33.602
+      ],
+      [
+        "pop",
+        33.82,
+        34.06
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Rinse with water",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Rinse",
+        35.002,
+        35.613
+      ],
+      [
+        "with",
+        35.627,
+        36.168
+      ],
+      [
+        "water",
+        36.168,
+        36.66
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Drip, drip, drop",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Drip,",
+        37.093,
+        37.414
+      ],
+      [
+        "drip,",
+        37.709,
+        38.029
+      ],
+      [
+        "drop",
+        38.25,
+        38.649
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Soap in my hands",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Soap",
+        58.849,
+        59.24
+      ],
+      [
+        "in",
+        59.3,
+        59.491
+      ],
+      [
+        "my",
+        59.491,
+        59.774
+      ],
+      [
+        "hands",
+        59.804,
+        60.325
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubbles on top",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Bubbles",
+        61.11,
+        61.934
+      ],
+      [
+        "on",
+        61.967,
+        62.201
+      ],
+      [
+        "top",
+        62.275,
+        62.515
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Rub a little circle",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Rub",
+        63.446,
+        64.013
+      ],
+      [
+        "a",
+        64.04,
+        64.222
+      ],
+      [
+        "little",
+        64.336,
+        64.835
+      ],
+      [
+        "circle",
+        64.835,
+        65.443
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bubble, bubble, pop",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Bubble,",
+        65.908,
+        66.388
+      ],
+      [
+        "bubble,",
+        66.77,
+        67.25
+      ],
+      [
+        "pop",
+        67.347,
+        67.587
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bye-bye, bubbles",
+    "section": "Outro",
+    "words": [
+      [
+        "Bye-bye,",
+        68.57,
+        69.592
+      ],
+      [
+        "bubbles",
+        69.731,
+        70.331
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bye-bye, soap",
+    "section": "Outro",
+    "words": [
+      [
+        "Bye-bye,",
+        71.267,
+        71.913
+      ],
+      [
+        "soap",
+        72.046,
+        72.533
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Clean hands wave hello",
+    "section": "Outro",
+    "words": [
+      [
+        "Clean",
+        73.881,
+        74.328
+      ],
+      [
+        "hands",
+        74.396,
+        75.116
+      ],
+      [
+        "wave",
+        75.586,
+        76.684
+      ],
+      [
+        "hello",
+        76.778,
+        78.154
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "cut": "c04",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 1.234,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 1.234,
+    "end": 3.538,
+    "keyword": "SOAP",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.0,
+    "start": 3.538,
+    "end": 5.908,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c05",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.27,
+    "start": 5.908,
+    "end": 8.347,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c06",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.27,
+    "start": 8.347,
+    "end": 10.792,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 10.792,
+    "end": 13.053,
+    "keyword": "SOAP",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c08",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.54,
+    "start": 13.053,
+    "end": 15.4803,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c09",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 15.4803,
+    "end": 17.9077,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c10",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.54,
+    "start": 17.9077,
+    "end": 20.335,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c11",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.81,
+    "start": 20.335,
+    "end": 22.66,
+    "keyword": "SOAP",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c12",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.81,
+    "start": 22.66,
+    "end": 25.015,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c13",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.81,
+    "start": 25.015,
+    "end": 27.464,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c14",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.0,
+    "start": 27.464,
+    "end": 29.9283,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c15",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.27,
+    "start": 29.9283,
+    "end": 32.3927,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c16",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.54,
+    "start": 32.3927,
+    "end": 34.857,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c17",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.0,
+    "start": 34.857,
+    "end": 37.99,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c18",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.0,
+    "start": 37.99,
+    "end": 41.123,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c19",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.757,
+    "start": 41.123,
+    "end": 44.256,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c20",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.27,
+    "start": 44.256,
+    "end": 46.6,
+    "keyword": "SOAP",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c21",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.0,
+    "start": 46.6,
+    "end": 48.935,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c22",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.27,
+    "start": 48.935,
+    "end": 51.39,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c23",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.27,
+    "start": 51.39,
+    "end": 54.4105,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c24",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.54,
+    "start": 54.4105,
+    "end": 57.431,
+    "keyword": "BUBBLES",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c25",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.54,
+    "start": 57.431,
+    "end": 59.352,
+    "keyword": "SOAP",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c26",
+    "source": "c04",
+    "source_cut": "c23",
+    "at": 0.54,
+    "start": 59.352,
+    "end": 62.0104,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c01",
+    "source_cut": "c09",
+    "at": 0.7316,
+    "start": 62.0104,
+    "end": 64.6688,
+    "keyword": "",
+    "source_window_end": 3.45
+  },
+  {
+    "cut": "c28",
+    "source": "c02",
+    "source_cut": "c16",
+    "at": 0.81,
+    "start": 64.6688,
+    "end": 67.3272,
+    "keyword": "",
+    "source_window_end": 3.95
+  }
+]

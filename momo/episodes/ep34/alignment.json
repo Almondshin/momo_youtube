@@ -1,0 +1,571 @@
+{
+ "lines": [
+  {
+   "text": "Soap in my hands",
+   "section": "Chorus",
+   "words": [
+    [
+     "Soap",
+     0.0,
+     1.92
+    ],
+    [
+     "in",
+     1.92,
+     2.06
+    ],
+    [
+     "my",
+     2.06,
+     2.34
+    ],
+    [
+     "hands",
+     2.34,
+     3.12
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Bubbles on top",
+   "section": "Chorus",
+   "words": [
+    [
+     "Bubbles",
+     3.12,
+     4.48
+    ],
+    [
+     "on",
+     4.48,
+     4.74
+    ],
+    [
+     "top",
+     4.74,
+     5.1
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Rub a little circle",
+   "section": "Chorus",
+   "words": [
+    [
+     "Rub",
+     5.1,
+     6.22
+    ],
+    [
+     "a",
+     6.22,
+     6.86
+    ],
+    [
+     "little",
+     6.86,
+     7.32
+    ],
+    [
+     "circle",
+     7.32,
+     7.94
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Bubble, bubble, pop",
+   "section": "Chorus",
+   "words": [
+    [
+     "Bubble,",
+     7.94,
+     9.04
+    ],
+    [
+     "bubble,",
+     9.3,
+     9.64
+    ],
+    [
+     "pop",
+     9.64,
+     10.12
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Soap goes sliding",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Soap",
+     10.12,
+     11.5
+    ],
+    [
+     "goes",
+     11.5,
+     12.1
+    ],
+    [
+     "sliding",
+     12.1,
+     12.8
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Round and round",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Round",
+     12.8,
+     13.58
+    ],
+    [
+     "and",
+     13.58,
+     14.14
+    ],
+    [
+     "round",
+     14.14,
+     14.8
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Palm to palm",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Palm",
+     14.8,
+     16.24
+    ],
+    [
+     "to",
+     16.24,
+     16.64
+    ],
+    [
+     "palm",
+     16.64,
+     17.22
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "What a funny sound",
+   "section": "Verse 1",
+   "words": [
+    [
+     "What",
+     17.22,
+     17.9
+    ],
+    [
+     "a",
+     17.9,
+     18.2
+    ],
+    [
+     "funny",
+     18.2,
+     18.72
+    ],
+    [
+     "sound",
+     18.72,
+     19.54
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Soap in my hands",
+   "section": "Chorus",
+   "words": [
+    [
+     "Soap",
+     19.54,
+     21.0
+    ],
+    [
+     "in",
+     21.0,
+     21.18
+    ],
+    [
+     "my",
+     21.18,
+     21.46
+    ],
+    [
+     "hands",
+     21.46,
+     22.2
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Bubbles on top",
+   "section": "Chorus",
+   "words": [
+    [
+     "Bubbles",
+     22.2,
+     23.6
+    ],
+    [
+     "on",
+     23.6,
+     23.86
+    ],
+    [
+     "top",
+     23.86,
+     24.26
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Rub a little circle",
+   "section": "Chorus",
+   "words": [
+    [
+     "Rub",
+     24.26,
+     25.34
+    ],
+    [
+     "a",
+     25.34,
+     25.96
+    ],
+    [
+     "little",
+     25.96,
+     26.44
+    ],
+    [
+     "circle",
+     26.44,
+     27.08
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Bubble, bubble, pop",
+   "section": "Chorus",
+   "words": [
+    [
+     "Bubble,",
+     27.08,
+     28.22
+    ],
+    [
+     "bubble,",
+     28.46,
+     28.76
+    ],
+    [
+     "pop",
+     29.0,
+     29.24
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Bubbles go floating",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Bubbles",
+     29.24,
+     30.74
+    ],
+    [
+     "go",
+     30.74,
+     31.04
+    ],
+    [
+     "floating",
+     31.04,
+     31.9
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Bubbles go pop",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Bubbles",
+     32.38,
+     33.02
+    ],
+    [
+     "go",
+     33.02,
+     33.5
+    ],
+    [
+     "pop",
+     33.5,
+     34.06
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Rinse with water",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Rinse",
+     34.06,
+     35.44
+    ],
+    [
+     "with",
+     35.44,
+     35.9
+    ],
+    [
+     "water",
+     35.9,
+     36.7
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Drip, drip, drop",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Drip,",
+     37.06,
+     37.32
+    ],
+    [
+     "drip,",
+     37.66,
+     37.88
+    ],
+    [
+     "drop",
+     38.28,
+     38.52
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Soap in my hands",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Soap",
+     58.56,
+     59.32
+    ],
+    [
+     "in",
+     59.32,
+     59.44
+    ],
+    [
+     "my",
+     59.44,
+     59.74
+    ],
+    [
+     "hands",
+     59.74,
+     60.5
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Bubbles on top",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Bubbles",
+     60.74,
+     61.82
+    ],
+    [
+     "on",
+     61.82,
+     62.18
+    ],
+    [
+     "top",
+     62.18,
+     62.52
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Rub a little circle",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Rub",
+     62.52,
+     63.62
+    ],
+    [
+     "a",
+     63.62,
+     64.24
+    ],
+    [
+     "little",
+     64.24,
+     64.72
+    ],
+    [
+     "circle",
+     64.72,
+     65.38
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Bubble, bubble, pop",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Bubble,",
+     65.74,
+     66.56
+    ],
+    [
+     "bubble,",
+     66.72,
+     67.12
+    ],
+    [
+     "pop",
+     67.34,
+     67.5
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Bye-bye, bubbles",
+   "section": "Outro",
+   "words": [
+    [
+     "Bye-bye,",
+     68.52,
+     69.38
+    ],
+    [
+     "bubbles",
+     69.38,
+     70.26
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Bye-bye, soap",
+   "section": "Outro",
+   "words": [
+    [
+     "Bye-bye,",
+     70.76,
+     71.76
+    ],
+    [
+     "soap",
+     71.76,
+     72.44
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Clean hands wave hello",
+   "section": "Outro",
+   "words": [
+    [
+     "Clean",
+     73.42,
+     74.1
+    ],
+    [
+     "hands",
+     74.1,
+     75.42
+    ],
+    [
+     "wave",
+     75.42,
+     76.3
+    ],
+    [
+     "hello",
+     76.3,
+     77.88
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  }
+ ],
+ "report": {
+  "lyric_words": 77,
+  "heard_words": 77,
+  "matched": 1.0,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}

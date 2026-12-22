@@ -1,0 +1,423 @@
+[
+  {
+    "text": "비누야 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "비누야",
+        2.447,
+        3.409
+      ],
+      [
+        "안녕",
+        3.535,
+        4.283
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "거품아 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "거품아",
+        4.495,
+        5.543
+      ],
+      [
+        "안녕",
+        5.598,
+        6.319
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "보글보글 동글동글",
+    "section": "Chorus",
+    "words": [
+      [
+        "보글보글",
+        6.597,
+        7.6
+      ],
+      [
+        "동글동글",
+        7.626,
+        8.588
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "우리 손 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "우리",
+        8.71,
+        9.098
+      ],
+      [
+        "손",
+        9.098,
+        9.36
+      ],
+      [
+        "안녕",
+        9.388,
+        9.775
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "비누를 손에",
+    "section": "Verse 1",
+    "words": [
+      [
+        "비누를",
+        10.702,
+        11.693
+      ],
+      [
+        "손에",
+        11.751,
+        12.504
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "살살 문질러",
+    "section": "Verse 1",
+    "words": [
+      [
+        "살살",
+        15.84,
+        15.891
+      ],
+      [
+        "문질러",
+        15.891,
+        16.679
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손바닥도 쓱쓱",
+    "section": "Verse 1",
+    "words": [
+      [
+        "손바닥도",
+        16.826,
+        17.912
+      ],
+      [
+        "쓱쓱",
+        17.912,
+        17.969
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손등에도 쓱쓱",
+    "section": "Verse 1",
+    "words": [
+      [
+        "손등에도",
+        17.912,
+        18.763
+      ],
+      [
+        "쓱쓱",
+        27.272,
+        27.512
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "비누야 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "비누야",
+        27.272,
+        28.198
+      ],
+      [
+        "안녕",
+        28.355,
+        29.086
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "거품아 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "거품아",
+        29.323,
+        30.356
+      ],
+      [
+        "안녕",
+        30.424,
+        31.125
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "보글보글 동글동글",
+    "section": "Chorus",
+    "words": [
+      [
+        "보글보글",
+        31.414,
+        32.413
+      ],
+      [
+        "동글동글",
+        32.435,
+        33.454
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "우리 손 안녕",
+    "section": "Chorus",
+    "words": [
+      [
+        "우리",
+        33.53,
+        33.91
+      ],
+      [
+        "손",
+        33.91,
+        34.254
+      ],
+      [
+        "안녕",
+        34.255,
+        34.61
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "거품이 톡톡",
+    "section": "Verse 2",
+    "words": [
+      [
+        "거품이",
+        35.578,
+        36.507
+      ],
+      [
+        "톡톡",
+        36.588,
+        37.325
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "거품이 몽글",
+    "section": "Verse 2",
+    "words": [
+      [
+        "거품이",
+        37.657,
+        38.611
+      ],
+      [
+        "몽글",
+        38.691,
+        39.458
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "물로 씻어요",
+    "section": "Verse 2",
+    "words": [
+      [
+        "물로",
+        39.655,
+        40.126
+      ],
+      [
+        "씻어요",
+        40.141,
+        40.917
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손을 활짝 펴",
+    "section": "Verse 2",
+    "words": [
+      [
+        "손을",
+        41.72,
+        42.259
+      ],
+      [
+        "활짝",
+        42.259,
+        42.77
+      ],
+      [
+        "펴",
+        42.77,
+        42.893
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "비누야 안녕",
+    "section": "Final chorus",
+    "words": [
+      [
+        "비누야",
+        45.908,
+        46.839
+      ],
+      [
+        "안녕",
+        46.988,
+        47.722
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "거품아 안녕",
+    "section": "Final chorus",
+    "words": [
+      [
+        "거품아",
+        47.958,
+        48.954
+      ],
+      [
+        "안녕",
+        49.057,
+        49.761
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "보글보글 동글동글",
+    "section": "Final chorus",
+    "words": [
+      [
+        "보글보글",
+        50.054,
+        51.053
+      ],
+      [
+        "동글동글",
+        51.053,
+        52.093
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "우리 손 안녕",
+    "section": "Final chorus",
+    "words": [
+      [
+        "우리",
+        52.161,
+        52.561
+      ],
+      [
+        "손",
+        52.561,
+        52.894
+      ],
+      [
+        "안녕",
+        52.899,
+        53.229
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "비누야 잘 가",
+    "section": "Outro",
+    "words": [
+      [
+        "비누야",
+        62.456,
+        63.397
+      ],
+      [
+        "잘",
+        63.478,
+        63.931
+      ],
+      [
+        "가",
+        63.931,
+        64.233
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "거품아 잘 가",
+    "section": "Outro",
+    "words": [
+      [
+        "거품아",
+        66.592,
+        67.613
+      ],
+      [
+        "잘",
+        67.632,
+        68.082
+      ],
+      [
+        "가",
+        68.082,
+        68.384
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "반짝이는 손",
+    "section": "Outro",
+    "words": [
+      [
+        "반짝이는",
+        70.793,
+        74.56
+      ],
+      [
+        "손",
+        74.806,
+        75.333
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

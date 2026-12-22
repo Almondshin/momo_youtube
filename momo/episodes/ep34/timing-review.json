@@ -1,0 +1,29 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -34,
+    "p90_abs": 135
+  },
+  "resolved_words": 73,
+  "total_words": 75,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 17.691,
+      "section": "Verse 1",
+      "beat": 0.97,
+      "median": 1.47,
+      "beats": -0.5,
+      "text": "What a funny sound"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 77,
+    "heard_words": 77,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

@@ -1,0 +1,49 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'momo/episodes/ep33/out/ep33_ko.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:01:20.03, start: 0.000000, bitrate: 5048 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 4842 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 197 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+  Stream #0:1(und): Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_silencedetect_0 @ 0x7aad03dbc0] silence_start: 79.4775
+[Parsed_silencedetect_0 @ 0x7aad03dbc0] silence_end: 80.033333 | silence_duration: 0.555833
+[Parsed_loudnorm_1 @ 0x7aad03dc80]
+{
+	"input_i" : "-14.04",
+	"input_tp" : "-1.97",
+	"input_lra" : "4.10",
+	"input_thresh" : "-24.13",
+	"output_i" : "-13.72",
+	"output_tp" : "-1.50",
+	"output_lra" : "3.80",
+	"output_thresh" : "-23.77",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.28"
+}
+[out#0/null @ 0x7aad03c300] video:994KiB audio:60025KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2401 fps=198 q=-0.0 Lsize=N/A time=00:01:20.10 bitrate=N/A speed=6.61x elapsed=0:00:12.11
