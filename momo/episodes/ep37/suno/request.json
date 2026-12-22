@@ -1,0 +1,13 @@
+{
+  "title": "책 한 권, 곰 인형 하나",
+  "lyrics": "[Chorus]\n책 한 권 여기\n곰 인형 하나\n이리 와 나란히\n방긋 웃어요\n\n[Verse 1]\n작은 파란 책\n표지를 보아요\n두 손을 모아서\n책처럼 펼쳐요\n\n[Chorus]\n책 한 권 여기\n곰 인형 하나\n이리 와 나란히\n방긋 웃어요\n\n[Verse 2]\n곰 인형 안녕\n폭신한 두 팔\n나도 두 팔 벌려\n꼬옥 안아요\n\n[Final chorus]\n책 한 권 여기\n곰 인형 하나\n이리 와 나란히\n방긋 웃어요\n\n[Outro]\n잘 자 작은 책\n잘 자 곰 인형\n꿈에서 만나",
+  "style": "102 BPM gentle yet buoyant Korean major pentatonic sway, plucked kalimba and felt piano. A long opening syllable and short tumbling response, clear light daylit vocal. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in Korean. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-18-ep37-original-01"
+}

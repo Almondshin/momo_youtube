@@ -1,0 +1,13 @@
+{
+  "title": "Bubble, Bubble, Pop",
+  "lyrics": "[Chorus]\nSoap in my hands\nBubbles on top\nRub a little circle\nBubble, bubble, pop\n\n[Verse 1]\nSoap goes sliding\nRound and round\nPalm to palm\nWhat a funny sound\n\n[Chorus]\nSoap in my hands\nBubbles on top\nRub a little circle\nBubble, bubble, pop\n\n[Verse 2]\nBubbles go floating\nBubbles go pop\nRinse with water\nDrip, drip, drop\n\n[Final chorus]\nSoap in my hands\nBubbles on top\nRub a little circle\nBubble, bubble, pop\n\n[Outro]\nBye-bye, bubbles\nBye-bye, soap\nClean hands wave hello",
+  "style": "Light 100 BPM bossa-nova nursery groove, gently syncopated soft shaker and nylon strings. A repeated low note followed by a sunny fourth up. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in English. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-11-ep34-original-01"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Teddy, Meet My Book",
+  "lyrics": "[Chorus]\nBook, book, open wide\nTeddy bear, sit by my side\nTurn a page and take a look\nTeddy, meet my little book\n\n[Verse 1]\nBook on the pillow\nBlue as the sky\nMake a book with your hands\nHold it up high\n\n[Chorus]\nBook, book, open wide\nTeddy bear, sit by my side\nTurn a page and take a look\nTeddy, meet my little book\n\n[Verse 2]\nTeddy bear, so soft\nTeddy bear, so small\nOpen up your arms\nA hug for us all\n\n[Final chorus]\nBook, book, open wide\nTeddy bear, sit by my side\nTurn a page and take a look\nTeddy, meet my little book\n\n[Outro]\nClose the book\nHug teddy bear\nSweet dreams everywhere",
+  "style": "114 BPM breezy straight nursery pop, quiet brushed snare and softly plucked harp. Bouncing paired eighth notes with a longer fourth-line resolution. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in English. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-18-ep38-original-01"
+}

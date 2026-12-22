@@ -1,0 +1,29 @@
+[
+  {
+    "source_episode": "ep06",
+    "source_cut": "c15",
+    "seconds": 4.041667,
+    "signal_events": []
+  },
+  {
+    "source_episode": "ep06",
+    "source_cut": "c22",
+    "seconds": 4.041667,
+    "signal_events": [
+      {
+        "event": "start",
+        "seconds": 3.583333
+      },
+      {
+        "event": "end",
+        "seconds": 3.958333
+      }
+    ]
+  },
+  {
+    "source_episode": "ep06",
+    "source_cut": "c20",
+    "seconds": 4.041667,
+    "signal_events": []
+  }
+]

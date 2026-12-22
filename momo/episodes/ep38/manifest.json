@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "ep": "ep38",
+  "status": "planning",
+  "languages": [
+    "en"
+  ],
+  "topic": {
+    "ko": "책과 곰 인형",
+    "en": "Book and Teddy Bear"
+  },
+  "benchmark": {
+    "channel_url": "https://www.youtube.com/@CoComelon",
+    "research_dir": null,
+    "chosen_axis": null
+  },
+  "title": {
+    "en": "Teddy, Meet My Book | Toddler Sing-Along | Momo Time"
+  },
+  "thumbnail": {
+    "cut": "c01",
+    "text": {
+      "en": "BOOK"
+    },
+    "text_pos": "top"
+  },
+  "bgm": null,
+  "upload": {
+    "en": {
+      "title": "Teddy, Meet My Book | Toddler Sing-Along | Momo Time",
+      "playlist_id": "PLTOO0Q-QSj5I",
+      "description": "Open your hands like a blue book and give yourself a hug when the teddy bear appears.\n\nSing the two names, point to each one on screen, and echo the short chorus.\n\n#BedtimeSong #Book #TeddyBear #MomoTime #ToddlerSongs #SingAlong #PreschoolMusic #NurseryRhymes #ToddlerMusic #KidsSongs",
+      "tags": [
+        "BedtimeSong",
+        "Book",
+        "TeddyBear",
+        "MomoTime",
+        "ToddlerSongs",
+        "SingAlong",
+        "PreschoolMusic",
+        "NurseryRhymes",
+        "ToddlerMusic",
+        "KidsSongs",
+        "Book and Teddy Bear",
+        "Teddy, Meet My Book"
+      ]
+    }
+  },
+  "credits": {
+    "estimate": 0,
+    "spent": 0,
+    "generations": 0,
+    "regenerations": 0,
+    "cap": 150
+  },
+  "notes": {
+    "scheduled_for": "2026-12-18",
+    "backfill_requested": "2026-12-22",
+    "paired_episode": "ep37",
+    "shared_visual_owner": "ep37",
+    "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
+    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "v_over_reason": "Source shots recur on sung keyword changes.",
+    "reviewed_visual_windows": {
+      "c01": {
+        "render_file": "clips/book-push.mp4",
+        "sha256": "daffb8f4e0a5174dc4c7fa7e89de74775c923ddaba2059b7a4c2a93b3fbd6fcf",
+        "from_s": 0,
+        "to_s": 3.9,
+        "framing": "slow push toward the book, 1.0 to 1.10x over 97 frames at 24 fps",
+        "ffmpeg_vf": "scale=3840:2160:flags=lanczos,zoompan=z='1+0.00105*on':x='iw*0.38*(1-1/zoom)':y='ih*0.52*(1-1/zoom)':d=1:s=1280x720:fps=24,format=yuv420p"
+      },
+      "c02": {
+        "from_s": 0,
+        "to_s": 3.942
+      },
+      "c03": {
+        "from_s": 0,
+        "to_s": 3.942
+      },
+      "c04": {
+        "from_s": 0,
+        "to_s": 3.8
+      }
+    },
+    "visual_handoff": "책 표지의 달에서 베개 옆 곰 인형으로 전환한다. 마지막 휴식 장면은 발성 뒤에 쓴다."
+  },
+  "song": {
+    "caption_mode": "keywords",
+    "track": {}
+  },
+  "cuts": [
+    {
+      "id": "c01",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "937cc595-d397-4b0b-94d0-cb8f1ac556c6",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055240_937cc595-d397-4b0b-94d0-cb8f1ac556c6.mp4",
+          "source_episode": "ep10",
+          "source_cut": "c07",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "666a083b-1da7-434e-a0e2-97b1bbda6a44",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053945_666a083b-1da7-434e-a0e2-97b1bbda6a44.png",
+          "source_episode": "ep10",
+          "source_cut": "c07",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BOOK"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    },
+    {
+      "id": "c02",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "83f824c3-3633-4bb9-a006-5204a31ce76b",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055612_83f824c3-3633-4bb9-a006-5204a31ce76b.mp4",
+          "source_episode": "ep10",
+          "source_cut": "c12",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "afe0b3a6-0f92-4080-98cc-3f75b4a05353",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054111_afe0b3a6-0f92-4080-98cc-3f75b4a05353.png",
+          "source_episode": "ep10",
+          "source_cut": "c12",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "TEDDY BEAR"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    },
+    {
+      "id": "c03",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "Ducky does two big happy hops on the blanket and flaps its tiny wings, its little beak stays closed, the bed and the pillow stay completely still",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "d9f4a129-8330-4229-9193-52e73ae02de2",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055612_d9f4a129-8330-4229-9193-52e73ae02de2.mp4",
+          "source_episode": "ep10",
+          "source_cut": "c14",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "76345f8c-f2f2-4660-93dc-012c313fd414",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054301_76345f8c-f2f2-4660-93dc-012c313fd414.png",
+          "source_episode": "ep10",
+          "source_cut": "c14",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c14",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    },
+    {
+      "id": "c04",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "00754378-167c-4ff0-8906-c9581fe5cfd7",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_060217_00754378-167c-4ff0-8906-c9581fe5cfd7.mp4",
+          "source_episode": "ep10",
+          "source_cut": "c25",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "a3d60d0c-28da-4a03-b224-32fb7f698f6a",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054653_a3d60d0c-28da-4a03-b224-32fb7f698f6a.png",
+          "source_episode": "ep10",
+          "source_cut": "c25",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold"
+    }
+  ]
+}

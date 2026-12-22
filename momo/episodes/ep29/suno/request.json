@@ -1,0 +1,13 @@
+{
+  "title": "딸기 톡, 포도 톡",
+  "lyrics": "[Chorus]\n딸기야 톡톡\n포도야 톡톡\n빨강 보라 안녕\n손가락 톡톡\n\n[Verse 1]\n딸기는 빨개\n여기 작은 딸기\n콕 하고 가리켜\n방긋 웃어요\n\n[Chorus]\n딸기야 톡톡\n포도야 톡톡\n빨강 보라 안녕\n손가락 톡톡\n\n[Verse 2]\n포도는 보라\n동글동글 포도\n손을 동그랗게\n함께 웃어요\n\n[Final chorus]\n딸기야 톡톡\n포도야 톡톡\n빨강 보라 안녕\n손가락 톡톡\n\n[Outro]\n딸기야 안녕\n포도야 안녕\n내일 또 만나",
+  "style": "108 BPM Korean acoustic polka in 2/4, woody clarinet, quiet guitar chuck, short two-syllable pickup and held answer. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in Korean. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-04-ep29-original-01"
+}

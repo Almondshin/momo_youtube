@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "ep": "ep35",
+  "status": "planning",
+  "languages": [
+    "ko"
+  ],
+  "topic": {
+    "ko": "말과 닭",
+    "en": "Horse and Hen"
+  },
+  "benchmark": {
+    "channel_url": "https://www.youtube.com/@CoComelon",
+    "research_dir": null,
+    "chosen_axis": null
+  },
+  "title": {
+    "ko": "말은 다그닥, 닭은 꼬꼬 | 따라 부르는 유아 동요 | 모모타임"
+  },
+  "thumbnail": {
+    "cut": "c01",
+    "text": {
+      "ko": "말"
+    },
+    "text_pos": "top"
+  },
+  "bgm": null,
+  "upload": {
+    "ko": {
+      "title": "말은 다그닥, 닭은 꼬꼬 | 따라 부르는 유아 동요 | 모모타임",
+      "playlist_id": "PLHfQPAU3ZVb8",
+      "description": "말의 발소리에 발을 번갈아 들고, 닭이 고개를 끄덕이면 함께 까딱해요.\n\n화면에서 두 가지 이름을 찾아보고 짧은 후렴을 함께 불러요.\n\n#농장동요 #말 #닭 #모모타임 #유아동요 #따라부르기 #아기동요 #두돌놀이 #어린이노래 #동요",
+      "tags": [
+        "농장동요",
+        "말",
+        "닭",
+        "모모타임",
+        "유아동요",
+        "따라부르기",
+        "아기동요",
+        "두돌놀이",
+        "어린이노래",
+        "동요",
+        "말과 닭",
+        "말은 다그닥, 닭은 꼬꼬"
+      ]
+    }
+  },
+  "credits": {
+    "estimate": 0,
+    "spent": 0,
+    "generations": 0,
+    "regenerations": 0,
+    "cap": 150
+  },
+  "notes": {
+    "scheduled_for": "2026-12-14",
+    "backfill_requested": "2026-12-22",
+    "paired_episode": "ep36",
+    "shared_visual_owner": "ep35",
+    "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
+    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "v_over_reason": "Source shots recur on sung keyword changes.",
+    "reviewed_visual_windows": {
+      "c01": {
+        "from_s": 0,
+        "to_s": 3.942
+      },
+      "c02": {
+        "from_s": 0,
+        "to_s": 3.5
+      },
+      "c03": {
+        "from_s": 0,
+        "to_s": 3.942
+      }
+    },
+    "visual_handoff": "말의 고개가 돌아오는 동작 뒤에 닭의 작은 고갯짓을 붙인다."
+  },
+  "song": {
+    "caption_mode": "keywords",
+    "track": {}
+  },
+  "cuts": [
+    {
+      "id": "c01",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round brown baby horse with a soft golden mane and tail, a white blaze on its nose and friendly big eyes, standing on the right half of the frame on the soft green grass in front of the white wooden fence of the sunny farmyard, the red barn softly blurred behind, bright blue sky, no other animals",
+      "motion": "the horse stays in place and keeps the same look; its golden mane and tail sway softly in the breeze, it gives one small nod, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "c6843b9b-693d-4a53-b19c-d77caf4ff298",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021120_c6843b9b-693d-4a53-b19c-d77caf4ff298.mp4",
+          "source_episode": "ep06",
+          "source_cut": "c15",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "94acb7bb-fec2-4be9-96b5-70ec765dcc99",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014018_94acb7bb-fec2-4be9-96b5-70ec765dcc99.png",
+          "source_episode": "ep06",
+          "source_cut": "c15",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "말"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c15",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    },
+    {
+      "id": "c02",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one round plump red-brown hen with a small red comb, a short yellow beak and friendly big eyes, standing on the right half of the frame on a small patch of golden straw on the soft green grass beside a little chicken coop of warm honey-brown wooden planks with a small wooden ramp in the sunny farmyard, the white wooden rail fence softly blurred behind, bright blue sky, no other animals",
+      "motion": "the hen stays in place and keeps the same look; its feathers ruffle softly, it gives one small head bob, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "e1f58b0e-07b6-42f8-ad70-dbbf17b5b026",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_e1f58b0e-07b6-42f8-ad70-dbbf17b5b026.mp4",
+          "source_episode": "ep06",
+          "source_cut": "c22",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "67be13ee-4788-472a-acfe-f9dda60ae54e",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014415_67be13ee-4788-472a-acfe-f9dda60ae54e.png",
+          "source_episode": "ep06",
+          "source_cut": "c22",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "닭"
+      },
+      "source_episode": "ep06",
+      "source_cut": "c22",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    },
+    {
+      "id": "c03",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the left half of the frame on the soft green grass of the sunny farmyard beside a small round blue pond, the white wooden fence and the red barn softly blurred behind, bright blue sky, happy face, tiny wings slightly raised, no other animals",
+      "motion": "Ducky does big happy hops in place and flaps its tiny wings, the pond ripples gently, soft sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "1b036fde-3f21-4ea4-9553-b1db20779254",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_021103_1b036fde-3f21-4ea4-9553-b1db20779254.mp4",
+          "source_episode": "ep06",
+          "source_cut": "c20",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "110c299f-0b36-449b-a124-3040d1973bea",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014132_110c299f-0b36-449b-a124-3040d1973bea.png",
+          "source_episode": "ep06",
+          "source_cut": "c20",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep06",
+      "source_cut": "c20",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    }
+  ]
+}

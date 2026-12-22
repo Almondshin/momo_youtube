@@ -1,0 +1,97 @@
+{
+  "checked_at": "2026-12-22T11:03:18.272169+09:00",
+  "scope": "Status check since the last reported publication on 2026-11-30",
+  "runs": [
+    {
+      "scheduled_for": "2026-12-21T09:00:00+09:00",
+      "run_number": 10,
+      "status": "skipped_precheck",
+      "precheck_exit": 1,
+      "scheduler_error": "Precheck exited with code 1.",
+      "oauth_errors": [
+        "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ]
+    },
+    {
+      "scheduled_for": "2026-12-18T09:00:00+09:00",
+      "run_number": 9,
+      "status": "skipped_precheck",
+      "precheck_exit": 1,
+      "scheduler_error": "Precheck exited with code 1.",
+      "oauth_errors": [
+        "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ]
+    },
+    {
+      "scheduled_for": "2026-12-14T09:00:00+09:00",
+      "run_number": 8,
+      "status": "skipped_precheck",
+      "precheck_exit": 1,
+      "scheduler_error": "Precheck exited with code 1.",
+      "oauth_errors": [
+        "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      ]
+    },
+    {
+      "scheduled_for": "2026-12-11T09:00:00+09:00",
+      "run_number": 7,
+      "status": "skipped_precheck",
+      "precheck_exit": 1,
+      "scheduler_error": "Precheck exited with code 1.",
+      "oauth_errors": [
+        "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      ]
+    },
+    {
+      "scheduled_for": "2026-12-07T09:00:00+09:00",
+      "run_number": 6,
+      "status": "skipped_precheck",
+      "precheck_exit": 1,
+      "scheduler_error": "Precheck exited with code 1.",
+      "oauth_errors": [
+        "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      ]
+    },
+    {
+      "scheduled_for": "2026-12-04T09:00:00+09:00",
+      "run_number": 5,
+      "status": "skipped_precheck",
+      "precheck_exit": 1,
+      "scheduler_error": "Precheck exited with code 1.",
+      "oauth_errors": [
+        "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      ]
+    },
+    {
+      "scheduled_for": "2026-11-30T09:00:00+09:00",
+      "run_number": 4,
+      "status": "completed",
+      "precheck_exit": 0,
+      "scheduler_error": null,
+      "oauth_errors": []
+    }
+  ],
+  "channel_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAI7Voo0OwG-7sr1eZeN7dA",
+  "latest_public_entries": [
+    {
+      "video_id": "1mwAZG8dEos",
+      "published_at": "2026-11-30T00:14:49+00:00"
+    },
+    {
+      "video_id": "_lKoxHZy2FA",
+      "published_at": "2026-11-30T00:14:40+00:00"
+    }
+  ],
+  "last_local_episodes": [
+    "ep27",
+    "ep28"
+  ],
+  "outstanding_december_pairs": 6,
+  "current_credentials": {
+    "ko": "invalid_grant: Bad Request",
+    "en": "invalid_grant: Bad Request"
+  },
+  "automation_enabled": true,
+  "next_scheduled_for": "2026-12-25T09:00:00+09:00",
+  "new_generation_or_upload_in_this_check": false
+}

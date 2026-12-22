@@ -1,0 +1,13 @@
+{
+  "title": "비누야, 거품아",
+  "lyrics": "[Chorus]\n비누야 안녕\n거품아 안녕\n보글보글 동글동글\n우리 손 안녕\n\n[Verse 1]\n비누를 손에\n살살 문질러\n손바닥도 쓱쓱\n손등에도 쓱쓱\n\n[Chorus]\n비누야 안녕\n거품아 안녕\n보글보글 동글동글\n우리 손 안녕\n\n[Verse 2]\n거품이 톡톡\n거품이 몽글\n물로 씻어요\n손을 활짝 펴\n\n[Final chorus]\n비누야 안녕\n거품아 안녕\n보글보글 동글동글\n우리 손 안녕\n\n[Outro]\n비누야 잘 가\n거품아 잘 가\n반짝이는 손",
+  "style": "116 BPM springy Korean call-and-response, piano and woodblock, two staccato greetings followed by rolling legato rhythm; natural native Korean. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in Korean. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-11-ep33-original-01"
+}

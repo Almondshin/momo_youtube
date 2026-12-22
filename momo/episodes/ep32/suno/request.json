@@ -1,0 +1,13 @@
+{
+  "title": "Float, Little Boat",
+  "lyrics": "[Chorus]\nFloat, little boat\nFly, little plane\nDown on the water\nUp we go again\n\n[Verse 1]\nBoat with a chimney\nBoat on the blue\nRock to the left\nI can rock with you\n\n[Chorus]\nFloat, little boat\nFly, little plane\nDown on the water\nUp we go again\n\n[Verse 2]\nPlane with two wings\nPlane in the sky\nStretch out your arms\nNow we can fly\n\n[Final chorus]\nFloat, little boat\nFly, little plane\nDown on the water\nUp we go again\n\n[Outro]\nBoat, wave goodbye\nPlane, wave goodbye\nHome we go",
+  "style": "118 BPM straight 4/4 bright plucked bass and soft marimba. Two short descending calls then a much longer rising answer, rests for children. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in English. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-07-ep32-original-01"
+}

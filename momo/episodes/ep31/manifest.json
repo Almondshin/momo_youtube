@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "ep": "ep31",
+  "status": "planning",
+  "languages": [
+    "ko"
+  ],
+  "topic": {
+    "ko": "배와 비행기",
+    "en": "Boat and Plane"
+  },
+  "benchmark": {
+    "channel_url": "https://www.youtube.com/@CoComelon",
+    "research_dir": null,
+    "chosen_axis": null
+  },
+  "title": {
+    "ko": "배는 둥실, 비행기는 슝 | 따라 부르는 유아 동요 | 모모타임"
+  },
+  "thumbnail": {
+    "cut": "c01",
+    "text": {
+      "ko": "배"
+    },
+    "text_pos": "top"
+  },
+  "bgm": null,
+  "upload": {
+    "ko": {
+      "title": "배는 둥실, 비행기는 슝 | 따라 부르는 유아 동요 | 모모타임",
+      "playlist_id": "PLHfQPAU3ZVb8",
+      "description": "물 위의 배를 보며 몸을 좌우로 흔들고, 하늘의 비행기가 나오면 두 팔을 펼쳐요.\n\n화면에서 두 가지 이름을 찾아보고 짧은 후렴을 함께 불러요.\n\n#탈것동요 #배 #비행기 #모모타임 #유아동요 #따라부르기 #아기동요 #두돌놀이 #어린이노래 #동요",
+      "tags": [
+        "탈것동요",
+        "배",
+        "비행기",
+        "모모타임",
+        "유아동요",
+        "따라부르기",
+        "아기동요",
+        "두돌놀이",
+        "어린이노래",
+        "동요",
+        "배와 비행기",
+        "배는 둥실, 비행기는 슝"
+      ]
+    }
+  },
+  "credits": {
+    "estimate": 0,
+    "spent": 0,
+    "generations": 0,
+    "regenerations": 0,
+    "cap": 150
+  },
+  "notes": {
+    "scheduled_for": "2026-12-07",
+    "backfill_requested": "2026-12-22",
+    "paired_episode": "ep32",
+    "shared_visual_owner": "ep31",
+    "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
+    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "v_over_reason": "Source shots recur on sung keyword changes.",
+    "reviewed_visual_windows": {
+      "c01": {
+        "from_s": 0,
+        "to_s": 3.942
+      },
+      "c02": {
+        "from_s": 0,
+        "to_s": 3.942
+      }
+    },
+    "visual_handoff": "배가 수면에서 흔들리는 장면 뒤에 비행기의 날개가 보이는 장면을 붙인다."
+  },
+  "song": {
+    "caption_mode": "keywords",
+    "track": {}
+  },
+  "cuts": [
+    {
+      "id": "c01",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one small round red-and-white toy boat with a little yellow chimney and round windows, plain smooth sides with no markings, no face, nobody inside, floating on the left half of the frame on a calm blue lake with a small wooden dock, green hills softly blurred behind, bright blue sky, small gentle ripples on the water, no other boats",
+      "motion": "the boat stays in place and keeps the same look, it bobs gently up and down on the small ripples, a small white puff rises from the yellow chimney, sparkles glitter on the water",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "2e241dc2-9f3c-4abe-9270-b5ee10fa2207",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054441_2e241dc2-9f3c-4abe-9270-b5ee10fa2207.mp4",
+          "source_episode": "ep09",
+          "source_cut": "c17",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "be177fa4-9d28-463c-9c31-c499a2fc2119",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053549_be177fa4-9d28-463c-9c31-c499a2fc2119.png",
+          "source_episode": "ep09",
+          "source_cut": "c17",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "배"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c17",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    },
+    {
+      "id": "c02",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round white toy airplane with blue wings, a blue tail and a red propeller on its nose, round windows, plain smooth sides with no markings, no face, nobody inside, in the bright blue sky on the right half of the frame, soft white clouds around it, no other aircraft",
+      "motion": "the airplane stays in the same place in the frame and keeps the same look; its red propeller turns, soft white clouds drift slowly past behind it from right to left, tiny sparkles twinkle",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "005ddce6-e42a-4250-99a0-a43fdf16fe7f",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054755_005ddce6-e42a-4250-99a0-a43fdf16fe7f.mp4",
+          "source_episode": "ep09",
+          "source_cut": "c19",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "0037d52b-085f-4a63-aad8-c68409de6403",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053747_0037d52b-085f-4a63-aad8-c68409de6403.png",
+          "source_episode": "ep09",
+          "source_cut": "c19",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "비행기"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c19",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false
+    }
+  ]
+}

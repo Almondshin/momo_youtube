@@ -1,0 +1,143 @@
+{
+  "c01": {
+    "id": "c01",
+    "scene": 1,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "close-up of exactly one round pink bar of soap, plain and smooth with no markings, resting on a small white soap dish on the edge of a white rounded sink, the soap dish on the right side of the frame, the bright pastel bathroom with soft light-blue and pink square tiles softly blurred behind",
+    "motion": "a few tiny round soap bubbles rise slowly from the soap and tiny sparkles twinkle around it, the soap and the dish stay completely still, exactly one bar of soap",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "700d37c6-463c-4f51-8c13-5e91b6b0ebbf",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_023641_700d37c6-463c-4f51-8c13-5e91b6b0ebbf.mp4",
+        "source_episode": "ep07",
+        "source_cut": "c09",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "bb85b502-7304-426f-97f7-40b91eed4282",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013832_bb85b502-7304-426f-97f7-40b91eed4282.png",
+        "source_episode": "ep07",
+        "source_cut": "c09",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "ko": ""
+    },
+    "keyword": {
+      "ko": "비누"
+    },
+    "source_episode": "ep07",
+    "source_cut": "c09",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  },
+  "c02": {
+    "id": "c02",
+    "scene": 2,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "many round shiny soap bubbles of different sizes floating in the air in a bright pastel bathroom with large soft light-blue square tiles on the left wall fading to soft pink square tiles on the right wall, a white rounded pedestal sink and a fluffy white bath mat softly blurred behind, the bubbles with a soft rainbow shimmer",
+    "motion": "the soap bubbles float slowly upward and drift gently, each bubble stays round and separate and shimmers with soft rainbow colors, the bathroom stays completely still",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 6,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "96ceba0f-7abd-4e00-91ee-ed53d7afb27b",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_023640_96ceba0f-7abd-4e00-91ee-ed53d7afb27b.mp4",
+        "source_episode": "ep07",
+        "source_cut": "c16",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "793e83b8-87c9-454a-b1c3-b3b0f5d72f03",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_013940_793e83b8-87c9-454a-b1c3-b3b0f5d72f03.png",
+        "source_episode": "ep07",
+        "source_cut": "c16",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "ko": ""
+    },
+    "keyword": {
+      "ko": "거품"
+    },
+    "source_episode": "ep07",
+    "source_cut": "c16",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  },
+  "c04": {
+    "id": "c04",
+    "scene": 4,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "close-up of a white rounded sink basin, a gentle clear stream of water from a shiny silver faucet washing fluffy white soap foam toward a small round silver drain, soft sparkles on the water, the bright pastel bathroom with soft light-blue and pink square tiles softly blurred behind",
+    "motion": "the clear water flows gently and the white soap foam swirls slowly toward the drain and disappears, small sparkles twinkle on the water, the sink and the faucet stay completely still",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "040c6779-232c-4d31-8649-940bb410f7e7",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_023641_040c6779-232c-4d31-8649-940bb410f7e7.mp4",
+        "source_episode": "ep07",
+        "source_cut": "c23",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "ed16687a-010d-4569-8da2-1c299cfecfba",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014051_ed16687a-010d-4569-8da2-1c299cfecfba.png",
+        "source_episode": "ep07",
+        "source_cut": "c23",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "ko": ""
+    },
+    "keyword": {
+      "ko": ""
+    },
+    "source_episode": "ep07",
+    "source_cut": "c23",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  }
+}

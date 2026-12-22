@@ -1,0 +1,84 @@
+[
+  {
+    "source_episode": "ep07",
+    "source_cut": "c09",
+    "seconds": 4.041667,
+    "signal_events": [
+      {
+        "event": "start",
+        "seconds": 3.541667
+      },
+      {
+        "event": "end",
+        "seconds": 3.916667
+      }
+    ]
+  },
+  {
+    "source_episode": "ep07",
+    "source_cut": "c16",
+    "seconds": 6.041667,
+    "signal_events": []
+  },
+  {
+    "source_episode": "ep07",
+    "source_cut": "c07",
+    "seconds": 4.041667,
+    "signal_events": [
+      {
+        "event": "start",
+        "seconds": 0.458333
+      },
+      {
+        "event": "end",
+        "seconds": 1.125
+      },
+      {
+        "event": "start",
+        "seconds": 1.125
+      },
+      {
+        "event": "end",
+        "seconds": 1.75
+      },
+      {
+        "event": "start",
+        "seconds": 1.75
+      },
+      {
+        "event": "end",
+        "seconds": 2.208333
+      },
+      {
+        "event": "start",
+        "seconds": 2.208333
+      },
+      {
+        "event": "end",
+        "seconds": 2.75
+      },
+      {
+        "event": "start",
+        "seconds": 2.75
+      },
+      {
+        "event": "end",
+        "seconds": 3.25
+      },
+      {
+        "event": "start",
+        "seconds": 3.25
+      },
+      {
+        "event": "end",
+        "seconds": 3.75
+      }
+    ]
+  },
+  {
+    "source_episode": "ep07",
+    "source_cut": "c23",
+    "seconds": 4.041667,
+    "signal_events": []
+  }
+]

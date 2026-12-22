@@ -1,0 +1,13 @@
+{
+  "title": "배는 둥실, 비행기는 슝",
+  "lyrics": "[Chorus]\n배는 둥실둥실\n비행기는 슝\n두 팔을 활짝\n한 번 더 슝\n\n[Verse 1]\n배야 어디 가니\n물 위로 둥실\n살랑살랑 흔들며\n저기 배가 가요\n\n[Chorus]\n배는 둥실둥실\n비행기는 슝\n두 팔을 활짝\n한 번 더 슝\n\n[Verse 2]\n비행기 어디 가니\n파란 하늘 위로\n두 팔을 펴고서\n비행기처럼 슝\n\n[Final chorus]\n배는 둥실둥실\n비행기는 슝\n두 팔을 활짝\n한 번 더 슝\n\n[Outro]\n배야 잘 가\n비행기 잘 가\n손 흔들어 안녕",
+  "style": "106 BPM swaying 6/8 Korean nursery tune, melodica and muted fingerpicked nylon guitar. Long-short rocking vowel then a single bright high note. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in Korean. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-07-ep31-original-01"
+}

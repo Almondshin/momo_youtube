@@ -1,0 +1,143 @@
+{
+  "c01": {
+    "id": "c01",
+    "scene": 1,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "exactly one big round smiling yellow sun in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, nothing else in the sky",
+    "motion": "the sun glows and twinkles gently with soft warm sparkles",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "eeaaec89-f8b4-4991-af3e-053bd17930ca",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_122146_eeaaec89-f8b4-4991-af3e-053bd17930ca.mp4",
+        "source_episode": "ep04",
+        "source_cut": "c09",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "31a78f06-12aa-46ba-a5bd-0a2c9c68c8a5",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_121022_31a78f06-12aa-46ba-a5bd-0a2c9c68c8a5.png",
+        "source_episode": "ep04",
+        "source_cut": "c09",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "SUN"
+    },
+    "source_episode": "ep04",
+    "source_cut": "c09",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  },
+  "c02": {
+    "id": "c02",
+    "scene": 2,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "exactly two fluffy white clouds side by side in a clear bright blue sky above the sunny green garden with a small white picket fence softly blurred behind, no other clouds, no sun",
+    "motion": "tiny golden sparkles twinkle in the blue sky and the leaves on the bushes rustle softly, the two clouds stay completely still in their places with the same wide gap of blue sky between them the whole time, exactly two separate clouds",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 4,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "532f9c3a-2444-44a9-80ae-e0829b46f98e",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_123253_532f9c3a-2444-44a9-80ae-e0829b46f98e.mp4",
+        "source_episode": "ep04",
+        "source_cut": "c10",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "ba62ed8d-b566-45a5-9d71-b8e0c18f943a",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20260930_121110_ba62ed8d-b566-45a5-9d71-b8e0c18f943a.png",
+        "source_episode": "ep04",
+        "source_cut": "c10",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "CLOUD"
+    },
+    "source_episode": "ep04",
+    "source_cut": "c10",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  },
+  "c03": {
+    "id": "c03",
+    "scene": 3,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+    "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 6,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "ec861fc6-d674-4957-998a-70e840efaad4",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_062326_ec861fc6-d674-4957-998a-70e840efaad4.mp4",
+        "source_episode": "ep08",
+        "source_cut": "c22",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "27ffc003-6d26-404e-8b46-481adce8f386",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_061151_27ffc003-6d26-404e-8b46-481adce8f386.png",
+        "source_episode": "ep08",
+        "source_cut": "c22",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": ""
+    },
+    "source_episode": "ep08",
+    "source_cut": "c22",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  }
+}

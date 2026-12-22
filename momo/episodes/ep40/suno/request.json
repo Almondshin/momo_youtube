@@ -1,0 +1,13 @@
+{
+  "title": "Sun Up High, Cloud Drifts By",
+  "lyrics": "[Chorus]\nSun up high\nCloud drifts by\nWave to the sun\nWave to the sky\n\n[Verse 1]\nSun up high\nWarm and bright\nStretch your arms\nInto the light\n\n[Chorus]\nSun up high\nCloud drifts by\nWave to the sun\nWave to the sky\n\n[Verse 2]\nCloud so soft\nCloud so white\nSway to the left\nSway to the right\n\n[Final chorus]\nSun up high\nCloud drifts by\nWave to the sun\nWave to the sky\n\n[Outro]\nGoodbye, sun\nGoodbye, cloud\nWave without a sound",
+  "style": "102 BPM lilting pastoral 6/8 nursery dance, light flute and soft pizzicato cello. Open fifth upward leap and a gentle rocking repeated-note answer. New independent melody; single clear, light female lead, ages two to four, easy to echo; complete diction in English. Voice enters early, 72–88 seconds, no lengthy instrumental passages, short complete musical resolution.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-21-ep40-original-01"
+}

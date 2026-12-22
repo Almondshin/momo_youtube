@@ -1,0 +1,173 @@
+{
+  "request_date": "2026-12-22",
+  "status": "prepared_blocked_youtube_oauth",
+  "channel_id": "UCAI7Voo0OwG-7sr1eZeN7dA",
+  "dates": [
+    {
+      "date": "2026-12-04",
+      "episodes": [
+        "ep29",
+        "ep30"
+      ],
+      "topic": "딸기와 포도",
+      "approved_sources": [
+        [
+          "ep05",
+          "c10"
+        ],
+        [
+          "ep05",
+          "c25"
+        ],
+        [
+          "ep05",
+          "c26"
+        ],
+        [
+          "ep05",
+          "c03"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "episodes": [
+        "ep31",
+        "ep32"
+      ],
+      "topic": "배와 비행기",
+      "approved_sources": [
+        [
+          "ep09",
+          "c17"
+        ],
+        [
+          "ep09",
+          "c19"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "episodes": [
+        "ep33",
+        "ep34"
+      ],
+      "topic": "비누와 거품",
+      "approved_sources": [
+        [
+          "ep07",
+          "c09"
+        ],
+        [
+          "ep07",
+          "c16"
+        ],
+        [
+          "ep07",
+          "c23"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "episodes": [
+        "ep35",
+        "ep36"
+      ],
+      "topic": "말과 닭",
+      "approved_sources": [
+        [
+          "ep06",
+          "c15"
+        ],
+        [
+          "ep06",
+          "c22"
+        ],
+        [
+          "ep06",
+          "c20"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "episodes": [
+        "ep37",
+        "ep38"
+      ],
+      "topic": "책과 곰 인형",
+      "approved_sources": [
+        [
+          "ep10",
+          "c07"
+        ],
+        [
+          "ep10",
+          "c12"
+        ],
+        [
+          "ep10",
+          "c14"
+        ],
+        [
+          "ep10",
+          "c25"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "episodes": [
+        "ep39",
+        "ep40"
+      ],
+      "topic": "해와 구름",
+      "approved_sources": [
+        [
+          "ep04",
+          "c09"
+        ],
+        [
+          "ep04",
+          "c10"
+        ],
+        [
+          "ep08",
+          "c22"
+        ]
+      ]
+    }
+  ],
+  "new_generation_requests": 0,
+  "new_downloads": 0,
+  "new_uploads": 0,
+  "suno_preflight": {
+    "generation_credits": 2500,
+    "download_credits": 20
+  },
+  "higgsfield_preflight": {
+    "plan": "plus",
+    "credits": 1210.37
+  },
+  "youtube_preflight": {
+    "en": "invalid_grant: Bad Request",
+    "ko": "invalid_grant: Bad Request"
+  },
+  "reviewer": "agent",
+  "prepared_lyrics": 12,
+  "shared_visual_sets_reviewed": 6,
+  "estimated_new_visual_credits": 0,
+  "estimated_pair_cap": 150,
+  "remote_credential_check": {
+    "action_run_id": "50957553338",
+    "status": "failed",
+    "error_raw": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+  },
+  "local_credential_check": {
+    "status": "failed",
+    "error_raw": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+  },
+  "resume": "Verify same channel in both languages and compare against remote uploads before submitting pending official Suno requests. Use saved per-episode idempotency keys. Confirm each WAV download in the existing balance under standing authorization 2026-11-16."
+}
