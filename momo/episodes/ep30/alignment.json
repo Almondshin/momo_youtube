@@ -1,0 +1,616 @@
+{
+ "lines": [
+  {
+   "text": "Hello, strawberry!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Hello,",
+     1.58,
+     2.76
+    ],
+    [
+     "strawberry!",
+     3.22,
+     3.94
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Hello, grapes!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Hello,",
+     4.68,
+     5.26
+    ],
+    [
+     "grapes!",
+     6.08,
+     6.13
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "A little wave for you",
+   "section": "Chorus",
+   "words": [
+    [
+     "A",
+     6.76,
+     7.5
+    ],
+    [
+     "little",
+     7.5,
+     7.8
+    ],
+    [
+     "wave",
+     7.8,
+     8.3
+    ],
+    [
+     "for",
+     8.3,
+     8.96
+    ],
+    [
+     "you",
+     8.96,
+     9.38
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "A little wave for me",
+   "section": "Chorus",
+   "words": [
+    [
+     "A",
+     9.38,
+     9.9
+    ],
+    [
+     "little",
+     9.9,
+     10.2
+    ],
+    [
+     "wave",
+     10.2,
+     10.76
+    ],
+    [
+     "for",
+     10.76,
+     11.36
+    ],
+    [
+     "me",
+     11.36,
+     11.98
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Strawberry, red and bright",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Strawberry,",
+     11.98,
+     13.98
+    ],
+    [
+     "red",
+     14.82,
+     15.06
+    ],
+    [
+     "and",
+     15.06,
+     15.2
+    ],
+    [
+     "bright",
+     15.2,
+     15.58
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Little seeds in the light",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Little",
+     15.58,
+     16.5
+    ],
+    [
+     "seeds",
+     16.5,
+     17.18
+    ],
+    [
+     "in",
+     17.18,
+     17.46
+    ],
+    [
+     "the",
+     17.46,
+     17.58
+    ],
+    [
+     "light",
+     17.58,
+     18.1
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Point down low",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Point",
+     18.1,
+     19.32
+    ],
+    [
+     "down",
+     19.32,
+     19.82
+    ],
+    [
+     "low",
+     19.82,
+     20.42
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Now wave hello",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Now",
+     20.42,
+     21.1
+    ],
+    [
+     "wave",
+     21.1,
+     21.82
+    ],
+    [
+     "hello",
+     21.82,
+     22.68
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Hello, strawberry!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Hello,",
+     22.68,
+     23.38
+    ],
+    [
+     "strawberry!",
+     24.64,
+     24.69
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Hello, grapes!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Hello,",
+     25.34,
+     25.9
+    ],
+    [
+     "grapes!",
+     26.2,
+     26.6
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "A little wave for you",
+   "section": "Chorus",
+   "words": [
+    [
+     "A",
+     27.24,
+     28.2
+    ],
+    [
+     "little",
+     28.2,
+     28.5
+    ],
+    [
+     "wave",
+     28.5,
+     29.04
+    ],
+    [
+     "for",
+     29.04,
+     29.66
+    ],
+    [
+     "you",
+     29.66,
+     29.94
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "A little wave for me",
+   "section": "Chorus",
+   "words": [
+    [
+     "A",
+     29.94,
+     30.64
+    ],
+    [
+     "little",
+     30.64,
+     30.92
+    ],
+    [
+     "wave",
+     30.92,
+     31.1
+    ],
+    [
+     "for",
+     31.32,
+     32.0
+    ],
+    [
+     "me",
+     32.0,
+     32.7
+    ]
+   ],
+   "heard": 4,
+   "of": 5
+  },
+  {
+   "text": "Grapes in a bunch",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Grapes",
+     32.7,
+     34.7
+    ],
+    [
+     "in",
+     35.32,
+     35.76
+    ],
+    [
+     "a",
+     35.76,
+     35.88
+    ],
+    [
+     "bunch",
+     35.88,
+     36.4
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Purple in the sun",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Purple",
+     36.4,
+     37.78
+    ],
+    [
+     "in",
+     37.78,
+     38.18
+    ],
+    [
+     "the",
+     38.18,
+     38.3
+    ],
+    [
+     "sun",
+     38.3,
+     38.64
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Make a circle with your hands",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Make",
+     38.64,
+     39.54
+    ],
+    [
+     "a",
+     39.54,
+     39.76
+    ],
+    [
+     "circle",
+     39.76,
+     40.26
+    ],
+    [
+     "with",
+     40.26,
+     40.62
+    ],
+    [
+     "your",
+     40.62,
+     40.76
+    ],
+    [
+     "hands",
+     40.76,
+     41.3
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Here comes another one",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Here",
+     41.3,
+     41.58
+    ],
+    [
+     "comes",
+     41.58,
+     41.98
+    ],
+    [
+     "another",
+     41.98,
+     42.7
+    ],
+    [
+     "one",
+     42.7,
+     43.56
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Hello, strawberry!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Hello,",
+     43.56,
+     44.26
+    ],
+    [
+     "strawberry!",
+     44.26,
+     45.4
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Hello, grapes!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Hello,",
+     45.4,
+     46.66
+    ],
+    [
+     "grapes!",
+     46.66,
+     47.36
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "A little wave for you",
+   "section": "Final chorus",
+   "words": [
+    [
+     "A",
+     47.36,
+     48.98
+    ],
+    [
+     "little",
+     48.98,
+     49.28
+    ],
+    [
+     "wave",
+     49.28,
+     49.442
+    ],
+    [
+     "for",
+     49.64,
+     50.46
+    ],
+    [
+     "you",
+     50.46,
+     50.9
+    ]
+   ],
+   "heard": 4,
+   "of": 5
+  },
+  {
+   "text": "A little wave for me",
+   "section": "Final chorus",
+   "words": [
+    [
+     "A",
+     50.9,
+     51.48
+    ],
+    [
+     "little",
+     51.48,
+     51.72
+    ],
+    [
+     "wave",
+     51.72,
+     51.909
+    ],
+    [
+     "for",
+     52.14,
+     52.84
+    ],
+    [
+     "me",
+     52.84,
+     53.56
+    ]
+   ],
+   "heard": 4,
+   "of": 5
+  },
+  {
+   "text": "Strawberry, goodbye",
+   "section": "Outro",
+   "words": [
+    [
+     "Strawberry,",
+     53.56,
+     55.56
+    ],
+    [
+     "goodbye",
+     56.78,
+     58.14
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Grapes, goodbye",
+   "section": "Outro",
+   "words": [
+    [
+     "Grapes,",
+     58.14,
+     60.14
+    ],
+    [
+     "goodbye",
+     61.24,
+     62.92
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Wave your hands up high",
+   "section": "Outro",
+   "words": [
+    [
+     "Wave",
+     62.92,
+     64.9
+    ],
+    [
+     "your",
+     64.9,
+     65.38
+    ],
+    [
+     "hands",
+     65.38,
+     66.14
+    ],
+    [
+     "up",
+     66.14,
+     66.46
+    ],
+    [
+     "high",
+     66.46,
+     67.06
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  }
+ ],
+ "report": {
+  "lyric_words": 84,
+  "heard_words": 84,
+  "matched": 0.964,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}

@@ -1,0 +1,57 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -24,
+    "p90_abs": 216
+  },
+  "resolved_words": 52,
+  "total_words": 52,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 17.966,
+      "section": "Verse 1",
+      "beat": 1.42,
+      "median": 1.92,
+      "beats": -0.5,
+      "text": "방긋 웃어요"
+    },
+    {
+      "kind": "lag",
+      "line": 9,
+      "t": 21.842,
+      "word": "포도야",
+      "t0": 22.411,
+      "ms": 569,
+      "text": "포도야 톡톡"
+    },
+    {
+      "kind": "lag",
+      "line": 17,
+      "t": 48.746,
+      "word": "포도야",
+      "t0": 49.285,
+      "ms": 539,
+      "text": "포도야 톡톡"
+    },
+    {
+      "kind": "phase",
+      "line": 22,
+      "t": 70.397,
+      "section": "Outro",
+      "beat": 3.18,
+      "median": 1.69,
+      "beats": 1.49,
+      "text": "내일 또 만나"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 52,
+    "heard_words": 51,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

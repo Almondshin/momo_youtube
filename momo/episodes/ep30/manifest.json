@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep30",
-  "status": "planning",
+  "status": "uploaded",
   "languages": [
     "en"
   ],
@@ -59,7 +59,7 @@
     "paired_episode": "ep29",
     "shared_visual_owner": "ep29",
     "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
-    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "status_note": "Passed final audio, picture, keyword and reuse checks.",
     "v_over_reason": "Source shots recur on sung keyword changes.",
     "reviewed_visual_windows": {
       "c01": {
@@ -79,16 +79,783 @@
         "to_s": 3.95
       }
     },
-    "visual_handoff": "모모의 박수에서 딸기로, 딸기 꼭지에서 동그란 포도알로 전환한다."
+    "visual_handoff": "모모의 박수에서 딸기로, 딸기 꼭지에서 동그란 포도알로 전환한다.",
+    "selected_song": "7221389d-7f48-4ad9-9c63-eff2a757a7c9",
+    "actual_source_count": 4,
+    "delivery_end_source_s": 80.97,
+    "agent_visual_review_sha256": "edadbf072dbf66c8325e68420f972c5cdb67bbed7d3eec72ac73f05b66bae31b",
+    "agent_review_date": "2026-12-22",
+    "final_qa": "final-technical-review.json"
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {}
+    "track": {
+      "status": "generated",
+      "job_id": "local:0e7e8709c376",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "0e7e8709c3764cce737a0115aa4df3c7f2e8d969",
+      "tool": "suno",
+      "source_file": "original.wav",
+      "duration": 81.56,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:0e7e8709c376",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:28Z",
+          "credits": 0
+        }
+      ],
+      "analysis": {
+        "bpm": 98.4441,
+        "beat0": 0.2235,
+        "downbeat0": 2.0519,
+        "confidence": 50.475,
+        "downbeats": [
+          2.0519,
+          3.27085,
+          4.4898,
+          5.7088,
+          6.9278,
+          8.14675,
+          9.3657,
+          10.58465,
+          11.8036,
+          13.0226,
+          14.2416,
+          15.460550000000001,
+          16.6795,
+          17.89845,
+          19.1174,
+          20.336399999999998,
+          21.5554,
+          22.77435,
+          23.9933,
+          25.21225,
+          26.4312,
+          27.65015,
+          28.8691,
+          30.088099999999997,
+          31.3071,
+          32.52605,
+          33.745,
+          34.96395,
+          36.1829,
+          37.4019,
+          38.6209,
+          39.83985,
+          41.0588,
+          42.27775,
+          43.4967,
+          44.7157,
+          45.9347,
+          47.15365,
+          48.3726,
+          49.59155,
+          50.8105,
+          52.0295,
+          53.2485,
+          54.46745,
+          55.6864,
+          56.90535,
+          58.1243,
+          59.3433,
+          60.5623,
+          61.78125,
+          63.0002,
+          64.21915,
+          65.4381,
+          66.6571,
+          67.8761,
+          69.09504999999999,
+          70.314,
+          71.53295,
+          72.7519,
+          73.9709,
+          75.1899,
+          76.40885,
+          77.6278,
+          78.84675,
+          80.0657
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            9.6,
+            -0.6,
+            38.0,
+            -21.3
+          ],
+          "trend_ms": -16.2
+        },
+        "source": "instrumental stem"
+      },
+      "end": 80.97,
+      "lyrics_sha1": "0e7e8709c3764cce737a0115aa4df3c7f2e8d969"
+    },
+    "vocals": {
+      "status": "generated",
+      "job_id": "local:e51b4a70e872",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "e51b4a70e8720822d4c67dffcbd8aadf542c532f",
+      "of": "0e7e8709c3764cce737a0115aa4df3c7f2e8d969",
+      "history": [
+        {
+          "job_id": "local:e51b4a70e872",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:28Z",
+          "credits": 0
+        }
+      ]
+    },
+    "beats_per_bar": 2,
+    "bpm": 98.4441,
+    "lyrics": [
+      {
+        "text": "Hello, strawberry!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Hello,",
+            2.356,
+            3.025
+          ],
+          [
+            "strawberry!",
+            3.025,
+            3.823
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Hello, grapes!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Hello,",
+            4.841,
+            5.677
+          ],
+          [
+            "grapes!",
+            5.699,
+            5.973
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "A little wave for you",
+        "section": "Chorus",
+        "words": [
+          [
+            "A",
+            7.235,
+            7.449
+          ],
+          [
+            "little",
+            7.749,
+            8.027
+          ],
+          [
+            "wave",
+            8.027,
+            8.572
+          ],
+          [
+            "for",
+            8.572,
+            8.953
+          ],
+          [
+            "you",
+            9.73,
+            9.989
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "A little wave for me",
+        "section": "Chorus",
+        "words": [
+          [
+            "A",
+            9.989,
+            10.159
+          ],
+          [
+            "little",
+            10.159,
+            10.498
+          ],
+          [
+            "wave",
+            10.498,
+            10.967
+          ],
+          [
+            "for",
+            10.967,
+            11.365
+          ],
+          [
+            "me",
+            11.585,
+            12.209
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Strawberry, red and bright",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Strawberry,",
+            13.76,
+            14.647
+          ],
+          [
+            "red",
+            15.072,
+            15.135
+          ],
+          [
+            "and",
+            15.135,
+            15.277
+          ],
+          [
+            "bright",
+            15.277,
+            15.606
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Little seeds in the light",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Little",
+            16.305,
+            16.574
+          ],
+          [
+            "seeds",
+            16.574,
+            17.237
+          ],
+          [
+            "in",
+            17.237,
+            17.327
+          ],
+          [
+            "the",
+            17.327,
+            17.502
+          ],
+          [
+            "light",
+            17.502,
+            18.145
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Point down low",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Point",
+            19.038,
+            19.457
+          ],
+          [
+            "down",
+            19.467,
+            19.996
+          ],
+          [
+            "low",
+            19.996,
+            20.849
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Now wave hello",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Now",
+            20.849,
+            21.469
+          ],
+          [
+            "wave",
+            22.081,
+            22.337
+          ],
+          [
+            "hello",
+            22.337,
+            23.019
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Hello, strawberry!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Hello,",
+            23.069,
+            23.718
+          ],
+          [
+            "strawberry!",
+            23.718,
+            24.516
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Hello, grapes!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Hello,",
+            25.524,
+            26.148
+          ],
+          [
+            "grapes!",
+            26.217,
+            26.486
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "A little wave for you",
+        "section": "Chorus",
+        "words": [
+          [
+            "A",
+            27.943,
+            28.156
+          ],
+          [
+            "little",
+            28.282,
+            28.671
+          ],
+          [
+            "wave",
+            28.671,
+            29.245
+          ],
+          [
+            "for",
+            29.245,
+            29.593
+          ],
+          [
+            "you",
+            29.879,
+            30.328
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "A little wave for me",
+        "section": "Chorus",
+        "words": [
+          [
+            "A",
+            30.457,
+            30.655
+          ],
+          [
+            "little",
+            30.702,
+            30.876
+          ],
+          [
+            "wave",
+            30.876,
+            31.648
+          ],
+          [
+            "for",
+            31.7,
+            32.113
+          ],
+          [
+            "me",
+            32.303,
+            32.907
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Grapes in a bunch",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Grapes",
+            34.897,
+            35.562
+          ],
+          [
+            "in",
+            35.566,
+            35.755
+          ],
+          [
+            "a",
+            35.755,
+            35.965
+          ],
+          [
+            "bunch",
+            35.965,
+            36.229
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Purple in the sun",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Purple",
+            37.132,
+            37.756
+          ],
+          [
+            "in",
+            37.756,
+            37.927
+          ],
+          [
+            "the",
+            38.434,
+            38.526
+          ],
+          [
+            "sun",
+            38.649,
+            38.843
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Make a circle with your hands",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Make",
+            39.163,
+            39.525
+          ],
+          [
+            "a",
+            39.592,
+            39.765
+          ],
+          [
+            "circle",
+            39.856,
+            40.485
+          ],
+          [
+            "with",
+            40.485,
+            40.619
+          ],
+          [
+            "your",
+            40.619,
+            40.768
+          ],
+          [
+            "hands",
+            40.869,
+            41.323
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Here comes another one",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Here",
+            41.323,
+            41.619
+          ],
+          [
+            "comes",
+            41.647,
+            42.144
+          ],
+          [
+            "another",
+            42.286,
+            43.253
+          ],
+          [
+            "one",
+            43.253,
+            43.937
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Hello, strawberry!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Hello,",
+            43.937,
+            44.481
+          ],
+          [
+            "strawberry!",
+            44.481,
+            45.274
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Hello, grapes!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Hello,",
+            46.291,
+            46.902
+          ],
+          [
+            "grapes!",
+            46.94,
+            47.234
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "A little wave for you",
+        "section": "Final chorus",
+        "words": [
+          [
+            "A",
+            48.731,
+            49.0
+          ],
+          [
+            "little",
+            49.055,
+            49.235
+          ],
+          [
+            "wave",
+            49.235,
+            50.043
+          ],
+          [
+            "for",
+            50.043,
+            50.384
+          ],
+          [
+            "you",
+            50.464,
+            51.125
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "A little wave for me",
+        "section": "Final chorus",
+        "words": [
+          [
+            "A",
+            51.235,
+            51.474
+          ],
+          [
+            "little",
+            51.5,
+            51.866
+          ],
+          [
+            "wave",
+            51.879,
+            52.487
+          ],
+          [
+            "for",
+            52.487,
+            52.909
+          ],
+          [
+            "me",
+            53.096,
+            53.72
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Strawberry, goodbye",
+        "section": "Outro",
+        "words": [
+          [
+            "Strawberry,",
+            55.735,
+            57.735
+          ],
+          [
+            "goodbye",
+            57.98,
+            59.98
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Grapes, goodbye",
+        "section": "Outro",
+        "words": [
+          [
+            "Grapes,",
+            60.589,
+            62.589
+          ],
+          [
+            "goodbye",
+            62.859,
+            64.859
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Wave your hands up high",
+        "section": "Outro",
+        "words": [
+          [
+            "Wave",
+            65.169,
+            65.284
+          ],
+          [
+            "your",
+            65.284,
+            65.6
+          ],
+          [
+            "hands",
+            65.622,
+            66.131
+          ],
+          [
+            "up",
+            66.131,
+            66.343
+          ],
+          [
+            "high",
+            66.481,
+            67.788
+          ]
+        ],
+        "official_success_fraction": 1.0
+      }
+    ]
   },
   "cuts": [
     {
-      "id": "c01",
+      "id": "c03",
       "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "b7a335ed-0c79-4831-a6e5-b2a331789ad0",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_023641_b7a335ed-0c79-4831-a6e5-b2a331789ad0.mp4",
+          "source_episode": "ep05",
+          "source_cut": "c26",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "c76b82d8-1f2b-42d6-a07f-e2a5e72e9113",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014636_c76b82d8-1f2b-42d6-a07f-e2a5e72e9113.png",
+          "source_episode": "ep05",
+          "source_cut": "c26",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "cut_at": 0.0,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c01",
+      "scene": 2,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
@@ -131,11 +898,13 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "cut_at": 2.925,
+      "source_generation_cut": "c01"
     },
     {
       "id": "c02",
-      "scene": 2,
+      "scene": 3,
       "type": "V",
       "bars": 1,
       "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
@@ -178,39 +947,20 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "cut_at": 5.599,
+      "source_generation_cut": "c02"
     },
     {
-      "id": "c03",
-      "scene": 3,
+      "id": "c05",
+      "scene": 4,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
       "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
       "clip_model": "seedance_2_0_mini",
       "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "b7a335ed-0c79-4831-a6e5-b2a331789ad0",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_023641_b7a335ed-0c79-4831-a6e5-b2a331789ad0.mp4",
-          "source_episode": "ep05",
-          "source_cut": "c26",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "c76b82d8-1f2b-42d6-a07f-e2a5e72e9113",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_014636_c76b82d8-1f2b-42d6-a07f-e2a5e72e9113.png",
-          "source_episode": "ep05",
-          "source_cut": "c26",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
+      "gen": {},
       "lipsync": false,
       "narration": {
         "en": ""
@@ -223,12 +973,18 @@
       "text_at": 0,
       "text_pos": "bottom",
       "transition": "cut",
-      "inset": 0,
-      "fill": "hold"
+      "inset": 0.043,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 7.155,
+      "source_generation_cut": "c03"
     },
     {
       "id": "c04",
-      "scene": 4,
+      "scene": 5,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
@@ -270,7 +1026,891 @@
       "text_pos": "bottom",
       "transition": "cut",
       "inset": 0,
-      "fill": "hold"
+      "fill": "hold",
+      "cut_at": 9.909,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c06",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 11.7845,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c07",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "STRAWBERRY"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 13.66,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c08",
+      "scene": 7,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 16.225,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c09",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.27
+      },
+      "cut_at": 18.958,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c10",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.81
+      },
+      "cut_at": 20.769,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c11",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "STRAWBERRY"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 23.618,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c12",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the grapes and the grass at the edge of the blanket sways gently in a soft breeze, the grapes stay completely still, exactly one bunch",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "GRAPES"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 26.117,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c13",
+      "scene": 12,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.54
+      },
+      "cut_at": 27.863,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c14",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 30.377,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c15",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.81
+      },
+      "cut_at": 32.587,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c16",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the grapes and the grass at the edge of the blanket sways gently in a soft breeze, the grapes stay completely still, exactly one bunch",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "GRAPES"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 34.797,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c17",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.0
+      },
+      "cut_at": 37.052,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c18",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 39.083,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c19",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.27
+      },
+      "cut_at": 41.243,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c20",
+      "scene": 18,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "STRAWBERRY"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 44.381,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c21",
+      "scene": 19,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the grapes and the grass at the edge of the blanket sways gently in a soft breeze, the grapes stay completely still, exactly one bunch",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "GRAPES"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 46.84,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c22",
+      "scene": 20,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 48.651,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c23",
+      "scene": 21,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.54
+      },
+      "cut_at": 51.155,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c24",
+      "scene": 21,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 53.395,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c25",
+      "scene": 22,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "STRAWBERRY"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 55.635,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c26",
+      "scene": 22,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "STRAWBERRY"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 58.062,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c27",
+      "scene": 23,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the grapes and the grass at the edge of the blanket sways gently in a soft breeze, the grapes stay completely still, exactly one bunch",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "GRAPES"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 60.489,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c28",
+      "scene": 23,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the grapes and the grass at the edge of the blanket sways gently in a soft breeze, the grapes stay completely still, exactly one bunch",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "GRAPES"
+      },
+      "source_episode": "ep05",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 62.789,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c29",
+      "scene": 24,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.81
+      },
+      "cut_at": 65.089,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c30",
+      "scene": 25,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body wide shot in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, a big soft rainbow with six stripes arcs across the bright blue sky behind them, both standing on the grass facing the viewer, Momo with both feet flat on the grass, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing beside her with its tiny wings slightly raised",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. the rainbow stays still in the sky; Ducky flaps its tiny wings and does small happy hops beside Momo; Momo points one paw up at the rainbow with the paw held out to the side away from the ears, then sways gently from side to side and claps softly, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c03",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.6395
+      },
+      "cut_at": 67.968,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c31",
+      "scene": 25,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one big shiny red strawberry with tiny yellow seeds and a green leafy top, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the strawberry and the grass at the edge of the blanket sways gently in a soft breeze, the strawberry stays completely still, exactly one strawberry",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c10",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 71.2185,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c32",
+      "scene": 25,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one bunch of round shiny purple grapes with a small green stem, lying on a plain cream-white picnic blanket with no pattern on the soft green grass, the sunny garden with the white picket fence softly blurred behind, close-up, nothing else on the blanket",
+      "motion": "tiny golden sparkles twinkle around the grapes and the grass at the edge of the blanket sways gently in a soft breeze, the grapes stay completely still, exactly one bunch",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 74.469,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c33",
+      "scene": 25,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] full body in a sunny green garden with soft grass, a small white picket fence and a bright blue sky, both facing the viewer, Momo with soft fluffy furry cream-white fur and dark purple eyes, standing with both feet flat on the grass and both paws apart at chest height ready to clap, huge round sparkly eyes with big white highlights and a big happy smile, both long ears fully visible hanging down beside the cheeks, Ducky standing on the grass beside her with its tiny wings raised, ready to hop",
+      "motion": "Momo keeps exactly the same look as the first frame: big round head, huge round sparkly eyes with big white highlights, same chubby proportions. Ducky does three small happy hops in place beside Momo and flaps its tiny wings; Momo claps her paws and bounces gently on bent knees with both feet on the grass, the mouth stays closed in a soft happy smile the whole time because Momo is only listening to the music, both long floppy ears stay hanging down beside the cheeks the whole time, the ears never lift or flap up",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep05",
+      "source_cut": "c26",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 77.7195,
+      "source_generation_cut": "c03"
     }
   ]
 }

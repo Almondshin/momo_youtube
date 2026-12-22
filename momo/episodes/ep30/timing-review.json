@@ -1,0 +1,68 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -17,
+    "p90_abs": 199
+  },
+  "resolved_words": 78,
+  "total_words": 84,
+  "review_flags": [
+    {
+      "kind": "lag",
+      "line": 2,
+      "t": 7.32,
+      "word": "little",
+      "t0": 7.749,
+      "ms": 429,
+      "text": "A little wave for you"
+    },
+    {
+      "kind": "phase",
+      "line": 3,
+      "t": 9.989,
+      "section": "Chorus",
+      "beat": 1.02,
+      "median": 0.51,
+      "beats": 0.51,
+      "text": "A little wave for me"
+    },
+    {
+      "kind": "phase",
+      "line": 6,
+      "t": 19.038,
+      "section": "Verse 1",
+      "beat": 1.87,
+      "median": 1.3,
+      "beats": 0.57,
+      "text": "Point down low"
+    },
+    {
+      "kind": "phase",
+      "line": 13,
+      "t": 37.132,
+      "section": "Verse 2",
+      "beat": 1.56,
+      "median": 0.16,
+      "beats": -0.6,
+      "text": "Purple in the sun"
+    },
+    {
+      "kind": "phase",
+      "line": 14,
+      "t": 39.163,
+      "section": "Verse 2",
+      "beat": 0.89,
+      "median": 0.16,
+      "beats": 0.73,
+      "text": "Make a circle with your hands"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 84,
+    "heard_words": 84,
+    "matched": 0.964,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

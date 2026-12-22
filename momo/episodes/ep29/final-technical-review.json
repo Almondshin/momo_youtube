@@ -1,0 +1,37 @@
+{
+  "episode": "ep29",
+  "duration": 79.266667,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "79.266667",
+      "nb_frames": "2378"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "79.266667",
+      "nb_frames": "3717"
+    }
+  ],
+  "signal_events": [
+    "[Parsed_silencedetect_0 @ 0x75fac0e340] silence_start: 78.795667",
+    "[Parsed_silencedetect_0 @ 0x75fac0e340] silence_end: 79.266667 | silence_duration: 0.471"
+  ],
+  "integrated_lufs": "-14.02",
+  "true_peak_dbtp": "-1.82",
+  "last_frame_sample_s": 79.216667,
+  "sha256": "bbb69cfe5f216b75acdae46ca43d18423c482361c1f9e2ee73566c9c26a433b9",
+  "picture_check": "Reviewed every cut midpoint, last visible frame and thumbnail; displayed nouns match the images.",
+  "source_window_max_s": 3.882,
+  "review_status": "passed",
+  "sound_check": "Selected by official listening, verified with official alignment, local vocal recognition and final encoded signal scan.",
+  "checked_at": "2026-12-22T12:35:30+09:00"
+}

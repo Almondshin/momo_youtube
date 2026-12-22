@@ -1,0 +1,332 @@
+[
+  {
+    "cut": "c03",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 2.925,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 2.925,
+    "end": 5.599,
+    "keyword": "STRAWBERRY",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 5.599,
+    "end": 7.155,
+    "keyword": "GRAPES",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c05",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.27,
+    "start": 7.155,
+    "end": 9.909,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c04",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.0,
+    "start": 9.909,
+    "end": 11.7845,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c06",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 11.7845,
+    "end": 13.66,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 13.66,
+    "end": 16.225,
+    "keyword": "STRAWBERRY",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c08",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.54,
+    "start": 16.225,
+    "end": 18.958,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c09",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.27,
+    "start": 18.958,
+    "end": 20.769,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c10",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.81,
+    "start": 20.769,
+    "end": 23.618,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c11",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 23.618,
+    "end": 26.117,
+    "keyword": "STRAWBERRY",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c12",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 26.117,
+    "end": 27.863,
+    "keyword": "GRAPES",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.54,
+    "start": 27.863,
+    "end": 30.377,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c14",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.0,
+    "start": 30.377,
+    "end": 32.587,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c15",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.81,
+    "start": 32.587,
+    "end": 34.797,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c16",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 34.797,
+    "end": 37.052,
+    "keyword": "GRAPES",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c17",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.0,
+    "start": 37.052,
+    "end": 39.083,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c18",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.27,
+    "start": 39.083,
+    "end": 41.243,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c19",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.27,
+    "start": 41.243,
+    "end": 44.381,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c20",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 44.381,
+    "end": 46.84,
+    "keyword": "STRAWBERRY",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c21",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.81,
+    "start": 46.84,
+    "end": 48.651,
+    "keyword": "GRAPES",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c22",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.54,
+    "start": 48.651,
+    "end": 51.155,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c23",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.54,
+    "start": 51.155,
+    "end": 53.395,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c24",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 53.395,
+    "end": 55.635,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c25",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 55.635,
+    "end": 58.062,
+    "keyword": "STRAWBERRY",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c26",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 58.062,
+    "end": 60.489,
+    "keyword": "STRAWBERRY",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 60.489,
+    "end": 62.789,
+    "keyword": "GRAPES",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c28",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 62.789,
+    "end": 65.089,
+    "keyword": "GRAPES",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c29",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.81,
+    "start": 65.089,
+    "end": 67.968,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c30",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.6395,
+    "start": 67.968,
+    "end": 71.2185,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c31",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 71.2185,
+    "end": 74.469,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c32",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 74.469,
+    "end": 77.7195,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c33",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.0,
+    "start": 77.7195,
+    "end": 80.97,
+    "keyword": "",
+    "source_window_end": 3.942
+  }
+]

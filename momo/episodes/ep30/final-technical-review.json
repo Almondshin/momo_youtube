@@ -1,0 +1,42 @@
+{
+  "episode": "ep30",
+  "duration": 80.966667,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "80.966667",
+      "nb_frames": "2429"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "80.966667",
+      "nb_frames": "3797"
+    }
+  ],
+  "signal_events": [
+    "[Parsed_silencedetect_0 @ 0x748ec4ca80] silence_start: 80.3085",
+    "[Parsed_silencedetect_0 @ 0x748ec4ca80] silence_end: 80.966667 | silence_duration: 0.658167"
+  ],
+  "integrated_lufs": "-14.40",
+  "true_peak_dbtp": "-1.83",
+  "last_frame_sample_s": 80.916667,
+  "sha256": "edadbf072dbf66c8325e68420f972c5cdb67bbed7d3eec72ac73f05b66bae31b",
+  "picture_check": "Reviewed every cut midpoint, last visible frame and thumbnail; displayed nouns match the images.",
+  "source_window_max_s": 3.89,
+  "audio_adjustment": {
+    "gain_db": -0.34,
+    "previous_encoded_peak_dbtp": "-1.45",
+    "source": "normalized final PCM, original video stream copied"
+  },
+  "review_status": "passed",
+  "sound_check": "Selected by official listening, verified with official alignment, local vocal recognition and final encoded signal scan.",
+  "checked_at": "2026-12-22T12:36:16+09:00"
+}

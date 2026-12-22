@@ -1,0 +1,19 @@
+{
+  "reviewer": "agent",
+  "selected_take": 1,
+  "suno_id": "5d8c9f40-03aa-4980-bbe9-6478039531c6",
+  "official_listen_file": "suno/listen-1.json",
+  "official_timed_lines": 23,
+  "independent_vocal_asr": {
+    "lyric_words": 52,
+    "heard_words": 51,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "song_start_seconds": 0,
+  "first_aligned_word_s": 2.321,
+  "last_aligned_word_s": 74.058,
+  "duration": 79.25
+}

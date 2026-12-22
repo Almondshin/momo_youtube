@@ -1,0 +1,332 @@
+[
+  {
+    "cut": "c03",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 2.221,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 2.221,
+    "end": 4.446,
+    "keyword": "딸기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 4.446,
+    "end": 6.701,
+    "keyword": "포도",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c05",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.27,
+    "start": 6.701,
+    "end": 8.961,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c04",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.0,
+    "start": 8.961,
+    "end": 11.44,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c06",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 11.44,
+    "end": 13.6825,
+    "keyword": "딸기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 13.6825,
+    "end": 15.925,
+    "keyword": "딸기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c08",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.54,
+    "start": 15.925,
+    "end": 17.886,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c09",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.27,
+    "start": 17.886,
+    "end": 20.086,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c10",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 20.086,
+    "end": 22.311,
+    "keyword": "딸기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c11",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 22.311,
+    "end": 24.586,
+    "keyword": "포도",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c12",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.81,
+    "start": 24.586,
+    "end": 26.835,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.54,
+    "start": 26.835,
+    "end": 29.6935,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c14",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 29.6935,
+    "end": 32.552,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c15",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 32.552,
+    "end": 35.4105,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c16",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.0,
+    "start": 35.4105,
+    "end": 38.269,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c17",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.81,
+    "start": 38.269,
+    "end": 40.3795,
+    "keyword": "포도",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c18",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 40.3795,
+    "end": 42.49,
+    "keyword": "포도",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c19",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.27,
+    "start": 42.49,
+    "end": 44.68,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c20",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.81,
+    "start": 44.68,
+    "end": 46.935,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c21",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.27,
+    "start": 46.935,
+    "end": 49.185,
+    "keyword": "딸기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c22",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 49.185,
+    "end": 51.479,
+    "keyword": "포도",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c23",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.54,
+    "start": 51.479,
+    "end": 53.689,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c24",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.0,
+    "start": 53.689,
+    "end": 56.4865,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c25",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.54,
+    "start": 56.4865,
+    "end": 59.284,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c26",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 59.284,
+    "end": 62.0815,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.81,
+    "start": 62.0815,
+    "end": 64.879,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c28",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.81,
+    "start": 64.879,
+    "end": 67.229,
+    "keyword": "딸기",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c29",
+    "source": "c02",
+    "source_cut": "c25",
+    "at": 0.794,
+    "start": 67.229,
+    "end": 70.317,
+    "keyword": "포도",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c30",
+    "source": "c03",
+    "source_cut": "c26",
+    "at": 0.0,
+    "start": 70.317,
+    "end": 72.2775,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c31",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.27,
+    "start": 72.2775,
+    "end": 74.238,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c32",
+    "source": "c04",
+    "source_cut": "c03",
+    "at": 0.54,
+    "start": 74.238,
+    "end": 76.744,
+    "keyword": "",
+    "source_window_end": 3.95
+  },
+  {
+    "cut": "c33",
+    "source": "c01",
+    "source_cut": "c10",
+    "at": 0.0,
+    "start": 76.744,
+    "end": 79.25,
+    "keyword": "",
+    "source_window_end": 3.942
+  }
+]
