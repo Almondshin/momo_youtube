@@ -1,0 +1,49 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -27,
+    "p90_abs": 154
+  },
+  "resolved_words": 108,
+  "total_words": 110,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 15,
+      "t": 46.291,
+      "section": "Verse 2",
+      "beat": 2.93,
+      "median": 0.68,
+      "beats": -1.76,
+      "text": "A hug for us all"
+    },
+    {
+      "kind": "phase",
+      "line": 21,
+      "t": 67.369,
+      "section": "Outro",
+      "beat": 2.63,
+      "median": 3.62,
+      "beats": -0.99,
+      "text": "Hug teddy bear"
+    },
+    {
+      "kind": "phase",
+      "line": 22,
+      "t": 72.457,
+      "section": "Outro",
+      "beat": 0.22,
+      "median": 3.62,
+      "beats": 0.6,
+      "text": "Sweet dreams everywhere"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 110,
+    "heard_words": 110,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": 4,
+    "p90_abs": 130
+  },
+  "resolved_words": 66,
+  "total_words": 68,
+  "review_flags": [
+    {
+      "kind": "phase",
+      "line": 4,
+      "t": 12.842,
+      "section": "Verse 1",
+      "beat": 1.77,
+      "median": 3.37,
+      "beats": -1.59,
+      "text": "작은 파란 책"
+    },
+    {
+      "kind": "phase",
+      "line": 5,
+      "t": 14.13,
+      "section": "Verse 1",
+      "beat": 3.97,
+      "median": 3.37,
+      "beats": 0.61,
+      "text": "표지를 보아요"
+    },
+    {
+      "kind": "phase",
+      "line": 15,
+      "t": 36.344,
+      "section": "Verse 2",
+      "beat": 1.92,
+      "median": 3.37,
+      "beats": -1.45,
+      "text": "꼬옥 안아요"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 68,
+    "heard_words": 62,
+    "matched": 0.941,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  }
+}

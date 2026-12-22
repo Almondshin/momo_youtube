@@ -1,0 +1,312 @@
+[
+  {
+    "cut": "c03",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 1.393,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.0,
+    "start": 1.393,
+    "end": 3.738,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.0,
+    "start": 3.738,
+    "end": 6.118,
+    "keyword": "곰 인형",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c05",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.27,
+    "start": 6.118,
+    "end": 8.163,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c04",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 8.163,
+    "end": 10.9215,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c06",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.27,
+    "start": 10.9215,
+    "end": 13.68,
+    "keyword": "",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.54,
+    "start": 13.68,
+    "end": 16.06,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c08",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 16.06,
+    "end": 18.335,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c09",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.81,
+    "start": 18.335,
+    "end": 20.405,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c10",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.0,
+    "start": 20.405,
+    "end": 22.475,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c11",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.27,
+    "start": 22.475,
+    "end": 24.85,
+    "keyword": "곰 인형",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c12",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.54,
+    "start": 24.85,
+    "end": 26.885,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c13",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 26.885,
+    "end": 30.048,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c14",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.54,
+    "start": 30.048,
+    "end": 32.463,
+    "keyword": "곰 인형",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c15",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.81,
+    "start": 32.463,
+    "end": 34.792,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c16",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.81,
+    "start": 34.792,
+    "end": 36.264,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c17",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.0,
+    "start": 36.264,
+    "end": 39.465,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c18",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 39.465,
+    "end": 42.666,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c19",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.27,
+    "start": 42.666,
+    "end": 45.867,
+    "keyword": "",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c20",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.54,
+    "start": 45.867,
+    "end": 48.222,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c21",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.81,
+    "start": 48.222,
+    "end": 50.601,
+    "keyword": "곰 인형",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c22",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 50.601,
+    "end": 52.642,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c23",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.27,
+    "start": 52.642,
+    "end": 55.4105,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c24",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 55.4105,
+    "end": 58.179,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c25",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.81,
+    "start": 58.179,
+    "end": 60.0675,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c26",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.0,
+    "start": 60.0675,
+    "end": 61.956,
+    "keyword": "책",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c27",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.0,
+    "start": 61.956,
+    "end": 63.784,
+    "keyword": "곰 인형",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c28",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.27,
+    "start": 63.784,
+    "end": 65.612,
+    "keyword": "곰 인형",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c29",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.5052,
+    "start": 65.612,
+    "end": 68.8468,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c30",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.27,
+    "start": 68.8468,
+    "end": 72.0817,
+    "keyword": "",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c31",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.54,
+    "start": 72.0817,
+    "end": 75.3165,
+    "keyword": "",
+    "source_window_end": 3.942
+  }
+]

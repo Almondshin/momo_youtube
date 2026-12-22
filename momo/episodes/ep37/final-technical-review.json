@@ -1,0 +1,37 @@
+{
+  "episode": "ep37",
+  "duration": 75.3,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "75.300000",
+      "nb_frames": "2259"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "75.300000",
+      "nb_frames": "3531"
+    }
+  ],
+  "signal_events": [
+    "[Parsed_silencedetect_0 @ 0x768703dec0] silence_start: 74.712271",
+    "[Parsed_silencedetect_0 @ 0x768703dec0] silence_end: 75.3 | silence_duration: 0.587729"
+  ],
+  "integrated_lufs": "-14.02",
+  "true_peak_dbtp": "-1.85",
+  "last_frame_sample_s": 75.25,
+  "sha256": "4f07fbfdbfab1be4ef7f698bd258ee4193ff3519748cf8f66cebd113319ee17c",
+  "picture_check": "Reviewed every cut midpoint, last visible frame and thumbnail; displayed nouns match the images.",
+  "source_window_max_s": 3.7748,
+  "review_status": "passed",
+  "sound_check": "Selected by official listening, verified with official alignment, local vocal recognition and final encoded signal scan.",
+  "checked_at": "2026-12-22T12:43:22+09:00"
+}

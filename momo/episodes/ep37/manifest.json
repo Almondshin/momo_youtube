@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep37",
-  "status": "planning",
+  "status": "uploaded",
   "languages": [
     "ko"
   ],
@@ -59,7 +59,7 @@
     "paired_episode": "ep38",
     "shared_visual_owner": "ep37",
     "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
-    "status_note": "Prepared lyrics, official request draft and approved visual set; no submitted song or download yet.",
+    "status_note": "Passed final audio, picture, keyword and reuse checks.",
     "v_over_reason": "Source shots recur on sung keyword changes.",
     "reviewed_visual_windows": {
       "c01": {
@@ -83,110 +83,652 @@
         "to_s": 3.8
       }
     },
-    "visual_handoff": "책 표지의 달에서 베개 옆 곰 인형으로 전환한다. 마지막 휴식 장면은 발성 뒤에 쓴다."
+    "visual_handoff": "책 표지의 달에서 베개 옆 곰 인형으로 전환한다. 마지막 휴식 장면은 발성 뒤에 쓴다.",
+    "delivery_end_source_s": 75.31649999999999,
+    "selected_song": "516cc897-b88a-43e5-a77a-8cc77fb5badd",
+    "actual_source_count": 4,
+    "turnaround_review": {
+      "file": "suno/turnaround-review.json",
+      "removed_original_s": [
+        42.247,
+        46.9305
+      ],
+      "seconds_saved": 4.6835,
+      "editor": "agent"
+    },
+    "agent_visual_review_sha256": "4f07fbfdbfab1be4ef7f698bd258ee4193ff3519748cf8f66cebd113319ee17c",
+    "agent_review_date": "2026-12-22",
+    "final_qa": "final-technical-review.json"
   },
   "song": {
     "caption_mode": "keywords",
-    "track": {}
+    "track": {
+      "status": "generated",
+      "job_id": "local:df8fe108a2f4",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "df8fe108a2f47a604f540bdaecdc8fc1cd340614",
+      "tool": "suno",
+      "source_file": "original.wav",
+      "duration": 75.316542,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:571e539373da",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:30Z",
+          "credits": 0
+        },
+        {
+          "job_id": "local:df8fe108a2f4",
+          "status": "generated",
+          "url": null,
+          "credits": 0,
+          "reason": "Shorten a verified instrumental interlude on complete bars; original WAV retained."
+        }
+      ],
+      "analysis": {
+        "bpm": 102.4882,
+        "beat0": 0.0958,
+        "downbeat0": 0.0958,
+        "confidence": 1.771,
+        "downbeats": [
+          0.0958,
+          2.4375,
+          4.7793,
+          7.121,
+          9.4627,
+          11.8045,
+          14.1462,
+          16.4879,
+          18.8297,
+          21.1714,
+          23.5131,
+          25.8549,
+          28.1966,
+          30.5383,
+          32.8801,
+          35.2218,
+          37.5635,
+          39.9053,
+          42.247,
+          44.5887,
+          46.9304,
+          49.2722,
+          51.6139,
+          53.9556,
+          56.2974,
+          58.6391,
+          60.9808,
+          63.3226,
+          65.6643,
+          68.006,
+          70.3478,
+          72.6895,
+          75.0312
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            2.3,
+            1.4,
+            -0.9,
+            -8.7,
+            -6.7
+          ],
+          "trend_ms": -11.2
+        },
+        "source": "instrumental stem"
+      },
+      "end": 75.31649999999999,
+      "lyrics_sha1": "df8fe108a2f47a604f540bdaecdc8fc1cd340614",
+      "edits": [
+        {
+          "from_sha1": "571e539373da666eb4124822e5a3cccaf43cfefc",
+          "removed": [
+            [
+              42.247,
+              46.9305
+            ]
+          ]
+        }
+      ],
+      "unedited_duration": 80.0
+    },
+    "vocals": {
+      "status": "generated",
+      "job_id": "local:3ff906f59007",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "3ff906f59007911e9ed777236b04e68f04fb6c63",
+      "of": "df8fe108a2f47a604f540bdaecdc8fc1cd340614",
+      "history": [
+        {
+          "job_id": "local:22659a767708",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-22T03:30Z",
+          "credits": 0
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 102.4882,
+    "lyrics": [
+      {
+        "text": "책 한 권 여기",
+        "section": "Chorus",
+        "words": [
+          [
+            "책",
+            1.493,
+            1.813
+          ],
+          [
+            "한",
+            1.813,
+            2.107
+          ],
+          [
+            "권",
+            2.167,
+            2.438
+          ],
+          [
+            "여기",
+            2.471,
+            2.805
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "곰 인형 하나",
+        "section": "Chorus",
+        "words": [
+          [
+            "곰",
+            3.838,
+            4.213
+          ],
+          [
+            "인형",
+            4.222,
+            4.716
+          ],
+          [
+            "하나",
+            4.716,
+            5.584
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "이리 와 나란히",
+        "section": "Chorus",
+        "words": [
+          [
+            "이리",
+            6.198,
+            6.755
+          ],
+          [
+            "와",
+            7.076,
+            7.42
+          ],
+          [
+            "나란히",
+            7.42,
+            7.874
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋 웃어요",
+        "section": "Chorus",
+        "words": [
+          [
+            "방긋",
+            8.243,
+            8.726
+          ],
+          [
+            "웃어요",
+            8.871,
+            8.986
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "작은 파란 책",
+        "section": "Verse 1",
+        "words": [
+          [
+            "작은",
+            12.842,
+            13.702
+          ],
+          [
+            "파란",
+            13.702,
+            13.78
+          ],
+          [
+            "책",
+            13.78,
+            14.07
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "표지를 보아요",
+        "section": "Verse 1",
+        "words": [
+          [
+            "표지를",
+            14.13,
+            14.718
+          ],
+          [
+            "보아요",
+            14.718,
+            15.581
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "두 손을 모아서",
+        "section": "Verse 1",
+        "words": [
+          [
+            "두",
+            16.14,
+            16.444
+          ],
+          [
+            "손을",
+            16.474,
+            17.072
+          ],
+          [
+            "모아서",
+            17.512,
+            18.006
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "책처럼 펼쳐요",
+        "section": "Verse 1",
+        "words": [
+          [
+            "책처럼",
+            18.435,
+            19.363
+          ],
+          [
+            "펼쳐요",
+            19.363,
+            20.086
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "책 한 권 여기",
+        "section": "Chorus",
+        "words": [
+          [
+            "책",
+            20.236,
+            20.286
+          ],
+          [
+            "한",
+            20.286,
+            20.51
+          ],
+          [
+            "권",
+            20.51,
+            20.799
+          ],
+          [
+            "여기",
+            20.894,
+            21.538
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "곰 인형 하나",
+        "section": "Chorus",
+        "words": [
+          [
+            "곰",
+            22.575,
+            22.947
+          ],
+          [
+            "인형",
+            22.954,
+            23.458
+          ],
+          [
+            "하나",
+            23.458,
+            24.371
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "이리 와 나란히",
+        "section": "Chorus",
+        "words": [
+          [
+            "이리",
+            24.93,
+            25.489
+          ],
+          [
+            "와",
+            25.803,
+            26.142
+          ],
+          [
+            "나란히",
+            26.142,
+            26.681
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋 웃어요",
+        "section": "Chorus",
+        "words": [
+          [
+            "방긋",
+            26.965,
+            27.471
+          ],
+          [
+            "웃어요",
+            27.619,
+            27.719
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "곰 인형 안녕",
+        "section": "Verse 2",
+        "words": [
+          [
+            "곰",
+            30.148,
+            30.507
+          ],
+          [
+            "인형",
+            30.507,
+            31.329
+          ],
+          [
+            "안녕",
+            31.395,
+            32.114
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "폭신한 두 팔",
+        "section": "Verse 2",
+        "words": [
+          [
+            "폭신한",
+            32.543,
+            33.761
+          ],
+          [
+            "두",
+            33.77,
+            34.029
+          ],
+          [
+            "팔",
+            34.029,
+            34.613
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "나도 두 팔 벌려",
+        "section": "Verse 2",
+        "words": [
+          [
+            "나도",
+            34.872,
+            35.232
+          ],
+          [
+            "두",
+            35.232,
+            35.437
+          ],
+          [
+            "팔",
+            35.476,
+            35.815
+          ],
+          [
+            "벌려",
+            35.815,
+            36.254
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "꼬옥 안아요",
+        "section": "Verse 2",
+        "words": [
+          [
+            "꼬옥",
+            36.344,
+            36.902
+          ],
+          [
+            "안아요",
+            36.978,
+            38.978
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "책 한 권 여기",
+        "section": "Final chorus",
+        "words": [
+          [
+            "책",
+            45.967,
+            46.222
+          ],
+          [
+            "한",
+            46.222,
+            46.601
+          ],
+          [
+            "권",
+            46.651,
+            46.888
+          ],
+          [
+            "여기",
+            46.94,
+            47.289
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "곰 인형 하나",
+        "section": "Final chorus",
+        "words": [
+          [
+            "곰",
+            48.322,
+            48.668
+          ],
+          [
+            "인형",
+            48.696,
+            49.26
+          ],
+          [
+            "하나",
+            49.26,
+            50.088
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "이리 와 나란히",
+        "section": "Final chorus",
+        "words": [
+          [
+            "이리",
+            50.681,
+            51.031
+          ],
+          [
+            "와",
+            51.031,
+            51.397
+          ],
+          [
+            "나란히",
+            51.554,
+            52.398
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "방긋 웃어요",
+        "section": "Final chorus",
+        "words": [
+          [
+            "방긋",
+            52.722,
+            53.281
+          ],
+          [
+            "웃어요",
+            53.37,
+            53.46
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "잘 자 작은 책",
+        "section": "Outro",
+        "words": [
+          [
+            "잘",
+            56.144,
+            56.695
+          ],
+          [
+            "자",
+            56.813,
+            57.376
+          ],
+          [
+            "작은",
+            57.376,
+            58.192
+          ],
+          [
+            "책",
+            58.279,
+            58.519
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "잘 자 곰 인형",
+        "section": "Outro",
+        "words": [
+          [
+            "잘",
+            60.833,
+            61.376
+          ],
+          [
+            "자",
+            61.452,
+            62.056
+          ],
+          [
+            "곰",
+            62.056,
+            62.385
+          ],
+          [
+            "인형",
+            62.385,
+            62.779
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "꿈에서 만나",
+        "section": "Outro",
+        "words": [
+          [
+            "꿈에서",
+            65.692,
+            67.379
+          ],
+          [
+            "만나",
+            67.379,
+            68.661
+          ]
+        ],
+        "official_success_fraction": 1.0
+      }
+    ]
   },
   "cuts": [
     {
-      "id": "c01",
-      "scene": 1,
-      "type": "V",
-      "bars": 1,
-      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
-      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
-      "clip_model": "seedance_2_0_mini",
-      "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "937cc595-d397-4b0b-94d0-cb8f1ac556c6",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055240_937cc595-d397-4b0b-94d0-cb8f1ac556c6.mp4",
-          "source_episode": "ep10",
-          "source_cut": "c07",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "666a083b-1da7-434e-a0e2-97b1bbda6a44",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053945_666a083b-1da7-434e-a0e2-97b1bbda6a44.png",
-          "source_episode": "ep10",
-          "source_cut": "c07",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
-      "lipsync": false,
-      "narration": {
-        "ko": ""
-      },
-      "keyword": {
-        "ko": "책"
-      },
-      "source_episode": "ep10",
-      "source_cut": "c07",
-      "text_at": 0,
-      "text_pos": "bottom",
-      "transition": "cut",
-      "inset": 0,
-      "fill": "hold",
-      "momo": false
-    },
-    {
-      "id": "c02",
-      "scene": 2,
-      "type": "V",
-      "bars": 1,
-      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
-      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
-      "clip_model": "seedance_2_0_mini",
-      "clip_seconds": 4,
-      "gen": {
-        "clip": {
-          "status": "approved",
-          "job_id": "83f824c3-3633-4bb9-a006-5204a31ce76b",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055612_83f824c3-3633-4bb9-a006-5204a31ce76b.mp4",
-          "source_episode": "ep10",
-          "source_cut": "c12",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        },
-        "image": {
-          "status": "approved",
-          "job_id": "afe0b3a6-0f92-4080-98cc-3f75b4a05353",
-          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054111_afe0b3a6-0f92-4080-98cc-3f75b4a05353.png",
-          "source_episode": "ep10",
-          "source_cut": "c12",
-          "credits": 0,
-          "attempts": 0,
-          "history": []
-        }
-      },
-      "lipsync": false,
-      "narration": {
-        "ko": ""
-      },
-      "keyword": {
-        "ko": "곰 인형"
-      },
-      "source_episode": "ep10",
-      "source_cut": "c12",
-      "text_at": 0,
-      "text_pos": "bottom",
-      "transition": "cut",
-      "inset": 0,
-      "fill": "hold",
-      "momo": false
-    },
-    {
       "id": "c03",
-      "scene": 3,
+      "scene": 1,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
@@ -229,11 +771,143 @@
       "transition": "cut",
       "inset": 0,
       "fill": "hold",
-      "momo": false
+      "momo": false,
+      "cut_at": 0.0,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c01",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "937cc595-d397-4b0b-94d0-cb8f1ac556c6",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055240_937cc595-d397-4b0b-94d0-cb8f1ac556c6.mp4",
+          "source_episode": "ep10",
+          "source_cut": "c07",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "666a083b-1da7-434e-a0e2-97b1bbda6a44",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053945_666a083b-1da7-434e-a0e2-97b1bbda6a44.png",
+          "source_episode": "ep10",
+          "source_cut": "c07",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 1.393,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c02",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "83f824c3-3633-4bb9-a006-5204a31ce76b",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_055612_83f824c3-3633-4bb9-a006-5204a31ce76b.mp4",
+          "source_episode": "ep10",
+          "source_cut": "c12",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "afe0b3a6-0f92-4080-98cc-3f75b4a05353",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054111_afe0b3a6-0f92-4080-98cc-3f75b4a05353.png",
+          "source_episode": "ep10",
+          "source_cut": "c12",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "곰 인형"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 3.738,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c05",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "Ducky does two big happy hops on the blanket and flaps its tiny wings, its little beak stays closed, the bed and the pillow stay completely still",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c14",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 6.118,
+      "source_generation_cut": "c03"
     },
     {
       "id": "c04",
-      "scene": 4,
+      "scene": 5,
       "type": "V",
       "bars": 1,
       "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
@@ -275,7 +949,834 @@
       "text_pos": "bottom",
       "transition": "cut",
       "inset": 0,
-      "fill": "hold"
+      "fill": "hold",
+      "cut_at": 8.163,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c06",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 10.9215,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c07",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 13.68,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c08",
+      "scene": 7,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.27
+      },
+      "cut_at": 16.06,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c09",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 18.335,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c10",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 20.405,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c11",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "곰 인형"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 22.475,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c12",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "Ducky does two big happy hops on the blanket and flaps its tiny wings, its little beak stays closed, the bed and the pillow stay completely still",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c14",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 24.85,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c13",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.54
+      },
+      "cut_at": 26.885,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c14",
+      "scene": 12,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "곰 인형"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 30.048,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c15",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "Ducky does two big happy hops on the blanket and flaps its tiny wings, its little beak stays closed, the bed and the pillow stay completely still",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c14",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.81
+      },
+      "cut_at": 32.463,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c16",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.81
+      },
+      "cut_at": 34.792,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c17",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "Ducky does two big happy hops on the blanket and flaps its tiny wings, its little beak stays closed, the bed and the pillow stay completely still",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c14",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 36.264,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c18",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.0
+      },
+      "cut_at": 39.465,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c19",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 42.666,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c20",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 45.867,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c21",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "곰 인형"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.81
+      },
+      "cut_at": 48.222,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c22",
+      "scene": 18,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.27
+      },
+      "cut_at": 50.601,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c23",
+      "scene": 19,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] standing on the soft pale-pink blanket beside the round white pillow on a small white wooden bed, full body, facing the viewer, big happy eyes, little beak closed, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "Ducky does two big happy hops on the blanket and flaps its tiny wings, its little beak stays closed, the bed and the pillow stay completely still",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c14",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.27
+      },
+      "cut_at": 52.642,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c24",
+      "scene": 19,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.54
+      },
+      "cut_at": 55.4105,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c25",
+      "scene": 20,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 58.179,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c26",
+      "scene": 20,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "책"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 60.0675,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c27",
+      "scene": 21,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "곰 인형"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.0
+      },
+      "cut_at": 61.956,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c28",
+      "scene": 21,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": "곰 인형"
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.27
+      },
+      "cut_at": 63.784,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c29",
+      "scene": 22,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Momo] and [Ducky] fast asleep together in the small white wooden bed under the soft pale-pink blanket, seen from the front at a slight high angle, Momo dressed for bed in mint-green star-print pajamas instead of the overalls: soft mint-green pajamas in the same mint as her overalls with a tiny white star print, a round collar and two small yellow buttons high on the chest, one under each shoulder, lying on her back with her head on the round white pillow and her face toward the viewer, both of her eyes fully closed as two soft curved lines, a peaceful little smile, hugging a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, both long floppy ears lying flat and limp on the pillow, hanging down beside her cheeks, the ears never stand up, Ducky curled up asleep on the far corner of the pillow beside her head, a little apart with a clear gap between them, both of Ducky's eyes fully closed, a small round window above the bed showing a deep-blue evening sky with a pale-yellow crescent moon and little golden stars, a little bedside table with a small warm glowing lamp, soft lavender-blue walls, warm soft lamplight keeps the room cozy",
+      "motion": "Momo and Ducky lie completely still, fast asleep, the whole time: eyes gently closed, Momo's mouth stays softly closed in a tiny peaceful smile, Ducky's beak stays closed, only their chests rise and fall very slowly with each slow breath, the little golden stars in the window twinkle softly, the bedside lamp glows warmly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 10,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c25",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "clip_from": {
+        "cut": "c04",
+        "at": 0.5052
+      },
+      "cut_at": 65.612,
+      "source_generation_cut": "c04"
+    },
+    {
+      "id": "c30",
+      "scene": 22,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "one small closed picture book with a plain soft-blue cover showing only a simple yellow crescent-moon picture, lying on the left half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the book stays completely still and closed and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c07",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 68.8468,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c31",
+      "scene": 22,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "a small soft light-brown teddy bear with round ears, a cream muzzle and a tiny stitched smile, sitting on the right half of the round white pillow on a small white wooden bed with a soft pale-pink blanket, facing the viewer, Momo's cozy bedroom in the evening with soft lavender-blue walls and a small warm glowing bedside lamp softly blurred behind, warm soft lamplight",
+      "motion": "the teddy bear stays completely still and keeps the same look, tiny golden sparkles twinkle around it, the bedside lamp glows softly",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 4,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "ko": ""
+      },
+      "keyword": {
+        "ko": ""
+      },
+      "source_episode": "ep10",
+      "source_cut": "c12",
+      "text_at": 0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0.54
+      },
+      "cut_at": 72.0817,
+      "source_generation_cut": "c02"
     }
   ]
 }

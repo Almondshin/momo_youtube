@@ -1,0 +1,34 @@
+{
+  "episode": "ep38",
+  "duration": 80.8,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "80.800000",
+      "nb_frames": "2424"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "80.800000",
+      "nb_frames": "3789"
+    }
+  ],
+  "signal_events": [],
+  "integrated_lufs": "-14.04",
+  "true_peak_dbtp": "-1.65",
+  "last_frame_sample_s": 80.75,
+  "sha256": "4bff26ee4593b13cf5e3e1d96c4594f130fca8118f4b7fcc88e6b0ed3f05af64",
+  "picture_check": "Reviewed every cut midpoint, last visible frame and thumbnail; displayed nouns match the images.",
+  "source_window_max_s": 3.882,
+  "review_status": "passed",
+  "sound_check": "Selected by official listening, verified with official alignment, local vocal recognition and final encoded signal scan.",
+  "checked_at": "2026-12-22T12:44:11+09:00"
+}

@@ -1,0 +1,713 @@
+[
+  {
+    "text": "Book, book, open wide",
+    "section": "Chorus",
+    "words": [
+      [
+        "Book,",
+        2.223,
+        2.543
+      ],
+      [
+        "book,",
+        2.773,
+        3.093
+      ],
+      [
+        "open",
+        3.312,
+        3.632
+      ],
+      [
+        "wide",
+        3.837,
+        4.157
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy bear, sit by my side",
+    "section": "Chorus",
+    "words": [
+      [
+        "Teddy",
+        4.387,
+        4.817
+      ],
+      [
+        "bear,",
+        4.873,
+        5.149
+      ],
+      [
+        "sit",
+        5.149,
+        5.389
+      ],
+      [
+        "by",
+        5.452,
+        5.618
+      ],
+      [
+        "my",
+        5.633,
+        5.847
+      ],
+      [
+        "side",
+        5.847,
+        6.167
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Turn a page and take a look",
+    "section": "Chorus",
+    "words": [
+      [
+        "Turn",
+        6.493,
+        6.813
+      ],
+      [
+        "a",
+        6.813,
+        6.96
+      ],
+      [
+        "page",
+        7.015,
+        7.335
+      ],
+      [
+        "and",
+        7.337,
+        7.577
+      ],
+      [
+        "take",
+        7.578,
+        7.871
+      ],
+      [
+        "a",
+        7.871,
+        8.003
+      ],
+      [
+        "look",
+        8.095,
+        8.415
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy, meet my little book",
+    "section": "Chorus",
+    "words": [
+      [
+        "Teddy,",
+        8.641,
+        9.047
+      ],
+      [
+        "meet",
+        9.116,
+        9.399
+      ],
+      [
+        "my",
+        9.399,
+        9.597
+      ],
+      [
+        "little",
+        9.692,
+        10.202
+      ],
+      [
+        "book",
+        10.52,
+        10.84
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Book on the pillow",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Book",
+        12.861,
+        13.181
+      ],
+      [
+        "on",
+        13.181,
+        13.44
+      ],
+      [
+        "the",
+        13.467,
+        13.684
+      ],
+      [
+        "pillow",
+        13.684,
+        14.164
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Blue as the sky",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Blue",
+        14.704,
+        15.2
+      ],
+      [
+        "as",
+        15.221,
+        15.514
+      ],
+      [
+        "the",
+        15.514,
+        15.659
+      ],
+      [
+        "sky",
+        15.659,
+        15.984
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Make a book with your hands",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Make",
+        16.569,
+        16.885
+      ],
+      [
+        "a",
+        16.885,
+        17.04
+      ],
+      [
+        "book",
+        17.092,
+        17.396
+      ],
+      [
+        "with",
+        17.396,
+        17.648
+      ],
+      [
+        "your",
+        17.648,
+        17.874
+      ],
+      [
+        "hands",
+        17.874,
+        18.427
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hold it up high",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Hold",
+        18.946,
+        19.52
+      ],
+      [
+        "it",
+        19.567,
+        19.832
+      ],
+      [
+        "up",
+        19.832,
+        20.059
+      ],
+      [
+        "high",
+        20.208,
+        20.528
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Book, book, open wide",
+    "section": "Chorus",
+    "words": [
+      [
+        "Book,",
+        23.511,
+        23.831
+      ],
+      [
+        "book,",
+        24.055,
+        24.375
+      ],
+      [
+        "open",
+        24.586,
+        24.906
+      ],
+      [
+        "wide",
+        25.119,
+        25.439
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy bear, sit by my side",
+    "section": "Chorus",
+    "words": [
+      [
+        "Teddy",
+        25.616,
+        26.024
+      ],
+      [
+        "bear,",
+        26.104,
+        26.422
+      ],
+      [
+        "sit",
+        26.422,
+        26.662
+      ],
+      [
+        "by",
+        26.72,
+        26.921
+      ],
+      [
+        "my",
+        26.921,
+        27.142
+      ],
+      [
+        "side",
+        27.142,
+        27.462
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Turn a page and take a look",
+    "section": "Chorus",
+    "words": [
+      [
+        "Turn",
+        27.708,
+        28.028
+      ],
+      [
+        "a",
+        28.041,
+        28.172
+      ],
+      [
+        "page",
+        28.277,
+        28.597
+      ],
+      [
+        "and",
+        28.605,
+        28.804
+      ],
+      [
+        "take",
+        28.804,
+        29.099
+      ],
+      [
+        "a",
+        29.099,
+        29.252
+      ],
+      [
+        "look",
+        29.311,
+        29.631
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy, meet my little book",
+    "section": "Chorus",
+    "words": [
+      [
+        "Teddy,",
+        29.863,
+        30.269
+      ],
+      [
+        "meet",
+        30.336,
+        30.612
+      ],
+      [
+        "my",
+        30.612,
+        30.828
+      ],
+      [
+        "little",
+        30.914,
+        31.494
+      ],
+      [
+        "book",
+        31.735,
+        32.055
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy bear, so soft",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Teddy",
+        34.59,
+        35.056
+      ],
+      [
+        "bear,",
+        35.132,
+        35.415
+      ],
+      [
+        "so",
+        35.415,
+        35.848
+      ],
+      [
+        "soft",
+        35.848,
+        36.557
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy bear, so small",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Teddy",
+        38.823,
+        39.297
+      ],
+      [
+        "bear,",
+        39.371,
+        39.661
+      ],
+      [
+        "so",
+        39.661,
+        40.15
+      ],
+      [
+        "small",
+        40.15,
+        40.723
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Open up your arms",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Open",
+        43.096,
+        43.694
+      ],
+      [
+        "up",
+        43.715,
+        43.962
+      ],
+      [
+        "your",
+        43.998,
+        44.493
+      ],
+      [
+        "arms",
+        44.514,
+        45.608
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "A hug for us all",
+    "section": "Verse 2",
+    "words": [
+      [
+        "A",
+        46.319,
+        46.399
+      ],
+      [
+        "hug",
+        46.789,
+        47.688
+      ],
+      [
+        "for",
+        47.803,
+        48.173
+      ],
+      [
+        "us",
+        48.189,
+        48.733
+      ],
+      [
+        "all",
+        48.739,
+        49.029
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Book, book, open wide",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Book,",
+        53.266,
+        53.586
+      ],
+      [
+        "book,",
+        53.745,
+        54.066
+      ],
+      [
+        "open",
+        54.272,
+        54.592
+      ],
+      [
+        "wide",
+        54.812,
+        55.132
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy bear, sit by my side",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Teddy",
+        55.363,
+        55.811
+      ],
+      [
+        "bear,",
+        55.83,
+        56.091
+      ],
+      [
+        "sit",
+        56.091,
+        56.331
+      ],
+      [
+        "by",
+        56.402,
+        56.597
+      ],
+      [
+        "my",
+        56.606,
+        56.817
+      ],
+      [
+        "side",
+        56.817,
+        57.137
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Turn a page and take a look",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Turn",
+        57.455,
+        57.775
+      ],
+      [
+        "a",
+        57.778,
+        57.933
+      ],
+      [
+        "page",
+        57.974,
+        58.294
+      ],
+      [
+        "and",
+        58.308,
+        58.5
+      ],
+      [
+        "take",
+        58.5,
+        58.82
+      ],
+      [
+        "a",
+        58.846,
+        58.997
+      ],
+      [
+        "look",
+        59.065,
+        59.385
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Teddy, meet my little book",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Teddy,",
+        59.538,
+        59.95
+      ],
+      [
+        "meet",
+        60.08,
+        60.354
+      ],
+      [
+        "my",
+        60.354,
+        60.579
+      ],
+      [
+        "little",
+        60.663,
+        61.199
+      ],
+      [
+        "book",
+        61.42,
+        61.74
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Close the book",
+    "section": "Outro",
+    "words": [
+      [
+        "Close",
+        63.824,
+        64.829
+      ],
+      [
+        "the",
+        64.943,
+        65.183
+      ],
+      [
+        "book",
+        65.731,
+        66.063
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Hug teddy bear",
+    "section": "Outro",
+    "words": [
+      [
+        "Hug",
+        67.548,
+        67.788
+      ],
+      [
+        "teddy",
+        68.074,
+        69.759
+      ],
+      [
+        "bear",
+        69.904,
+        70.324
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Sweet dreams everywhere",
+    "section": "Outro",
+    "words": [
+      [
+        "Sweet",
+        72.261,
+        73.369
+      ],
+      [
+        "dreams",
+        73.369,
+        74.24
+      ],
+      [
+        "everywhere",
+        74.489,
+        76.874
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

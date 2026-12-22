@@ -1,0 +1,746 @@
+{
+ "lines": [
+  {
+   "text": "Book, book, open wide",
+   "section": "Chorus",
+   "words": [
+    [
+     "Book,",
+     1.84,
+     2.52
+    ],
+    [
+     "book,",
+     2.8,
+     3.06
+    ],
+    [
+     "open",
+     3.36,
+     3.72
+    ],
+    [
+     "wide",
+     3.72,
+     4.14
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Teddy bear, sit by my side",
+   "section": "Chorus",
+   "words": [
+    [
+     "Teddy",
+     4.14,
+     4.62
+    ],
+    [
+     "bear,",
+     4.62,
+     5.04
+    ],
+    [
+     "sit",
+     5.22,
+     5.28
+    ],
+    [
+     "by",
+     5.28,
+     5.6
+    ],
+    [
+     "my",
+     5.6,
+     5.82
+    ],
+    [
+     "side",
+     5.82,
+     6.26
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Turn a page and take a look",
+   "section": "Chorus",
+   "words": [
+    [
+     "Turn",
+     6.26,
+     6.66
+    ],
+    [
+     "a",
+     6.66,
+     6.94
+    ],
+    [
+     "page",
+     6.94,
+     7.32
+    ],
+    [
+     "and",
+     7.32,
+     7.46
+    ],
+    [
+     "take",
+     7.46,
+     7.76
+    ],
+    [
+     "a",
+     7.76,
+     8.04
+    ],
+    [
+     "look",
+     8.04,
+     8.36
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Teddy, meet my little book",
+   "section": "Chorus",
+   "words": [
+    [
+     "Teddy,",
+     8.36,
+     8.92
+    ],
+    [
+     "meet",
+     9.18,
+     9.34
+    ],
+    [
+     "my",
+     9.34,
+     9.58
+    ],
+    [
+     "little",
+     9.58,
+     10.08
+    ],
+    [
+     "book",
+     10.08,
+     10.84
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Book on the pillow",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Book",
+     10.84,
+     12.84
+    ],
+    [
+     "on",
+     13.04,
+     13.38
+    ],
+    [
+     "the",
+     13.38,
+     13.54
+    ],
+    [
+     "pillow",
+     13.54,
+     14.36
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Blue as the sky",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Blue",
+     14.36,
+     14.92
+    ],
+    [
+     "as",
+     14.92,
+     15.5
+    ],
+    [
+     "the",
+     15.5,
+     15.66
+    ],
+    [
+     "sky",
+     15.66,
+     16.04
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Make a book with your hands",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Make",
+     16.04,
+     16.78
+    ],
+    [
+     "a",
+     16.78,
+     17.02
+    ],
+    [
+     "book",
+     17.02,
+     17.26
+    ],
+    [
+     "with",
+     17.26,
+     17.54
+    ],
+    [
+     "your",
+     17.54,
+     17.8
+    ],
+    [
+     "hands",
+     17.8,
+     18.56
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Hold it up high",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Hold",
+     18.56,
+     19.24
+    ],
+    [
+     "it",
+     19.24,
+     19.76
+    ],
+    [
+     "up",
+     19.76,
+     20.1
+    ],
+    [
+     "high",
+     20.1,
+     20.66
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Book, book, open wide",
+   "section": "Chorus",
+   "words": [
+    [
+     "Book,",
+     20.66,
+     22.66
+    ],
+    [
+     "book,",
+     24.04,
+     24.22
+    ],
+    [
+     "open",
+     24.46,
+     24.94
+    ],
+    [
+     "wide",
+     24.94,
+     25.36
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Teddy bear, sit by my side",
+   "section": "Chorus",
+   "words": [
+    [
+     "Teddy",
+     25.36,
+     25.88
+    ],
+    [
+     "bear,",
+     25.88,
+     26.3
+    ],
+    [
+     "sit",
+     26.42,
+     26.5
+    ],
+    [
+     "by",
+     26.5,
+     26.84
+    ],
+    [
+     "my",
+     26.84,
+     27.04
+    ],
+    [
+     "side",
+     27.04,
+     27.48
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Turn a page and take a look",
+   "section": "Chorus",
+   "words": [
+    [
+     "Turn",
+     27.48,
+     27.88
+    ],
+    [
+     "a",
+     27.88,
+     28.14
+    ],
+    [
+     "page",
+     28.14,
+     28.54
+    ],
+    [
+     "and",
+     28.54,
+     28.68
+    ],
+    [
+     "take",
+     28.68,
+     28.98
+    ],
+    [
+     "a",
+     28.98,
+     29.24
+    ],
+    [
+     "look",
+     29.24,
+     29.6
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Teddy, meet my little book",
+   "section": "Chorus",
+   "words": [
+    [
+     "Teddy,",
+     29.6,
+     30.16
+    ],
+    [
+     "meet",
+     30.32,
+     30.52
+    ],
+    [
+     "my",
+     30.52,
+     30.82
+    ],
+    [
+     "little",
+     30.82,
+     31.38
+    ],
+    [
+     "book",
+     31.38,
+     32.06
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Teddy bear, so soft",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Teddy",
+     34.04,
+     34.9
+    ],
+    [
+     "bear,",
+     34.9,
+     35.34
+    ],
+    [
+     "so",
+     35.34,
+     35.72
+    ],
+    [
+     "soft",
+     35.72,
+     36.6
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Teddy bear, so small",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Teddy",
+     38.2,
+     39.06
+    ],
+    [
+     "bear,",
+     39.06,
+     39.6
+    ],
+    [
+     "so",
+     39.6,
+     39.96
+    ],
+    [
+     "small",
+     39.96,
+     40.62
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Open up your arms",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Open",
+     42.6,
+     43.46
+    ],
+    [
+     "up",
+     43.46,
+     43.9
+    ],
+    [
+     "your",
+     43.9,
+     44.3
+    ],
+    [
+     "arms",
+     44.3,
+     45.82
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "A hug for us all",
+   "section": "Verse 2",
+   "words": [
+    [
+     "A",
+     45.82,
+     46.56
+    ],
+    [
+     "hug",
+     46.56,
+     47.38
+    ],
+    [
+     "for",
+     47.38,
+     48.1
+    ],
+    [
+     "us",
+     48.1,
+     48.58
+    ],
+    [
+     "all",
+     48.58,
+     49.54
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Book, book, open wide",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Book,",
+     52.66,
+     53.52
+    ],
+    [
+     "book,",
+     53.78,
+     54.02
+    ],
+    [
+     "open",
+     54.22,
+     54.68
+    ],
+    [
+     "wide",
+     54.68,
+     55.08
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "Teddy bear, sit by my side",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Teddy",
+     55.08,
+     55.6
+    ],
+    [
+     "bear,",
+     55.6,
+     56.02
+    ],
+    [
+     "sit",
+     56.02,
+     56.26
+    ],
+    [
+     "by",
+     56.26,
+     56.58
+    ],
+    [
+     "my",
+     56.58,
+     56.8
+    ],
+    [
+     "side",
+     56.8,
+     57.2
+    ]
+   ],
+   "heard": 6,
+   "of": 6
+  },
+  {
+   "text": "Turn a page and take a look",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Turn",
+     57.2,
+     57.64
+    ],
+    [
+     "a",
+     57.64,
+     57.9
+    ],
+    [
+     "page",
+     57.9,
+     58.28
+    ],
+    [
+     "and",
+     58.28,
+     58.42
+    ],
+    [
+     "take",
+     58.42,
+     58.72
+    ],
+    [
+     "a",
+     58.72,
+     58.98
+    ],
+    [
+     "look",
+     58.98,
+     59.3
+    ]
+   ],
+   "heard": 7,
+   "of": 7
+  },
+  {
+   "text": "Teddy, meet my little book",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Teddy,",
+     59.3,
+     59.86
+    ],
+    [
+     "meet",
+     60.12,
+     60.26
+    ],
+    [
+     "my",
+     60.26,
+     60.54
+    ],
+    [
+     "little",
+     60.54,
+     61.04
+    ],
+    [
+     "book",
+     61.04,
+     61.8
+    ]
+   ],
+   "heard": 5,
+   "of": 5
+  },
+  {
+   "text": "Close the book",
+   "section": "Outro",
+   "words": [
+    [
+     "Close",
+     62.78,
+     64.18
+    ],
+    [
+     "the",
+     64.18,
+     65.14
+    ],
+    [
+     "book",
+     65.14,
+     66.1
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Hug teddy bear",
+   "section": "Outro",
+   "words": [
+    [
+     "Hug",
+     67.08,
+     67.78
+    ],
+    [
+     "teddy",
+     67.78,
+     69.16
+    ],
+    [
+     "bear",
+     69.16,
+     70.52
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Sweet dreams everywhere",
+   "section": "Outro",
+   "words": [
+    [
+     "Sweet",
+     71.44,
+     72.72
+    ],
+    [
+     "dreams",
+     72.72,
+     74.08
+    ],
+    [
+     "everywhere",
+     74.08,
+     75.74
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  }
+ ],
+ "report": {
+  "lyric_words": 110,
+  "heard_words": 110,
+  "matched": 1.0,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}

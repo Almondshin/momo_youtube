@@ -1,0 +1,332 @@
+[
+  {
+    "cut": "c03",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.0,
+    "start": 0.0,
+    "end": 2.097,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c01",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.0,
+    "start": 2.097,
+    "end": 4.222,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c02",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.0,
+    "start": 4.222,
+    "end": 6.337,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c05",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.27,
+    "start": 6.337,
+    "end": 8.462,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c06",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.27,
+    "start": 8.462,
+    "end": 10.408,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c07",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.27,
+    "start": 10.408,
+    "end": 12.5205,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c08",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.54,
+    "start": 12.5205,
+    "end": 14.633,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c04",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 14.633,
+    "end": 17.008,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c09",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.81,
+    "start": 17.008,
+    "end": 18.824,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c10",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.54,
+    "start": 18.824,
+    "end": 21.0785,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c11",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.27,
+    "start": 21.0785,
+    "end": 23.333,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c12",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.0,
+    "start": 23.333,
+    "end": 25.419,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c13",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.54,
+    "start": 25.419,
+    "end": 27.559,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c14",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.54,
+    "start": 27.559,
+    "end": 29.799,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c15",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.81,
+    "start": 29.799,
+    "end": 31.615,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c16",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.27,
+    "start": 31.615,
+    "end": 34.403,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c17",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.0,
+    "start": 34.403,
+    "end": 37.2533,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c18",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.27,
+    "start": 37.2533,
+    "end": 40.1037,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c19",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.54,
+    "start": 40.1037,
+    "end": 42.954,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c20",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.625,
+    "start": 42.954,
+    "end": 46.211,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c21",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.3125,
+    "start": 46.211,
+    "end": 49.6385,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c22",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.4125,
+    "start": 49.6385,
+    "end": 53.066,
+    "keyword": "",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c23",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.81,
+    "start": 53.066,
+    "end": 55.176,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c24",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.81,
+    "start": 55.176,
+    "end": 57.311,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c25",
+    "source": "c03",
+    "source_cut": "c14",
+    "at": 0.0,
+    "start": 57.311,
+    "end": 59.391,
+    "keyword": "",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c26",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.0,
+    "start": 59.391,
+    "end": 61.342,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c27",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.0,
+    "start": 61.342,
+    "end": 64.582,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c28",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.27,
+    "start": 64.582,
+    "end": 67.822,
+    "keyword": "BOOK",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c29",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.27,
+    "start": 67.822,
+    "end": 70.0995,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c30",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.54,
+    "start": 70.0995,
+    "end": 72.377,
+    "keyword": "TEDDY BEAR",
+    "source_window_end": 3.942
+  },
+  {
+    "cut": "c31",
+    "source": "c04",
+    "source_cut": "c25",
+    "at": 0.0,
+    "start": 72.377,
+    "end": 75.1847,
+    "keyword": "",
+    "source_window_end": 3.8
+  },
+  {
+    "cut": "c32",
+    "source": "c01",
+    "source_cut": "c07",
+    "at": 0.54,
+    "start": 75.1847,
+    "end": 77.9923,
+    "keyword": "",
+    "source_window_end": 3.9
+  },
+  {
+    "cut": "c33",
+    "source": "c02",
+    "source_cut": "c12",
+    "at": 0.81,
+    "start": 77.9923,
+    "end": 80.8,
+    "keyword": "",
+    "source_window_end": 3.942
+  }
+]
