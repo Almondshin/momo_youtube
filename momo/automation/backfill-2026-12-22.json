@@ -1,6 +1,6 @@
 {
   "request_date": "2026-12-22",
-  "status": "10_public_verified_2_ready_channel_upload_limit",
+  "status": "12_public_verified",
   "channel_id": "UCAI7Voo0OwG-7sr1eZeN7dA",
   "dates": [
     {
@@ -268,12 +268,41 @@
           "c22"
         ]
       ],
-      "verified_uploads": []
+      "verified_uploads": [
+        {
+          "ep": "ep39",
+          "language": "ko",
+          "title": "해가 방긋, 구름 둥실 | 따라 부르는 유아 동요 | 모모타임",
+          "video_id": "fUqpd0olsGo",
+          "url": "https://www.youtube.com/watch?v=fUqpd0olsGo",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLHfQPAU3ZVb8",
+          "playlist_member": true,
+          "duration_seconds": 81.633333,
+          "sha256": "c48823423dbbe31eff3fbd95586ffd044ee9478236d9c5e86e170fde83e6b389"
+        },
+        {
+          "ep": "ep40",
+          "language": "en",
+          "title": "Sun Up High, Cloud Drifts By | Toddler Sing-Along | Momo Time",
+          "video_id": "ilVzXnkHI90",
+          "url": "https://www.youtube.com/watch?v=ilVzXnkHI90",
+          "privacy": "public",
+          "made_for_kids": true,
+          "processing_status": "succeeded",
+          "playlist_id": "PLTOO0Q-QSj5I",
+          "playlist_member": true,
+          "duration_seconds": 81.6,
+          "sha256": "bae9f29bc42da5fc237d4103992ffa44420b8d4b73e5b169aa2047472eaae4b0"
+        }
+      ]
     }
   ],
   "new_generation_requests": 12,
   "new_downloads": 12,
-  "new_uploads": 10,
+  "new_uploads": 12,
   "suno_preflight": {
     "generation_credits": 2500,
     "download_credits": 20
@@ -300,7 +329,6 @@
     "status": "failed",
     "error_raw": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
   },
-  "resume": "Resume the saved ep39 and ep40 masters in the registered local Orca automation after the documented YouTube 24-hour wait. First compare local and remote upload records. No new media generation or download needed.",
   "oauth_recheck_after_user_report": {
     "checked_at": "2026-12-22T12:24:05+09:00",
     "status": "no_new_credentials_saved",
@@ -362,8 +390,8 @@
     }
   ],
   "rendered_master_count": 12,
-  "api_verified_public_count": 10,
-  "last_verified_at": "2026-12-22T12:46:48+09:00",
+  "api_verified_public_count": 12,
+  "last_verified_at": "2026-12-23T13:04:13+09:00",
   "unattended_execution_verified": false,
   "initial_youtube_preflight": {
     "en": "invalid_grant: Bad Request",
@@ -389,60 +417,81 @@
       "ep37"
     ]
   },
-  "api_receipt": "backfill-youtube-verification-2026-12-22.json",
-  "pending_uploads": [
-    {
-      "ep": "ep39",
-      "language": "ko",
-      "title": "해가 방긋, 구름 둥실 | 따라 부르는 유아 동요 | 모모타임",
-      "master": "momo/episodes/ep39/out/ep39_ko.mp4",
-      "sha256": "c48823423dbbe31eff3fbd95586ffd044ee9478236d9c5e86e170fde83e6b389",
-      "duration_seconds": 81.633333,
-      "playlist_id": "PLHfQPAU3ZVb8",
-      "status": "upload_failed_channel_limit",
-      "review_status": "passed"
-    },
-    {
-      "ep": "ep40",
-      "language": "en",
-      "title": "Sun Up High, Cloud Drifts By | Toddler Sing-Along | Momo Time",
-      "master": "momo/episodes/ep40/out/ep40_en.mp4",
-      "sha256": "bae9f29bc42da5fc237d4103992ffa44420b8d4b73e5b169aa2047472eaae4b0",
-      "duration_seconds": 81.6,
-      "playlist_id": "PLTOO0Q-QSj5I",
-      "status": "ready_not_submitted",
-      "review_status": "passed"
-    }
-  ],
-  "last_upload_error": {
-    "episode": "ep39",
-    "language": "ko",
-    "stage": "videos.insert",
-    "http_status": 400,
-    "reason": "uploadLimitExceeded",
-    "message": "The user has exceeded the number of videos they may upload.",
-    "ep40_upload_attempted": false
-  },
+  "api_receipt": "backfill-youtube-verification-2026-12-23.json",
+  "pending_uploads": [],
   "resume_automation": {
     "automation_id": "1a9ff939-b41d-4eca-bd80-522cbd58f510",
     "name": "모모타임 12월 21일 해와 구름 업로드 재개",
-    "enabled": true,
-    "next_run_seoul": "2026-12-23T13:00:00+09:00",
+    "enabled": false,
+    "next_run_seoul": null,
     "workspace_path": "/Users/dream/dev/momo_youtube",
     "scope": [
       "ep39",
       "ep40"
     ],
     "generation_allowed": false,
-    "run_verified": false,
+    "run_verified": true,
     "execution": "Orca local workspace",
     "result_destination": "Orca automation run in the existing local workspace",
-    "one_date_precheck": true
+    "one_date_precheck": true,
+    "scheduled_for": "2026-12-23T13:00:00+09:00",
+    "run_id": "d4f4c311-6a04-4ab3-9a5e-a57fabdfc856",
+    "dispatch_status": "dispatched",
+    "disabled_verified_at": "2026-12-23T13:04:31+09:00",
+    "regular_schedule_unchanged": true,
+    "status": "2_public_verified",
+    "checked_at": "2026-12-23T13:04:13+09:00",
+    "api_receipt": "backfill-youtube-verification-2026-12-23.json",
+    "preflight": {
+      "channel_id_by_language": {
+        "ko": "UCAI7Voo0OwG-7sr1eZeN7dA",
+        "en": "UCAI7Voo0OwG-7sr1eZeN7dA"
+      },
+      "initial_channel_upload_count": 36,
+      "same_title_matches": {
+        "ep39": 0,
+        "ep40": 0
+      },
+      "local_upload_records": {
+        "ep39": false,
+        "ep40": false
+      },
+      "sha256_verified": [
+        "ep39",
+        "ep40"
+      ]
+    },
+    "uploaded_video_ids": {
+      "ep39": "fUqpd0olsGo",
+      "ep40": "ilVzXnkHI90"
+    },
+    "new_uploads": 2,
+    "new_generation_requests": 0,
+    "new_downloads": 0,
+    "incremental_costs": {
+      "suno_generation_credits": 0,
+      "suno_download_credits": 0,
+      "higgsfield_credits": 0,
+      "extra_payment": 0
+    }
   },
   "costs": {
     "suno_generation_credits": 120,
     "suno_download_credits": 12,
     "higgsfield_credits": 0,
     "extra_payment": 0
-  }
+  },
+  "previous_upload_error": {
+    "episode": "ep39",
+    "language": "ko",
+    "stage": "videos.insert",
+    "http_status": 400,
+    "reason": "uploadLimitExceeded",
+    "message": "The user has exceeded the number of videos they may upload.",
+    "ep40_upload_attempted": false,
+    "date": "2026-12-22",
+    "resolved_at": "2026-12-23T13:04:13+09:00"
+  },
+  "initial_api_receipt": "backfill-youtube-verification-2026-12-22.json",
+  "resume_record": "backfill-resume-2026-12-23.json"
 }

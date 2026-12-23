@@ -1,16 +1,56 @@
 {
   "automation_id": "1a9ff939-b41d-4eca-bd80-522cbd58f510",
   "name": "모모타임 12월 21일 해와 구름 업로드 재개",
-  "enabled": true,
-  "next_run_seoul": "2026-12-23T13:00:00+09:00",
+  "enabled": false,
+  "next_run_seoul": null,
   "workspace_path": "/Users/dream/dev/momo_youtube",
   "scope": [
     "ep39",
     "ep40"
   ],
   "generation_allowed": false,
-  "run_verified": false,
+  "run_verified": true,
   "execution": "Orca local workspace",
   "result_destination": "Orca automation run in the existing local workspace",
-  "one_date_precheck": true
+  "one_date_precheck": true,
+  "scheduled_for": "2026-12-23T13:00:00+09:00",
+  "run_id": "d4f4c311-6a04-4ab3-9a5e-a57fabdfc856",
+  "dispatch_status": "dispatched",
+  "disabled_verified_at": "2026-12-23T13:04:31+09:00",
+  "regular_schedule_unchanged": true,
+  "status": "2_public_verified",
+  "checked_at": "2026-12-23T13:04:13+09:00",
+  "api_receipt": "backfill-youtube-verification-2026-12-23.json",
+  "preflight": {
+    "channel_id_by_language": {
+      "ko": "UCAI7Voo0OwG-7sr1eZeN7dA",
+      "en": "UCAI7Voo0OwG-7sr1eZeN7dA"
+    },
+    "initial_channel_upload_count": 36,
+    "same_title_matches": {
+      "ep39": 0,
+      "ep40": 0
+    },
+    "local_upload_records": {
+      "ep39": false,
+      "ep40": false
+    },
+    "sha256_verified": [
+      "ep39",
+      "ep40"
+    ]
+  },
+  "uploaded_video_ids": {
+    "ep39": "fUqpd0olsGo",
+    "ep40": "ilVzXnkHI90"
+  },
+  "new_uploads": 2,
+  "new_generation_requests": 0,
+  "new_downloads": 0,
+  "incremental_costs": {
+    "suno_generation_credits": 0,
+    "suno_download_credits": 0,
+    "higgsfield_credits": 0,
+    "extra_payment": 0
+  }
 }

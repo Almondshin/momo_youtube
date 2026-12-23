@@ -1,5 +1,15 @@
 # 모모타임 정기 제작
 
+## 12월 밀린 제작 12편 공개 완료 (2026-12-23)
+
+12월 21일분 [해가 방긋, 구름 둥실](https://www.youtube.com/watch?v=fUqpd0olsGo)과 [Sun Up High, Cloud Drifts By](https://www.youtube.com/watch?v=ilVzXnkHI90)를 12월 23일에 기존 Momo Time 채널에 공개했다. 검수를 통과한 MP4의 SHA-256을 대조하고 그대로 업로드했다. 이번 실행에서 추가 생성·다운로드·결제는 없었다.
+
+13시 04분 KST에 YouTube API로 ep29~40 모두 공개·아동용·처리 성공을 확인했다. 각 제목은 채널에 하나씩이며 영상 ID는 해당 언어 재생목록에 한 번씩 등록돼 있다. ep29~38은 조회만 했다.
+
+재개 예약은 한 번 실행한 뒤 비활성화했다. 월·금 오전 9시 정기 예약은 유지했으며 다음 실행은 12월 25일 금요일 오전 9시 KST다.
+
+[12월 제작 기록](backfill-2026-12-22.json) · [재개 결과](backfill-resume-2026-12-23.json) · [12편 API 검증](backfill-youtube-verification-2026-12-23.json)
+
 ## Higgsfield 연결 복구 (2026-11-23)
 
 사용자가 제공한 공식 주소 `https://mcp.higgsfield.ai/mcp`를 `codex mcp add higgsfield --url …`로 등록하고 OAuth 로그인을 완료했다. CLI `Successfully logged in.`, `enabled: true`, `auth_status: o_auth`를 확인했다. 별도 새 로컬 Codex MCP 런타임에서도 서버 초기화·도구 217개·`toolsError: null`을 확인하고 `balance`를 실제 호출했다: **Plus, 1,177.37크레딧**. 기존 앱 연결 설치 여부와 별개로 이 공식 MCP 경로를 사용할 수 있다.

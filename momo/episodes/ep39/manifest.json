@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ep": "ep39",
-  "status": "assembled",
+  "status": "uploaded",
   "languages": [
     "ko"
   ],
@@ -59,7 +59,7 @@
     "paired_episode": "ep40",
     "shared_visual_owner": "ep39",
     "source_policy": "Approved non-lipsync source windows only. No new visual jobs.",
-    "status_note": "Final master approved. Awaiting YouTube channel daily upload limit reset.",
+    "status_note": "Published on 2026-12-23. YouTube API verified public, made for kids, processing succeeded and one matching language playlist entry.",
     "v_over_reason": "Source shots recur on sung keyword changes.",
     "reviewed_visual_windows": {
       "c01": {
