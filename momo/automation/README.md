@@ -1,5 +1,11 @@
 # 모모타임 정기 제작
 
+## 2026-12-25 버스와 기차
+
+[한국어판](https://www.youtube.com/watch?v=FB7HW-2afNY)과 [영어판](https://www.youtube.com/watch?v=iD1P-YLUYLU)을 공개했다. YouTube API에서 두 편 모두 처리 성공, 아동용, 언어별 재생목록 1건과 채널 내 동일 제목 1건을 확인했다. 승인 원본 3개를 공통으로 사용했다. Suno 생성 20크레딧과 다운로드 2크레딧을 썼고, Higgsfield 사용과 추가 결제는 없었다.
+
+[실행 기록](run-2026-12-25.json) · 다음 정기 실행은 12월 28일 월요일 오전 9시 KST다. 예약 실행과 현재 터미널이 일치했다. 예약 시스템의 최종 종료 상태와 장기 무인 인증 갱신은 확인하지 못했다.
+
 ## 12월 밀린 제작 12편 공개 완료 (2026-12-23)
 
 12월 21일분 [해가 방긋, 구름 둥실](https://www.youtube.com/watch?v=fUqpd0olsGo)과 [Sun Up High, Cloud Drifts By](https://www.youtube.com/watch?v=ilVzXnkHI90)를 12월 23일에 기존 Momo Time 채널에 공개했다. 검수를 통과한 MP4의 SHA-256을 대조하고 그대로 업로드했다. 이번 실행에서 추가 생성·다운로드·결제는 없었다.

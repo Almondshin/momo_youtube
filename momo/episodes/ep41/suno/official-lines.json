@@ -1,0 +1,437 @@
+[
+  {
+    "text": "버스야 빵빵",
+    "section": "Chorus",
+    "words": [
+      [
+        "버스야",
+        0.939,
+        1.812
+      ],
+      [
+        "빵빵",
+        1.98,
+        2.647
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "기차야 칙칙폭폭",
+    "section": "Chorus",
+    "words": [
+      [
+        "기차야",
+        2.833,
+        3.662
+      ],
+      [
+        "칙칙폭폭",
+        3.863,
+        4.766
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빵빵 칙칙폭폭",
+    "section": "Chorus",
+    "words": [
+      [
+        "빵빵",
+        4.945,
+        5.601
+      ],
+      [
+        "칙칙폭폭",
+        5.788,
+        6.8
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "같이 타자",
+    "section": "Chorus",
+    "words": [
+      [
+        "같이",
+        6.85,
+        7.236
+      ],
+      [
+        "타자",
+        7.625,
+        7.988
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "노란 버스",
+    "section": "Verse 1",
+    "words": [
+      [
+        "노란",
+        8.849,
+        9.391
+      ],
+      [
+        "버스",
+        9.586,
+        10.317
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "불이 반짝",
+    "section": "Verse 1",
+    "words": [
+      [
+        "불이",
+        10.801,
+        11.344
+      ],
+      [
+        "반짝",
+        11.591,
+        12.376
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "버스야 빵빵",
+    "section": "Verse 1",
+    "words": [
+      [
+        "버스야",
+        12.795,
+        13.68
+      ],
+      [
+        "빵빵",
+        13.76,
+        13.869
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "나도 빵빵",
+    "section": "Verse 1",
+    "words": [
+      [
+        "나도",
+        13.869,
+        14.24
+      ],
+      [
+        "빵빵",
+        13.869,
+        14.564
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "버스야 빵빵",
+    "section": "Chorus",
+    "words": [
+      [
+        "버스야",
+        20.448,
+        20.837
+      ],
+      [
+        "빵빵",
+        20.791,
+        21.2
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "기차야 칙칙폭폭",
+    "section": "Chorus",
+    "words": [
+      [
+        "기차야",
+        21.239,
+        21.613
+      ],
+      [
+        "칙칙폭폭",
+        21.6,
+        21.951
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빵빵 칙칙폭폭",
+    "section": "Chorus",
+    "words": [
+      [
+        "빵빵",
+        21.649,
+        21.951
+      ],
+      [
+        "칙칙폭폭",
+        21.649,
+        22.733
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "같이 타자",
+    "section": "Chorus",
+    "words": [
+      [
+        "같이",
+        22.755,
+        23.148
+      ],
+      [
+        "타자",
+        23.477,
+        23.851
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빨간 기차",
+    "section": "Verse 2",
+    "words": [
+      [
+        "빨간",
+        24.717,
+        25.561
+      ],
+      [
+        "기차",
+        25.637,
+        26.18
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "하얀 김이 퐁",
+    "section": "Verse 2",
+    "words": [
+      [
+        "하얀",
+        26.429,
+        27.066
+      ],
+      [
+        "김이",
+        27.188,
+        27.557
+      ],
+      [
+        "퐁",
+        28.604,
+        28.861
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "기차야 칙칙폭폭",
+    "section": "Verse 2",
+    "words": [
+      [
+        "기차야",
+        28.604,
+        29.301
+      ],
+      [
+        "칙칙폭폭",
+        29.567,
+        30.586
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "오리도 쏙",
+    "section": "Verse 2",
+    "words": [
+      [
+        "오리도",
+        30.713,
+        31.493
+      ],
+      [
+        "쏙",
+        31.493,
+        31.958
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "손을 흔들어",
+    "section": "Bridge",
+    "words": [
+      [
+        "손을",
+        32.572,
+        32.996
+      ],
+      [
+        "흔들어",
+        33.062,
+        33.831
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "안녕 안녕",
+    "section": "Bridge",
+    "words": [
+      [
+        "안녕",
+        34.539,
+        35.053
+      ],
+      [
+        "안녕",
+        35.056,
+        35.622
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "한 번 더",
+    "section": "Bridge",
+    "words": [
+      [
+        "한",
+        35.738,
+        36.014
+      ],
+      [
+        "번",
+        36.062,
+        36.444
+      ],
+      [
+        "더",
+        36.53,
+        36.61
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "버스야 빵빵",
+    "section": "Final chorus",
+    "words": [
+      [
+        "버스야",
+        40.492,
+        41.373
+      ],
+      [
+        "빵빵",
+        41.588,
+        42.367
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "기차야 칙칙폭폭",
+    "section": "Final chorus",
+    "words": [
+      [
+        "기차야",
+        42.446,
+        43.3
+      ],
+      [
+        "칙칙폭폭",
+        43.437,
+        44.375
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "빵빵 칙칙폭폭",
+    "section": "Final chorus",
+    "words": [
+      [
+        "빵빵",
+        44.559,
+        45.243
+      ],
+      [
+        "칙칙폭폭",
+        45.397,
+        46.413
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "같이 타자",
+    "section": "Final chorus",
+    "words": [
+      [
+        "같이",
+        46.473,
+        46.898
+      ],
+      [
+        "타자",
+        47.165,
+        47.592
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "버스야 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "버스야",
+        68.158,
+        69.068
+      ],
+      [
+        "안녕",
+        69.164,
+        69.978
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "기차야 안녕",
+    "section": "Outro",
+    "words": [
+      [
+        "기차야",
+        72.088,
+        72.981
+      ],
+      [
+        "안녕",
+        73.086,
+        73.862
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

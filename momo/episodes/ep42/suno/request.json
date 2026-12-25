@@ -1,0 +1,13 @@
+{
+  "title": "Who Goes Beep Beep? Bus and Train",
+  "lyrics": "[Chorus]\nWho goes beep beep?\nThe yellow bus!\nWho goes choo choo?\nThe little train!\nWave hello\nHere we go!\n\n[Verse 1]\nBus lights blink\nOne and two\nBeep beep bus\nI see you!\n\n[Chorus]\nWho goes beep beep?\nThe yellow bus!\nWho goes choo choo?\nThe little train!\nWave hello\nHere we go!\n\n[Verse 2]\nPuff puff puff\nUp so high\nChoo choo train\nDuck waves hi!\n\n[Final chorus]\nWho goes beep beep?\nThe yellow bus!\nWho goes choo choo?\nThe little train!\nWave hello\nHere we go!\n\n[Outro]\nBye bye bus\nBye bye train\nSee you again!",
+  "style": "124 BPM skipping swing for toddlers, bright piano, brushed snare, upright bass, playful rising sung questions and compact sung answers, relaxed English articulation. Original independent tune. Single light clear smiling female voice, instantly singable for ages 2 to 4. Early vocal, short catchy refrain, full ending around 82 seconds.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-25-ep42-original-01"
+}

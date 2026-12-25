@@ -1,0 +1,13 @@
+{
+  "title": "버스야 빵빵, 기차야 칙칙폭폭",
+  "lyrics": "[Chorus]\n버스야 빵빵\n기차야 칙칙폭폭\n빵빵 칙칙폭폭\n같이 타자\n\n[Verse 1]\n노란 버스\n불이 반짝\n버스야 빵빵\n나도 빵빵\n\n[Chorus]\n버스야 빵빵\n기차야 칙칙폭폭\n빵빵 칙칙폭폭\n같이 타자\n\n[Verse 2]\n빨간 기차\n하얀 김이 퐁\n기차야 칙칙폭폭\n오리도 쏙\n\n[Bridge]\n손을 흔들어\n안녕 안녕\n한 번 더\n\n[Final chorus]\n버스야 빵빵\n기차야 칙칙폭폭\n빵빵 칙칙폭폭\n같이 타자\n\n[Outro]\n버스야 안녕\n기차야 안녕",
+  "style": "116 BPM buoyant Korean toddler pop. Sunny plucked ukulele, woodblock and bouncy bass, two short horn syllables answered by rolling train syllables, clear rests to echo. Crisp Korean diction. Original independent tune. Single light clear smiling female voice, instantly singable for ages 2 to 4. Early vocal, short catchy refrain, full ending around 82 seconds.",
+  "negative_style": "shouting, rap, deep lead, dense backing choir, unclear syllables, abrupt cutoff, long intro, long instrumental solo",
+  "model": "v6",
+  "vocal_gender": "female",
+  "max_mode": false,
+  "duration": 82,
+  "duration_guidance": true,
+  "duration_strict": true,
+  "idempotency_key": "momo-2026-12-25-ep41-original-01"
+}

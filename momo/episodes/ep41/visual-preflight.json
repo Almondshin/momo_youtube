@@ -1,0 +1,23 @@
+[
+  {
+    "source_episode": "ep09",
+    "source_cut": "c08",
+    "seconds": 6.041667,
+    "signal_events": [],
+    "sha256": "e78735334ff8d4aebc636581d43a775e87cf635107c5496bec4a30c8ce2c2989"
+  },
+  {
+    "source_episode": "ep09",
+    "source_cut": "c13",
+    "seconds": 8.041667,
+    "signal_events": [],
+    "sha256": "f5c68df58e7bd632ef66599a3a0948a8a94e4e416975452d639f22a553229bb3"
+  },
+  {
+    "source_episode": "ep08",
+    "source_cut": "c22",
+    "seconds": 6.041667,
+    "signal_events": [],
+    "sha256": "59f2e0fa958f71b8aecd152c26386becb914d95568b623eb6d7f489d8b6f392a"
+  }
+]

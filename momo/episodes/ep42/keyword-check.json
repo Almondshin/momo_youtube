@@ -1,0 +1,82 @@
+{
+  "samples": [
+    {
+      "keyword": "BUS",
+      "cut": "c01",
+      "refined_word_start": 4.98,
+      "display_at": 4.87,
+      "sample_time": 5.26
+    },
+    {
+      "keyword": "TRAIN",
+      "cut": "c02",
+      "refined_word_start": 8.672,
+      "display_at": 8.637,
+      "sample_time": 9.027
+    },
+    {
+      "keyword": "BUS",
+      "cut": "c06",
+      "refined_word_start": 17.676,
+      "display_at": 17.61,
+      "sample_time": 18.0
+    },
+    {
+      "keyword": "BUS",
+      "cut": "c07",
+      "refined_word_start": 22.451,
+      "display_at": 22.453,
+      "sample_time": 22.843
+    },
+    {
+      "keyword": "BUS",
+      "cut": "c09",
+      "refined_word_start": 28.088,
+      "display_at": 27.963,
+      "sample_time": 28.353
+    },
+    {
+      "keyword": "TRAIN",
+      "cut": "c10",
+      "refined_word_start": 31.814,
+      "display_at": 31.713,
+      "sample_time": 32.103
+    },
+    {
+      "keyword": "TRAIN",
+      "cut": "c14",
+      "refined_word_start": 45.658,
+      "display_at": 45.4,
+      "sample_time": 45.79
+    },
+    {
+      "keyword": "BUS",
+      "cut": "c15",
+      "refined_word_start": 51.17,
+      "display_at": 51.02,
+      "sample_time": 51.41
+    },
+    {
+      "keyword": "TRAIN",
+      "cut": "c16",
+      "refined_word_start": 54.892,
+      "display_at": 54.793,
+      "sample_time": 55.183
+    },
+    {
+      "keyword": "BUS",
+      "cut": "c19",
+      "refined_word_start": 65.558,
+      "display_at": 65.49,
+      "sample_time": 65.88
+    },
+    {
+      "keyword": "TRAIN",
+      "cut": "c20",
+      "refined_word_start": 69.284,
+      "display_at": 69.227,
+      "sample_time": 69.617
+    }
+  ],
+  "final_frame": 2446
+}

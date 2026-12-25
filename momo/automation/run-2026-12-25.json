@@ -1,0 +1,127 @@
+{
+  "status": "2_public_verified",
+  "scheduled_for": "2026-12-25T09:00:00+09:00",
+  "run_id": "10e84252-dfcb-42e3-b554-155d442e7c80",
+  "trigger": "scheduled",
+  "scheduler_status": "dispatched",
+  "current_terminal_matches": true,
+  "precheck_exit": 0,
+  "initial_channel_count": 38,
+  "latest_upload": "ilVzXnkHI90",
+  "channel_ko_en": "UCAI7Voo0OwG-7sr1eZeN7dA",
+  "suno_pro_before": {
+    "generation": 2380,
+    "downloads": 8
+  },
+  "higgsfield_plus_before": 1052.37,
+  "episodes": [
+    "ep41",
+    "ep42"
+  ],
+  "unattended_execution_verified": false,
+  "costs": {
+    "suno_generation_credits": 20,
+    "suno_download_credits": 2,
+    "higgsfield_credits": 0,
+    "extra_payment": 0
+  },
+  "suno_pro_after": {
+    "generation": 2360,
+    "downloads": 6
+  },
+  "shared_sources": [
+    "ep09 c08",
+    "ep09 c13",
+    "ep08 c22"
+  ],
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "initial_same_title_matches": [
+    0,
+    0
+  ],
+  "suno_latest_before": "2026-12-22",
+  "generation_requests": 2,
+  "downloads": 2,
+  "automation_id": "0946f1d5-d7b6-4828-849c-556bb3797735",
+  "dispatched_at": "2026-12-25T09:01:41+09:00",
+  "next_run_at": "2026-12-28T09:00:00+09:00",
+  "enabled": true,
+  "higgsfield_plus_after": 1052.37,
+  "higgsfield_generation_count": 0,
+  "higgsfield_cap": 150,
+  "shared_visual_sets": 1,
+  "topic": "버스와 기차",
+  "doctor": {
+    "errors": 0,
+    "warnings": [
+      "yt-dlp 2026.08.19 — 128일 지난 버전"
+    ]
+  },
+  "media_review": "Agent verified 50 cut midpoints, 23 displayed keywords, both last frames, thumbnails, durations, audio, signal scans and source windows. The Korean instrumental was shortened by 15.7996 s. No source regeneration.",
+  "selected_recordings": {
+    "ep41": {
+      "suno_id": "011cf38b-c5e2-455b-8462-a48393745761",
+      "url": "https://suno.com/song/011cf38b-c5e2-455b-8462-a48393745761",
+      "take": 2,
+      "download_credits": 1,
+      "generation_credits": 10
+    },
+    "ep42": {
+      "suno_id": "60eff1d5-18ca-4577-b545-f86731227452",
+      "url": "https://suno.com/song/60eff1d5-18ca-4577-b545-f86731227452",
+      "take": 1,
+      "download_credits": 1,
+      "generation_credits": 10
+    }
+  },
+  "final_channel_count": 40,
+  "publications": {
+    "ep41": {
+      "checked_at": "2026-12-25T00:10:20.902623+00:00",
+      "video_id": "FB7HW-2afNY",
+      "title": "버스야 빵빵, 기차야 칙칙폭폭 | 따라 부르는 유아 동요 | 모모타임",
+      "channel_id": "UCAI7Voo0OwG-7sr1eZeN7dA",
+      "privacy": "public",
+      "made_for_kids": true,
+      "self_declared_made_for_kids": true,
+      "upload_status": "processed",
+      "processing_status": "succeeded",
+      "duration": "PT1M5S",
+      "default_audio_language": "ko",
+      "playlist_id": "PLHfQPAU3ZVb8",
+      "playlist_member": true,
+      "playlist_item_count": 1,
+      "thumbnail_set": true,
+      "sha256_matches_upload": true,
+      "verified": true,
+      "same_title_count": 1,
+      "url": "https://www.youtube.com/watch?v=FB7HW-2afNY"
+    },
+    "ep42": {
+      "checked_at": "2026-12-25T00:10:22.049239+00:00",
+      "video_id": "iD1P-YLUYLU",
+      "title": "Who Goes Beep Beep? Bus and Train | Toddler Sing-Along | Momo Time",
+      "channel_id": "UCAI7Voo0OwG-7sr1eZeN7dA",
+      "privacy": "public",
+      "made_for_kids": true,
+      "self_declared_made_for_kids": true,
+      "upload_status": "processed",
+      "processing_status": "succeeded",
+      "duration": "PT1M22S",
+      "default_audio_language": "en",
+      "playlist_id": "PLTOO0Q-QSj5I",
+      "playlist_member": true,
+      "playlist_item_count": 1,
+      "thumbnail_set": true,
+      "sha256_matches_upload": true,
+      "verified": true,
+      "same_title_count": 1,
+      "url": "https://www.youtube.com/watch?v=iD1P-YLUYLU"
+    }
+  },
+  "new_uploads": 2,
+  "completed_at": "2026-12-25T09:10:23+09:00",
+  "scheduler_note": "Scheduled dispatch matched the current terminal. Final scheduler lifecycle and long-term unattended credential renewal not verified."
+}

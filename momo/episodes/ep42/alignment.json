@@ -1,0 +1,443 @@
+{
+ "lines": [
+  {
+   "text": "Here we go!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Here",
+     29.62,
+     29.782
+    ],
+    [
+     "we",
+     29.8,
+     29.962
+    ],
+    [
+     "go!",
+     29.98,
+     30.03
+    ]
+   ],
+   "heard": 1,
+   "of": 3
+  },
+  {
+   "text": "Who goes choo choo?",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     29.14,
+     29.518
+    ],
+    [
+     "goes",
+     29.56,
+     29.938
+    ],
+    [
+     "choo",
+     29.98,
+     30.54
+    ],
+    [
+     "choo?",
+     30.54,
+     30.82
+    ]
+   ],
+   "heard": 2,
+   "of": 4
+  },
+  {
+   "text": "The little train!",
+   "section": "Chorus",
+   "words": [
+    [
+     "The",
+     30.82,
+     31.12
+    ],
+    [
+     "little",
+     31.12,
+     31.58
+    ],
+    [
+     "train!",
+     31.58,
+     32.2
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Wave hello",
+   "section": "Chorus",
+   "words": [
+    [
+     "Wave",
+     32.2,
+     33.32
+    ],
+    [
+     "hello",
+     33.32,
+     34.9
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Here we go!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Here",
+     36.12,
+     37.3
+    ],
+    [
+     "we",
+     37.3,
+     38.12
+    ],
+    [
+     "go!",
+     38.12,
+     38.94
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Puff puff puff",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Puff",
+     39.98,
+     41.12
+    ],
+    [
+     "puff",
+     41.12,
+     41.58
+    ],
+    [
+     "puff",
+     41.58,
+     41.94
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Up so high",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Up",
+     41.94,
+     42.88
+    ],
+    [
+     "so",
+     42.88,
+     43.22
+    ],
+    [
+     "high",
+     43.22,
+     43.9
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Choo choo train",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Choo",
+     43.9,
+     44.92
+    ],
+    [
+     "choo",
+     44.92,
+     45.34
+    ],
+    [
+     "train",
+     45.34,
+     45.9
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Duck waves hi!",
+   "section": "Verse 2",
+   "words": [
+    [
+     "Duck",
+     45.9,
+     46.54
+    ],
+    [
+     "waves",
+     46.54,
+     47.28
+    ],
+    [
+     "hi!",
+     47.28,
+     47.74
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Who goes beep beep?",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Who",
+     47.74,
+     48.7
+    ],
+    [
+     "goes",
+     48.7,
+     49.42
+    ],
+    [
+     "beep",
+     49.42,
+     49.68
+    ],
+    [
+     "beep?",
+     49.68,
+     50.0
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "The yellow bus!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "The",
+     50.0,
+     50.34
+    ],
+    [
+     "yellow",
+     50.34,
+     50.84
+    ],
+    [
+     "bus!",
+     50.84,
+     51.52
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Who goes choo choo?",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Who",
+     51.52,
+     52.54
+    ],
+    [
+     "goes",
+     52.54,
+     53.22
+    ],
+    [
+     "choo",
+     53.22,
+     53.64
+    ],
+    [
+     "choo?",
+     53.64,
+     53.9
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "The little train!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "The",
+     53.9,
+     54.18
+    ],
+    [
+     "little",
+     54.18,
+     54.68
+    ],
+    [
+     "train!",
+     54.68,
+     55.24
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Wave hello",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Wave",
+     55.24,
+     56.36
+    ],
+    [
+     "hello",
+     56.36,
+     58.04
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Here we go!",
+   "section": "Final chorus",
+   "words": [
+    [
+     "Here",
+     59.98,
+     60.44
+    ],
+    [
+     "we",
+     60.44,
+     61.26
+    ],
+    [
+     "go!",
+     61.26,
+     62.04
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Bye bye bus",
+   "section": "Outro",
+   "words": [
+    [
+     "Bye",
+     63.44,
+     64.14
+    ],
+    [
+     "bye",
+     64.14,
+     65.1
+    ],
+    [
+     "bus",
+     65.1,
+     65.92
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Bye bye train",
+   "section": "Outro",
+   "words": [
+    [
+     "Bye",
+     67.3,
+     68.0
+    ],
+    [
+     "bye",
+     68.0,
+     69.08
+    ],
+    [
+     "train",
+     69.08,
+     69.64
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "See you again!",
+   "section": "Outro",
+   "words": [
+    [
+     "See",
+     70.98,
+     71.8
+    ],
+    [
+     "you",
+     71.8,
+     73.8
+    ],
+    [
+     "again!",
+     73.82,
+     75.54
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  }
+ ],
+ "report": {
+  "lyric_words": 90,
+  "heard_words": 55,
+  "matched": 0.567,
+  "lines_missing": [
+   "Who goes beep beep?",
+   "The yellow bus!",
+   "Who goes choo choo?",
+   "The little train!",
+   "Wave hello",
+   "Bus lights blink",
+   "One and two",
+   "Beep beep bus",
+   "I see you!",
+   "Who goes beep beep?",
+   "The yellow bus!"
+  ],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": []
+ }
+}

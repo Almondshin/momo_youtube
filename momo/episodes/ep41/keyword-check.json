@@ -1,0 +1,89 @@
+{
+  "samples": [
+    {
+      "keyword": "버스",
+      "cut": "c01",
+      "refined_word_start": 0.83,
+      "display_at": 0.87,
+      "sample_time": 1.26
+    },
+    {
+      "keyword": "기차",
+      "cut": "c02",
+      "refined_word_start": 2.895,
+      "display_at": 2.767,
+      "sample_time": 3.157
+    },
+    {
+      "keyword": "버스",
+      "cut": "c06",
+      "refined_word_start": 9.595,
+      "display_at": 9.48,
+      "sample_time": 9.87
+    },
+    {
+      "keyword": "버스",
+      "cut": "c07",
+      "refined_word_start": 12.783,
+      "display_at": 12.703,
+      "sample_time": 13.093
+    },
+    {
+      "keyword": "버스",
+      "cut": "c08",
+      "refined_word_start": 16.744,
+      "display_at": 16.653,
+      "sample_time": 17.043
+    },
+    {
+      "keyword": "기차",
+      "cut": "c09",
+      "refined_word_start": 18.724,
+      "display_at": 18.587,
+      "sample_time": 18.977
+    },
+    {
+      "keyword": "기차",
+      "cut": "c13",
+      "refined_word_start": 25.673,
+      "display_at": 25.54,
+      "sample_time": 25.93
+    },
+    {
+      "keyword": "기차",
+      "cut": "c14",
+      "refined_word_start": 28.622,
+      "display_at": 28.487,
+      "sample_time": 28.877
+    },
+    {
+      "keyword": "버스",
+      "cut": "c18",
+      "refined_word_start": 40.455,
+      "display_at": 40.407,
+      "sample_time": 40.797
+    },
+    {
+      "keyword": "기차",
+      "cut": "c19",
+      "refined_word_start": 42.69,
+      "display_at": 42.353,
+      "sample_time": 42.743
+    },
+    {
+      "keyword": "버스",
+      "cut": "c24",
+      "refined_word_start": 52.293,
+      "display_at": 52.277,
+      "sample_time": 52.667
+    },
+    {
+      "keyword": "기차",
+      "cut": "c25",
+      "refined_word_start": 56.224,
+      "display_at": 56.187,
+      "sample_time": 56.577
+    }
+  ],
+  "final_frame": 1935
+}

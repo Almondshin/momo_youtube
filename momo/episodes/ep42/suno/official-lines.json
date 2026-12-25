@@ -1,0 +1,655 @@
+[
+  {
+    "text": "Who goes beep beep?",
+    "section": "Chorus",
+    "words": [
+      [
+        "Who",
+        2.319,
+        2.729
+      ],
+      [
+        "goes",
+        2.78,
+        3.123
+      ],
+      [
+        "beep",
+        3.364,
+        3.684
+      ],
+      [
+        "beep?",
+        3.686,
+        4.006
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "The yellow bus!",
+    "section": "Chorus",
+    "words": [
+      [
+        "The",
+        4.092,
+        4.313
+      ],
+      [
+        "yellow",
+        4.313,
+        4.795
+      ],
+      [
+        "bus!",
+        4.995,
+        5.303
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Who goes choo choo?",
+    "section": "Chorus",
+    "words": [
+      [
+        "Who",
+        6.178,
+        6.617
+      ],
+      [
+        "goes",
+        6.617,
+        6.976
+      ],
+      [
+        "choo",
+        7.14,
+        7.506
+      ],
+      [
+        "choo?",
+        7.506,
+        7.795
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "The little train!",
+    "section": "Chorus",
+    "words": [
+      [
+        "The",
+        7.957,
+        8.154
+      ],
+      [
+        "little",
+        8.154,
+        8.634
+      ],
+      [
+        "train!",
+        8.746,
+        9.207
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave hello",
+    "section": "Chorus",
+    "words": [
+      [
+        "Wave",
+        10.07,
+        10.928
+      ],
+      [
+        "hello",
+        10.995,
+        12.058
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Here we go!",
+    "section": "Chorus",
+    "words": [
+      [
+        "Here",
+        13.862,
+        14.414
+      ],
+      [
+        "we",
+        14.841,
+        15.229
+      ],
+      [
+        "go!",
+        15.574,
+        15.822
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bus lights blink",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Bus",
+        17.75,
+        17.99
+      ],
+      [
+        "lights",
+        18.185,
+        18.665
+      ],
+      [
+        "blink",
+        18.703,
+        19.115
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "One and two",
+    "section": "Verse 1",
+    "words": [
+      [
+        "One",
+        19.666,
+        19.939
+      ],
+      [
+        "and",
+        20.036,
+        20.276
+      ],
+      [
+        "two",
+        20.299,
+        20.622
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Beep beep bus",
+    "section": "Verse 1",
+    "words": [
+      [
+        "Beep",
+        21.657,
+        21.977
+      ],
+      [
+        "beep",
+        22.126,
+        22.446
+      ],
+      [
+        "bus",
+        22.586,
+        22.904
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "I see you!",
+    "section": "Verse 1",
+    "words": [
+      [
+        "I",
+        23.29,
+        23.37
+      ],
+      [
+        "see",
+        23.638,
+        24.048
+      ],
+      [
+        "you!",
+        24.194,
+        24.44
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Who goes beep beep?",
+    "section": "Chorus",
+    "words": [
+      [
+        "Who",
+        25.419,
+        25.873
+      ],
+      [
+        "goes",
+        25.873,
+        26.22
+      ],
+      [
+        "beep",
+        26.455,
+        26.775
+      ],
+      [
+        "beep?",
+        26.833,
+        27.153
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "The yellow bus!",
+    "section": "Chorus",
+    "words": [
+      [
+        "The",
+        27.2,
+        27.399
+      ],
+      [
+        "yellow",
+        27.399,
+        27.882
+      ],
+      [
+        "bus!",
+        28.078,
+        28.36
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Who goes choo choo?",
+    "section": "Chorus",
+    "words": [
+      [
+        "Who",
+        29.267,
+        29.713
+      ],
+      [
+        "goes",
+        29.713,
+        30.074
+      ],
+      [
+        "choo",
+        30.218,
+        30.599
+      ],
+      [
+        "choo?",
+        30.599,
+        30.94
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "The little train!",
+    "section": "Chorus",
+    "words": [
+      [
+        "The",
+        31.057,
+        31.254
+      ],
+      [
+        "little",
+        31.254,
+        31.746
+      ],
+      [
+        "train!",
+        31.843,
+        32.333
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave hello",
+    "section": "Chorus",
+    "words": [
+      [
+        "Wave",
+        33.092,
+        33.971
+      ],
+      [
+        "hello",
+        34.082,
+        35.105
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Here we go!",
+    "section": "Chorus",
+    "words": [
+      [
+        "Here",
+        36.942,
+        37.499
+      ],
+      [
+        "we",
+        37.926,
+        38.473
+      ],
+      [
+        "go!",
+        38.664,
+        38.928
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Puff puff puff",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Puff",
+        40.841,
+        41.161
+      ],
+      [
+        "puff",
+        41.37,
+        41.69
+      ],
+      [
+        "puff",
+        41.851,
+        42.171
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Up so high",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Up",
+        42.774,
+        42.929
+      ],
+      [
+        "so",
+        42.929,
+        43.365
+      ],
+      [
+        "high",
+        43.395,
+        43.715
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Choo choo train",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Choo",
+        44.623,
+        45.083
+      ],
+      [
+        "choo",
+        45.083,
+        45.52
+      ],
+      [
+        "train",
+        45.52,
+        46.221
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Duck waves hi!",
+    "section": "Verse 2",
+    "words": [
+      [
+        "Duck",
+        46.44,
+        46.76
+      ],
+      [
+        "waves",
+        46.81,
+        47.385
+      ],
+      [
+        "hi!",
+        47.385,
+        47.654
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Who goes beep beep?",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Who",
+        48.532,
+        48.981
+      ],
+      [
+        "goes",
+        48.981,
+        49.321
+      ],
+      [
+        "beep",
+        49.56,
+        49.88
+      ],
+      [
+        "beep?",
+        49.889,
+        50.209
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "The yellow bus!",
+    "section": "Final chorus",
+    "words": [
+      [
+        "The",
+        50.261,
+        50.455
+      ],
+      [
+        "yellow",
+        50.455,
+        50.984
+      ],
+      [
+        "bus!",
+        51.131,
+        51.492
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Who goes choo choo?",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Who",
+        52.327,
+        52.81
+      ],
+      [
+        "goes",
+        52.827,
+        53.197
+      ],
+      [
+        "choo",
+        53.34,
+        53.654
+      ],
+      [
+        "choo?",
+        53.657,
+        53.992
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "The little train!",
+    "section": "Final chorus",
+    "words": [
+      [
+        "The",
+        54.123,
+        54.306
+      ],
+      [
+        "little",
+        54.306,
+        54.856
+      ],
+      [
+        "train!",
+        54.897,
+        55.439
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Wave hello",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Wave",
+        56.221,
+        57.042
+      ],
+      [
+        "hello",
+        57.137,
+        58.226
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Here we go!",
+    "section": "Final chorus",
+    "words": [
+      [
+        "Here",
+        60.002,
+        60.56
+      ],
+      [
+        "we",
+        61.038,
+        61.599
+      ],
+      [
+        "go!",
+        61.72,
+        62.005
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bye bye bus",
+    "section": "Outro",
+    "words": [
+      [
+        "Bye",
+        63.945,
+        64.185
+      ],
+      [
+        "bye",
+        64.866,
+        65.447
+      ],
+      [
+        "bus",
+        65.608,
+        66.021
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "Bye bye train",
+    "section": "Outro",
+    "words": [
+      [
+        "Bye",
+        67.783,
+        68.691
+      ],
+      [
+        "bye",
+        68.691,
+        69.275
+      ],
+      [
+        "train",
+        69.366,
+        69.892
+      ]
+    ],
+    "official_success_fraction": 1.0
+  },
+  {
+    "text": "See you again!",
+    "section": "Outro",
+    "words": [
+      [
+        "See",
+        71.461,
+        73.516
+      ],
+      [
+        "you",
+        73.516,
+        75.249
+      ],
+      [
+        "again!",
+        75.249,
+        75.902
+      ]
+    ],
+    "official_success_fraction": 1.0
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -53,
+    "p90_abs": 127
+  },
+  "resolved_words": 90,
+  "total_words": 90,
+  "review_flags": [],
+  "local_asr": {
+    "lyric_words": 90,
+    "heard_words": 55,
+    "matched": 0.567,
+    "lines_missing": [
+      "Who goes beep beep?",
+      "The yellow bus!",
+      "Who goes choo choo?",
+      "The little train!",
+      "Wave hello",
+      "Bus lights blink",
+      "One and two",
+      "Beep beep bus",
+      "I see you!",
+      "Who goes beep beep?",
+      "The yellow bus!"
+    ],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "agent_reconciliation": "Checked missing first phrases with an isolated ASR pass and direct listening through 34 s, plus official word alignment. The first pass dropped the opening. All 90 words were located by vocal onset refinement."
+}

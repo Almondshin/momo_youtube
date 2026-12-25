@@ -1,0 +1,13 @@
+{
+  "id": "60eff1d5-18ca-4577-b545-f86731227452",
+  "selected_take": 1,
+  "standing_authorization": "2026-11-16",
+  "individual_approval": false,
+  "reviewer": "agent",
+  "format": "wav",
+  "preflight": "requires_credit",
+  "cost": 1,
+  "status": "ok",
+  "song_url": "https://suno.com/song/60eff1d5-18ca-4577-b545-f86731227452",
+  "credits_remaining_before": 7
+}

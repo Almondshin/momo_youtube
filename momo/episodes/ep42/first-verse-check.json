@@ -1,0 +1,253 @@
+{
+ "lines": [
+  {
+   "text": "Who goes beep beep?",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     1.36,
+     2.46
+    ],
+    [
+     "goes",
+     2.46,
+     3.16
+    ],
+    [
+     "beep",
+     3.16,
+     3.46
+    ],
+    [
+     "beep?",
+     3.46,
+     3.8
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "The yellow bus!",
+   "section": "Chorus",
+   "words": [
+    [
+     "The",
+     4.02,
+     4.14
+    ],
+    [
+     "yellow",
+     4.14,
+     4.68
+    ],
+    [
+     "bus!",
+     4.68,
+     5.34
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Who goes choo choo?",
+   "section": "Chorus",
+   "words": [
+    [
+     "Who",
+     5.58,
+     6.36
+    ],
+    [
+     "goes",
+     6.36,
+     7.04
+    ],
+    [
+     "choo",
+     7.04,
+     7.44
+    ],
+    [
+     "choo?",
+     7.44,
+     7.74
+    ]
+   ],
+   "heard": 4,
+   "of": 4
+  },
+  {
+   "text": "The little train!",
+   "section": "Chorus",
+   "words": [
+    [
+     "The",
+     7.76,
+     7.98
+    ],
+    [
+     "little",
+     7.98,
+     8.46
+    ],
+    [
+     "train!",
+     8.46,
+     9.12
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Wave hello",
+   "section": "Chorus",
+   "words": [
+    [
+     "Wave",
+     9.68,
+     10.54
+    ],
+    [
+     "hello",
+     10.54,
+     11.74
+    ]
+   ],
+   "heard": 2,
+   "of": 2
+  },
+  {
+   "text": "Here we go!",
+   "section": "Chorus",
+   "words": [
+    [
+     "Here",
+     11.74,
+     13.74
+    ],
+    [
+     "we",
+     14.04,
+     15.02
+    ],
+    [
+     "go!",
+     15.02,
+     15.82
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Bus lights blink",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Bus",
+     16.88,
+     17.98
+    ],
+    [
+     "lights",
+     17.98,
+     18.4
+    ],
+    [
+     "blink",
+     18.4,
+     18.94
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "One and two",
+   "section": "Verse 1",
+   "words": [
+    [
+     "One",
+     18.94,
+     19.82
+    ],
+    [
+     "and",
+     19.82,
+     20.2
+    ],
+    [
+     "two",
+     20.2,
+     20.68
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "Beep beep bus",
+   "section": "Verse 1",
+   "words": [
+    [
+     "Beep",
+     20.68,
+     22.08
+    ],
+    [
+     "beep",
+     22.08,
+     22.26
+    ],
+    [
+     "bus",
+     22.26,
+     22.92
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  },
+  {
+   "text": "I see you!",
+   "section": "Verse 1",
+   "words": [
+    [
+     "I",
+     22.92,
+     23.48
+    ],
+    [
+     "see",
+     23.48,
+     23.94
+    ],
+    [
+     "you!",
+     23.96,
+     24.47
+    ]
+   ],
+   "heard": 3,
+   "of": 3
+  }
+ ],
+ "report": {
+  "lyric_words": 31,
+  "heard_words": 116,
+  "matched": 1.0,
+  "lines_missing": [],
+  "lines_interpolated": [],
+  "unmatched_heard_runs": [
+   {
+    "t0": 23.94,
+    "t1": 29.98,
+    "words": "you who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus who goes beep beep the yellow bus tradyostcarollito date julian donald over affect"
+   }
+  ]
+ }
+}

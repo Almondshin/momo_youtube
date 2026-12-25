@@ -1,0 +1,143 @@
+{
+  "c01": {
+    "id": "c01",
+    "scene": 1,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+    "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 6,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "9c497a9c-7ea5-4c40-bc23-6d20dad150fe",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054307_9c497a9c-7ea5-4c40-bc23-6d20dad150fe.mp4",
+        "source_episode": "ep09",
+        "source_cut": "c08",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "8b880d0a-06fa-4c89-a258-70cbed756b10",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_052746_8b880d0a-06fa-4c89-a258-70cbed756b10.png",
+        "source_episode": "ep09",
+        "source_cut": "c08",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "BUS"
+    },
+    "source_episode": "ep09",
+    "source_cut": "c08",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  },
+  "c02": {
+    "id": "c02",
+    "scene": 2,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+    "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 8,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "e9b9ce74-26e6-4496-8b09-322c4a3130a7",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054452_e9b9ce74-26e6-4496-8b09-322c4a3130a7.mp4",
+        "source_episode": "ep09",
+        "source_cut": "c13",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "598009d2-808f-42e7-a949-67971b1c66dc",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053229_598009d2-808f-42e7-a949-67971b1c66dc.png",
+        "source_episode": "ep09",
+        "source_cut": "c13",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": "TRAIN"
+    },
+    "source_episode": "ep09",
+    "source_cut": "c13",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  },
+  "c03": {
+    "id": "c03",
+    "scene": 3,
+    "type": "V",
+    "bars": 1,
+    "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+    "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+    "clip_model": "seedance_2_0_mini",
+    "clip_seconds": 6,
+    "gen": {
+      "clip": {
+        "status": "approved",
+        "job_id": "ec861fc6-d674-4957-998a-70e840efaad4",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_062326_ec861fc6-d674-4957-998a-70e840efaad4.mp4",
+        "source_episode": "ep08",
+        "source_cut": "c22",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      },
+      "image": {
+        "status": "approved",
+        "job_id": "27ffc003-6d26-404e-8b46-481adce8f386",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_061151_27ffc003-6d26-404e-8b46-481adce8f386.png",
+        "source_episode": "ep08",
+        "source_cut": "c22",
+        "credits": 0,
+        "attempts": 0,
+        "history": []
+      }
+    },
+    "lipsync": false,
+    "narration": {
+      "en": ""
+    },
+    "keyword": {
+      "en": ""
+    },
+    "source_episode": "ep08",
+    "source_cut": "c22",
+    "text_at": 0,
+    "text_pos": "bottom",
+    "transition": "cut",
+    "inset": 0,
+    "fill": "hold",
+    "momo": false
+  }
+}

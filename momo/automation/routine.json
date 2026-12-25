@@ -31,23 +31,27 @@
     "2026-11-27 after 09:00: Completed ep25/ep26 reverified through YouTube API and local upload checksums; duplicate generation/upload skipped with zero incremental cost. Scheduler run 3 separately reports hooksReviewBlocked.",
     "2026-11-30: Scheduled Orca run 4 dispatched and matched this terminal; official Suno and Higgsfield balances and both language channel credentials checked. ep27/ep28 API verified public, made for kids, processed, and in the language playlists. Suno generation 20/downloads 2; reused approved footage, Higgsfield 0/150. Scheduler final lifecycle receipt pending.",
     "2026-12-22: Restored YouTube channel credentials, generated twelve songs and verified ten new public made-for-kids uploads across both playlists. Last two completed masters are queued after uploadLimitExceeded.",
-    "2026-12-23: Scheduled recovery uploaded the two reviewed masters (ep39 ko and ep40 en). API verified all 12 backfill videos as public, made for kids and processed, each with a unique channel title and one language playlist entry. Recovery disabled. Monday/Friday schedule unchanged."
+    "2026-12-23: Scheduled recovery uploaded the two reviewed masters (ep39 ko and ep40 en). API verified all 12 backfill videos as public, made for kids and processed, each with a unique channel title and one language playlist entry. Recovery disabled. Monday/Friday schedule unchanged.",
+    "2026-12-25: ep41 and ep42 API verified public, made for kids and processed. Both language playlists confirmed. Three approved sources reused. Suno generation 20, downloads 2, Higgsfield 0."
   ],
   "blocking_checks": [],
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-25",
   "today": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "status": "2_public_verified",
-    "run_record": "backfill-resume-2026-12-23.json",
-    "rendered_episodes": [],
+    "run_record": "run-2026-12-25.json",
+    "rendered_episodes": [
+      "ep41",
+      "ep42"
+    ],
     "uploaded_episodes": [
-      "ep39",
-      "ep40"
+      "ep41",
+      "ep42"
     ],
     "pending_uploads": [],
     "costs": {
-      "suno_generation_credits": 0,
-      "suno_download_credits": 0,
+      "suno_generation_credits": 20,
+      "suno_download_credits": 2,
       "higgsfield_credits": 0,
       "extra_payment": 0
     }
@@ -55,7 +59,7 @@
   "automation_id": "0946f1d5-d7b6-4828-849c-556bb3797735",
   "enabled": true,
   "scheduler": "Orca local_host_service",
-  "next_scheduled_slot_if_enabled": "2026-12-25T09:00:00+09:00",
+  "next_scheduled_slot_if_enabled": "2026-12-28T09:00:00+09:00",
   "review_policy": "agent_only",
   "upload_privacy": "public",
   "suno_download_policy": {
@@ -63,37 +67,27 @@
     "normal_one_credit_download": "standing_authorized_2026-11-16",
     "extra_purchase": false
   },
-  "next_run_at": "2026-12-25T09:00:00+09:00",
+  "next_run_at": "2026-12-28T09:00:00+09:00",
   "precheck": "/Users/dream/dev/momo_youtube/.venv/bin/python -c 'import sys; sys.path.insert(0,\"/Users/dream/dev/momo_youtube/momo\"); from youtube_check import main; sys.exit(max(main([\"--root\",\"/Users/dream/dev/momo_youtube/momo\",\"--lang\",lang]) for lang in (\"en\",\"ko\")))'",
   "verification_pending": [
     "Long-term unattended OAuth renewal remains unverified."
   ],
   "last_completed_production": {
-    "date": "2026-12-23",
-    "scope": "December 4, 7, 11, 14, 18 and 21 backfill pairs publicly verified. Final pair uploaded December 23.",
+    "date": "2026-12-25",
+    "scope": "Bus and Train",
     "uploaded_episodes": [
-      "ep29",
-      "ep30",
-      "ep31",
-      "ep32",
-      "ep33",
-      "ep34",
-      "ep35",
-      "ep36",
-      "ep37",
-      "ep38",
-      "ep39",
-      "ep40"
+      "ep41",
+      "ep42"
     ],
-    "run_record": "backfill-2026-12-22.json",
+    "run_record": "run-2026-12-25.json",
     "unattended_execution_verified": false
   },
-  "last_run_record": "backfill-resume-2026-12-23.json",
-  "scheduler_audit": "scheduler-audit-2026-11-30.json",
+  "last_run_record": "run-2026-12-25.json",
+  "scheduler_audit": "run-2026-12-25.json",
   "higgsfield_connection_recheck": "higgsfield-recheck-2026-11-23.json",
   "higgsfield_connection_record": "higgsfield-connection-2026-11-27.json",
-  "next_new_production_slot": "2026-12-25T09:00:00+09:00",
-  "scheduled_today_duplicate_policy": "All six December 4–21 pairs (ep29–ep40) are public. Skip repeat production and uploads for these dates.",
+  "next_new_production_slot": "2026-12-28T09:00:00+09:00",
+  "scheduled_today_duplicate_policy": "Skip 2026-12-25 ep41/ep42 and all completed earlier pairs. Verify channel and local receipts before new production.",
   "last_duplicate_recheck": {
     "checked_at": "2026-11-27T00:05:15.693750+00:00",
     "status": "skipped_duplicate_production",

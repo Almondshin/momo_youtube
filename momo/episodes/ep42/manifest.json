@@ -1,0 +1,1641 @@
+{
+  "schema": 1,
+  "ep": "ep42",
+  "status": "uploaded",
+  "languages": [
+    "en"
+  ],
+  "topic": {
+    "ko": "버스와 기차",
+    "en": "Bus and Train"
+  },
+  "benchmark": {
+    "channel_url": "https://www.youtube.com/@CoComelon",
+    "research_dir": null,
+    "chosen_axis": null
+  },
+  "title": {
+    "en": "Who Goes Beep Beep? Bus and Train | Toddler Sing-Along | Momo Time"
+  },
+  "thumbnail": {
+    "cut": "c01",
+    "text": {
+      "en": "BUS"
+    },
+    "text_pos": "bottom"
+  },
+  "bgm": null,
+  "upload": {
+    "en": {
+      "title": "Who Goes Beep Beep? Bus and Train | Toddler Sing-Along | Momo Time",
+      "playlist_id": "PLTOO0Q-QSj5I",
+      "description": "Can you spot the blinking lights on the yellow bus? Watch for Ducky on the little red train, wave hello and sing back each sound.\n\n#VehicleSong #Bus #Train #MomoTime #ToddlerSongs #SingAlong #PreschoolMusic #NurseryRhymes #ToddlerMusic #KidsSongs",
+      "tags": [
+        "VehicleSong",
+        "Bus",
+        "Train",
+        "MomoTime",
+        "ToddlerSongs",
+        "SingAlong",
+        "PreschoolMusic",
+        "NurseryRhymes",
+        "ToddlerMusic",
+        "KidsSongs",
+        "Bus and Train",
+        "Who Goes Beep Beep? Bus and Train"
+      ]
+    }
+  },
+  "credits": {
+    "estimate": 0,
+    "spent": 0,
+    "generations": 0,
+    "regenerations": 0,
+    "cap": 150
+  },
+  "notes": {
+    "scheduled_for": "2026-12-25",
+    "paired_episode": "ep41",
+    "shared_visual_owner": "ep41",
+    "source_policy": "Approved non-lipsync footage only",
+    "reviewed_visual_windows": {
+      "c01": {
+        "from_s": 0,
+        "to_s": 5.87
+      },
+      "c02": {
+        "from_s": 0,
+        "to_s": 7.85
+      },
+      "c03": {
+        "from_s": 0,
+        "to_s": 3.95
+      }
+    },
+    "v_over_reason": "Follow each sung vehicle and its sound.",
+    "delivery_end_source_s": 81.56,
+    "selected_song": "60eff1d5-18ca-4577-b545-f86731227452",
+    "status_note": "Published on 2026-12-25. YouTube API verified public, made for kids, processing succeeded and one language playlist entry.",
+    "actual_source_count": 3,
+    "agent_visual_review_sha256": "fe6301ee57f2a995236f022527a6ab6baf88f2c8cf13d5ef413ccedaa10898b4",
+    "agent_review_date": "2026-12-25",
+    "final_qa": "final-technical-review.json"
+  },
+  "song": {
+    "caption_mode": "keywords",
+    "track": {
+      "status": "generated",
+      "job_id": "local:00539032cce2",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "00539032cce241b4c84f19345d41d99e434b791a",
+      "tool": "suno",
+      "source_file": "original.wav",
+      "duration": 81.56,
+      "start": 0,
+      "history": [
+        {
+          "job_id": "local:00539032cce2",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-25T00:05Z",
+          "credits": 0
+        }
+      ],
+      "analysis": {
+        "bpm": 124.7383,
+        "beat0": 0.1771,
+        "downbeat0": 0.6581,
+        "confidence": 1.282,
+        "downbeats": [
+          0.6581,
+          2.5821,
+          4.5062,
+          6.4302,
+          8.3542,
+          10.2782,
+          12.2023,
+          14.1263,
+          16.0503,
+          17.9744,
+          19.8984,
+          21.8224,
+          23.7464,
+          25.6705,
+          27.5945,
+          29.5185,
+          31.4426,
+          33.3666,
+          35.2906,
+          37.2146,
+          39.1387,
+          41.0627,
+          42.9867,
+          44.9107,
+          46.8348,
+          48.7588,
+          50.6828,
+          52.6069,
+          54.5309,
+          56.4549,
+          58.3789,
+          60.303,
+          62.227,
+          64.151,
+          66.0751,
+          67.9991,
+          69.9231,
+          71.8471,
+          73.7712,
+          75.6952,
+          77.6192,
+          79.5433,
+          81.4673
+        ],
+        "grid": {
+          "refined": false,
+          "section_offsets_ms": [
+            -15.2,
+            0.1,
+            14.2,
+            4.3,
+            -11.8
+          ],
+          "trend_ms": 4.4
+        },
+        "source": "instrumental stem"
+      },
+      "end": 81.56,
+      "lyrics_sha1": "00539032cce241b4c84f19345d41d99e434b791a"
+    },
+    "vocals": {
+      "status": "generated",
+      "job_id": "local:e195ee1db5f3",
+      "url": null,
+      "attempts": 1,
+      "credits": 0,
+      "reason": null,
+      "sha1": "e195ee1db5f37670661d974f58aa7cce7bcc4dce",
+      "of": "00539032cce241b4c84f19345d41d99e434b791a",
+      "history": [
+        {
+          "job_id": "local:e195ee1db5f3",
+          "url": null,
+          "status": "generated",
+          "reason": null,
+          "at": "2026-12-25T00:05Z",
+          "credits": 0
+        }
+      ]
+    },
+    "beats_per_bar": 4,
+    "bpm": 124.7383,
+    "lyrics": [
+      {
+        "text": "Who goes beep beep?",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            2.222,
+            2.683
+          ],
+          [
+            "goes",
+            2.8,
+            3.264
+          ],
+          [
+            "beep",
+            3.264,
+            3.586
+          ],
+          [
+            "beep?",
+            3.628,
+            3.838
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "The yellow bus!",
+        "section": "Chorus",
+        "words": [
+          [
+            "The",
+            3.988,
+            4.209
+          ],
+          [
+            "yellow",
+            4.272,
+            4.954
+          ],
+          [
+            "bus!",
+            4.98,
+            5.19
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Who goes choo choo?",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            6.083,
+            6.522
+          ],
+          [
+            "goes",
+            6.617,
+            6.96
+          ],
+          [
+            "choo",
+            6.96,
+            7.326
+          ],
+          [
+            "choo?",
+            7.38,
+            7.834
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "The little train!",
+        "section": "Chorus",
+        "words": [
+          [
+            "The",
+            7.874,
+            8.071
+          ],
+          [
+            "little",
+            8.113,
+            8.672
+          ],
+          [
+            "train!",
+            8.672,
+            9.37
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Wave hello",
+        "section": "Chorus",
+        "words": [
+          [
+            "Wave",
+            9.929,
+            10.852
+          ],
+          [
+            "hello",
+            10.852,
+            12.403
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Here we go!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Here",
+            13.795,
+            14.774
+          ],
+          [
+            "we",
+            14.783,
+            15.516
+          ],
+          [
+            "go!",
+            15.521,
+            15.841
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Bus lights blink",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Bus",
+            17.676,
+            18.111
+          ],
+          [
+            "lights",
+            18.12,
+            18.638
+          ],
+          [
+            "blink",
+            18.664,
+            18.944
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "One and two",
+        "section": "Verse 1",
+        "words": [
+          [
+            "One",
+            19.497,
+            19.657
+          ],
+          [
+            "and",
+            19.657,
+            19.92
+          ],
+          [
+            "two",
+            20.286,
+            20.879
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Beep beep bus",
+        "section": "Verse 1",
+        "words": [
+          [
+            "Beep",
+            21.538,
+            22.007
+          ],
+          [
+            "beep",
+            22.076,
+            22.451
+          ],
+          [
+            "bus",
+            22.451,
+            22.745
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "I see you!",
+        "section": "Verse 1",
+        "words": [
+          [
+            "I",
+            23.204,
+            23.552
+          ],
+          [
+            "see",
+            23.583,
+            24.139
+          ],
+          [
+            "you!",
+            24.276,
+            24.73
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Who goes beep beep?",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            25.319,
+            25.773
+          ],
+          [
+            "goes",
+            25.908,
+            26.402
+          ],
+          [
+            "beep",
+            26.402,
+            26.741
+          ],
+          [
+            "beep?",
+            26.741,
+            26.985
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "The yellow bus!",
+        "section": "Chorus",
+        "words": [
+          [
+            "The",
+            27.115,
+            27.314
+          ],
+          [
+            "yellow",
+            27.389,
+            28.068
+          ],
+          [
+            "bus!",
+            28.088,
+            28.292
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Who goes choo choo?",
+        "section": "Chorus",
+        "words": [
+          [
+            "Who",
+            29.215,
+            29.661
+          ],
+          [
+            "goes",
+            29.724,
+            30.213
+          ],
+          [
+            "choo",
+            30.213,
+            30.507
+          ],
+          [
+            "choo?",
+            30.507,
+            30.906
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "The little train!",
+        "section": "Chorus",
+        "words": [
+          [
+            "The",
+            30.921,
+            31.118
+          ],
+          [
+            "little",
+            31.256,
+            31.814
+          ],
+          [
+            "train!",
+            31.814,
+            32.438
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Wave hello",
+        "section": "Chorus",
+        "words": [
+          [
+            "Wave",
+            33.017,
+            34.007
+          ],
+          [
+            "hello",
+            34.134,
+            35.356
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Here we go!",
+        "section": "Chorus",
+        "words": [
+          [
+            "Here",
+            36.893,
+            37.877
+          ],
+          [
+            "we",
+            37.886,
+            38.624
+          ],
+          [
+            "go!",
+            38.624,
+            38.968
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Puff puff puff",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Puff",
+            40.759,
+            41.283
+          ],
+          [
+            "puff",
+            41.283,
+            41.764
+          ],
+          [
+            "puff",
+            41.782,
+            41.837
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Up so high",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Up",
+            42.675,
+            42.83
+          ],
+          [
+            "so",
+            43.034,
+            43.478
+          ],
+          [
+            "high",
+            43.478,
+            43.897
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Choo choo train",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Choo",
+            44.6,
+            45.049
+          ],
+          [
+            "choo",
+            45.049,
+            45.486
+          ],
+          [
+            "train",
+            45.658,
+            46.331
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Duck waves hi!",
+        "section": "Verse 2",
+        "words": [
+          [
+            "Duck",
+            46.331,
+            46.691
+          ],
+          [
+            "waves",
+            46.691,
+            47.249
+          ],
+          [
+            "hi!",
+            47.249,
+            47.883
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Who goes beep beep?",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Who",
+            48.471,
+            48.92
+          ],
+          [
+            "goes",
+            48.98,
+            49.499
+          ],
+          [
+            "beep",
+            49.499,
+            49.783
+          ],
+          [
+            "beep?",
+            49.783,
+            50.023
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "The yellow bus!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "The",
+            50.213,
+            50.407
+          ],
+          [
+            "yellow",
+            50.477,
+            51.153
+          ],
+          [
+            "bus!",
+            51.17,
+            51.37
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Who goes choo choo?",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Who",
+            52.288,
+            52.788
+          ],
+          [
+            "goes",
+            52.827,
+            53.32
+          ],
+          [
+            "choo",
+            53.32,
+            53.585
+          ],
+          [
+            "choo?",
+            53.585,
+            54.054
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "The little train!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "The",
+            54.079,
+            54.262
+          ],
+          [
+            "little",
+            54.338,
+            54.892
+          ],
+          [
+            "train!",
+            54.892,
+            55.72
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Wave hello",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Wave",
+            56.099,
+            57.015
+          ],
+          [
+            "hello",
+            57.232,
+            58.444
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Here we go!",
+        "section": "Final chorus",
+        "words": [
+          [
+            "Here",
+            59.995,
+            60.948
+          ],
+          [
+            "we",
+            60.948,
+            61.63
+          ],
+          [
+            "go!",
+            61.716,
+            62.091
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Bye bye bus",
+        "section": "Outro",
+        "words": [
+          [
+            "Bye",
+            63.832,
+            64.753
+          ],
+          [
+            "bye",
+            64.864,
+            65.558
+          ],
+          [
+            "bus",
+            65.558,
+            65.802
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "Bye bye train",
+        "section": "Outro",
+        "words": [
+          [
+            "Bye",
+            67.678,
+            68.586
+          ],
+          [
+            "bye",
+            68.696,
+            69.284
+          ],
+          [
+            "train",
+            69.284,
+            69.728
+          ]
+        ],
+        "official_success_fraction": 1.0
+      },
+      {
+        "text": "See you again!",
+        "section": "Outro",
+        "words": [
+          [
+            "See",
+            71.344,
+            73.344
+          ],
+          [
+            "you",
+            73.584,
+            75.317
+          ],
+          [
+            "again!",
+            75.36,
+            77.36
+          ]
+        ],
+        "official_success_fraction": 1.0
+      }
+    ]
+  },
+  "cuts": [
+    {
+      "id": "c03",
+      "scene": 1,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "ec861fc6-d674-4957-998a-70e840efaad4",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_062326_ec861fc6-d674-4957-998a-70e840efaad4.mp4",
+          "source_episode": "ep08",
+          "source_cut": "c22",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "27ffc003-6d26-404e-8b46-481adce8f386",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_061151_27ffc003-6d26-404e-8b46-481adce8f386.png",
+          "source_episode": "ep08",
+          "source_cut": "c22",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 0.0,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c01",
+      "scene": 2,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "9c497a9c-7ea5-4c40-bc23-6d20dad150fe",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054307_9c497a9c-7ea5-4c40-bc23-6d20dad150fe.mp4",
+          "source_episode": "ep09",
+          "source_cut": "c08",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "8b880d0a-06fa-4c89-a258-70cbed756b10",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_052746_8b880d0a-06fa-4c89-a258-70cbed756b10.png",
+          "source_episode": "ep09",
+          "source_cut": "c08",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BUS"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 2.67,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 2.21,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c02",
+      "scene": 3,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {
+        "clip": {
+          "status": "approved",
+          "job_id": "e9b9ce74-26e6-4496-8b09-322c4a3130a7",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_054452_e9b9ce74-26e6-4496-8b09-322c4a3130a7.mp4",
+          "source_episode": "ep09",
+          "source_cut": "c13",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        },
+        "image": {
+          "status": "approved",
+          "job_id": "598009d2-808f-42e7-a949-67971b1c66dc",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JIKnCNAmeAdEDtu0K3LqCKTFnE/hf_20261001_053229_598009d2-808f-42e7-a949-67971b1c66dc.png",
+          "source_episode": "ep09",
+          "source_cut": "c13",
+          "credits": 0,
+          "attempts": 0,
+          "history": []
+        }
+      },
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "TRAIN"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 2.57,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "cut_at": 6.06,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c04",
+      "scene": 4,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.19
+      },
+      "cut_at": 9.95,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c05",
+      "scene": 5,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 2.1
+      },
+      "cut_at": 13.65,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c06",
+      "scene": 6,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BUS"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 0.01,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 17.61,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c07",
+      "scene": 7,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BUS"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 0.92,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 21.55,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c08",
+      "scene": 8,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.54
+      },
+      "cut_at": 23.22,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c09",
+      "scene": 9,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BUS"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 2.63,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 25.32,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c10",
+      "scene": 10,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "TRAIN"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 2.58,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 3.6
+      },
+      "cut_at": 29.15,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c11",
+      "scene": 11,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.17
+      },
+      "cut_at": 32.99,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c12",
+      "scene": 12,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.0
+      },
+      "cut_at": 36.71,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c13",
+      "scene": 13,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 1.4
+      },
+      "cut_at": 40.69,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c14",
+      "scene": 14,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "TRAIN"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 0.9,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0
+      },
+      "cut_at": 44.5,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c15",
+      "scene": 15,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BUS"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 2.62,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.27
+      },
+      "cut_at": 48.4,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c16",
+      "scene": 16,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "TRAIN"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 2.56,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 2.1
+      },
+      "cut_at": 52.22,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c17",
+      "scene": 17,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.0
+      },
+      "cut_at": 56.08,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c18",
+      "scene": 18,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 3.6
+      },
+      "cut_at": 59.8,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c19",
+      "scene": 19,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "BUS"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 1.69,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.019,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.54
+      },
+      "cut_at": 63.81,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c20",
+      "scene": 20,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": "TRAIN"
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 1.56,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 1.4
+      },
+      "cut_at": 67.67,
+      "source_generation_cut": "c02"
+    },
+    {
+      "id": "c21",
+      "scene": 21,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] alone, full body, standing on the soft grass inside a round ring of small white daisies lying flat on the grass, in a sunny green garden with a small white picket fence and a bright blue sky, happy face, tiny wings slightly raised, beak closed, no other animals",
+      "motion": "Ducky hops around along the ring of daisies in a circle, flapping its tiny wings happily, the daisies stay still in their ring, sparkles twinkle and the grass sways gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep08",
+      "source_cut": "c22",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.043,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c03",
+        "at": 0.16
+      },
+      "cut_at": 71.37,
+      "source_generation_cut": "c03"
+    },
+    {
+      "id": "c22",
+      "scene": 22,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "exactly one chubby round yellow toy bus with big plain windows, round headlights and big round black wheels, plain smooth sides with no markings, no face, nobody inside, stopped on the right half of the frame on the smooth light-gray road of the sunny toy town, soft green grass verges, small round trees and pastel houses softly blurred behind, bright blue sky, no other vehicles",
+      "motion": "the bus stays completely still in place and keeps the same look, the wheels do not turn; its round lights blink, a small green leaf drifts slowly past, soft sparkles twinkle, the leaves of the small round trees behind rustle gently",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 6,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c08",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0.066,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c01",
+        "at": 0.81
+      },
+      "cut_at": 75.1,
+      "source_generation_cut": "c01"
+    },
+    {
+      "id": "c23",
+      "scene": 23,
+      "type": "V",
+      "bars": 1,
+      "image_prompt": "[Ducky] sitting in the open blue wagon of a little red toy steam engine with a round black chimney and big round black wheels, the engine has no face and nobody at the front, the little train is small in the frame and stands entirely inside the left half of the frame (the engine at the far left, Ducky's wagon just left of the center), the right half of the frame is only open grassy hill and sky, on a green grassy hill with a short toy railway track on wooden sleepers, bright blue sky with soft white clouds, Ducky faces the viewer with its head and tiny wings above the side of the wagon, beak closed in a smile, no other characters",
+      "motion": "the train stays completely still in place on the track and keeps the same look, the wheels do not turn; white puffs of steam rise gently from the round chimney the whole time; for the first two seconds Ducky sways gently in the wagon, then Ducky bobs happily and flaps its tiny wings with its beak closed until the end",
+      "clip_model": "seedance_2_0_mini",
+      "clip_seconds": 8,
+      "gen": {},
+      "lipsync": false,
+      "narration": {
+        "en": ""
+      },
+      "keyword": {
+        "en": ""
+      },
+      "source_episode": "ep09",
+      "source_cut": "c13",
+      "text_at": 0.0,
+      "text_pos": "bottom",
+      "transition": "cut",
+      "inset": 0,
+      "fill": "hold",
+      "momo": false,
+      "clip_from": {
+        "cut": "c02",
+        "at": 0
+      },
+      "cut_at": 78.44,
+      "source_generation_cut": "c02"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "method": "Official words checked against separated vocal onsets; local speech recognition compared independently.",
+  "vocal_onset_shift_ms": {
+    "median": -8,
+    "p90_abs": 234
+  },
+  "resolved_words": 52,
+  "total_words": 52,
+  "review_flags": [
+    {
+      "kind": "lag",
+      "line": 1,
+      "t": 2.356,
+      "word": "기차야",
+      "t0": 2.895,
+      "ms": 539,
+      "text": "기차야 칙칙폭폭"
+    },
+    {
+      "kind": "phase",
+      "line": 7,
+      "t": 15.062,
+      "section": "Verse 1",
+      "beat": 0.46,
+      "median": 3.8,
+      "beats": 0.66,
+      "text": "나도 빵빵"
+    },
+    {
+      "kind": "lag",
+      "line": 12,
+      "t": 24.212,
+      "word": "빨간",
+      "t0": 24.681,
+      "ms": 469,
+      "text": "빨간 기차"
+    },
+    {
+      "kind": "phase",
+      "line": 13,
+      "t": 26.372,
+      "section": "Verse 2",
+      "beat": 3.37,
+      "median": 3.93,
+      "beats": -0.57,
+      "text": "하얀 김이 퐁"
+    },
+    {
+      "kind": "phase",
+      "line": 18,
+      "t": 35.74,
+      "section": "Bridge",
+      "beat": 2.34,
+      "median": 3.78,
+      "beats": -1.44,
+      "text": "한 번 더"
+    },
+    {
+      "kind": "phase",
+      "line": 21,
+      "t": 44.944,
+      "section": "Final chorus",
+      "beat": 0.98,
+      "median": 0.18,
+      "beats": 0.8,
+      "text": "빵빵 칙칙폭폭"
+    },
+    {
+      "kind": "lag",
+      "line": 24,
+      "t": 55.76,
+      "word": "기차야",
+      "t0": 56.224,
+      "ms": 464,
+      "text": "기차야 안녕"
+    },
+    {
+      "kind": "lag",
+      "line": 24,
+      "t": 56.673,
+      "word": "안녕",
+      "t0": 57.266,
+      "ms": 593,
+      "text": "기차야 안녕"
+    }
+  ],
+  "local_asr": {
+    "lyric_words": 52,
+    "heard_words": 52,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "agent_reconciliation": "Corrected official alignment around 12.8–22.6 s and 27.6 s by listening to the isolated voice, checking local recognition, and comparing the syllable timestamps. Disregarded the automated listen claim that the second bus line was absent. Reviewed lag flags against the actual vocal, including the two train calls."
+}

@@ -1,0 +1,84 @@
+{
+  "ep": "ep41",
+  "review": [],
+  "regen_rate": 0.2,
+  "regen": 0.0,
+  "remaining": 0.0,
+  "spent": 0.0,
+  "total": 0.0,
+  "cap": 150.0,
+  "over_cap": false,
+  "generations": 0,
+  "library_incomplete": false,
+  "unit": {
+    "image": 2.0,
+    "clip": 7.5,
+    "audio": 0.2
+  },
+  "rows": [
+    {
+      "group": "라이브러리",
+      "label": "캐릭터 시트",
+      "kind": "image",
+      "count": 0,
+      "unit": 2.0,
+      "credits": 0.0
+    },
+    {
+      "group": "라이브러리",
+      "label": "라이브러리 클립 이미지",
+      "kind": "image",
+      "count": 0,
+      "unit": 2.0,
+      "credits": 0.0
+    },
+    {
+      "group": "라이브러리",
+      "label": "라이브러리 클립 (V)",
+      "kind": "clip",
+      "count": 0,
+      "unit": 7.5,
+      "credits": 0.0
+    },
+    {
+      "group": "라이브러리",
+      "label": "고정 음성 (인트로·아웃트로)",
+      "kind": "audio",
+      "count": 0,
+      "unit": 0.2,
+      "credits": 0.0
+    },
+    {
+      "group": "라이브러리",
+      "label": "음성 샘플 (후보 3개 × 언어)",
+      "kind": "audio",
+      "count": 0,
+      "unit": 0.2,
+      "credits": 0.0
+    },
+    {
+      "group": "에피소드",
+      "label": "컷 이미지 (V 0 + S 0)",
+      "kind": "image",
+      "count": 0,
+      "unit": 2.0,
+      "credits": 0.0
+    },
+    {
+      "group": "에피소드",
+      "label": "V 클립",
+      "kind": "clip",
+      "count": 0,
+      "unit": 7.5,
+      "credits": 0.0
+    },
+    {
+      "group": "에피소드",
+      "label": "나레이션 블록 KO",
+      "kind": "audio",
+      "count": 0,
+      "unit": 0.2,
+      "credits": 0.0
+    }
+  ]
+}

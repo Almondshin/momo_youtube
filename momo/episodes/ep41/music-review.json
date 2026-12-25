@@ -1,0 +1,22 @@
+{
+  "reviewer": "agent",
+  "selected_take": 2,
+  "suno_id": "011cf38b-c5e2-455b-8462-a48393745761",
+  "official_listen_file": "suno/listen-2.json",
+  "official_timed_lines": 25,
+  "independent_vocal_asr": {
+    "lyric_words": 52,
+    "heard_words": 52,
+    "matched": 1.0,
+    "lines_missing": [],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "song_start_seconds": 0,
+  "first_aligned_word_s": 0.83,
+  "last_aligned_word_s": 58.209,
+  "duration": 64.54,
+  "agent_selection": "Clear feminine vocal, short calls and rolled replies. The other candidate had a possibly incomplete farewell. Direct separated-vocal listening confirms 나도 빵빵, the second 버스야 빵빵, and 같이 타자 despite conflicting automated listening. Eight instrumental bars removed after checking the vocal gap. Complete musical cadence retained.",
+  "reference_check": "The vehicle call-and-response and clipped sound syllables differ from the earlier hooks. Compared extracted opening pitch contours with ep12, ep14, ep20 and recent recordings. No cover source used.",
+  "pair_pitch_correlation": -0.058
+}

@@ -1,0 +1,34 @@
+{
+  "reviewer": "agent",
+  "selected_take": 1,
+  "suno_id": "60eff1d5-18ca-4577-b545-f86731227452",
+  "official_listen_file": "suno/listen-1.json",
+  "official_timed_lines": 29,
+  "independent_vocal_asr": {
+    "lyric_words": 90,
+    "heard_words": 55,
+    "matched": 0.567,
+    "lines_missing": [
+      "Who goes beep beep?",
+      "The yellow bus!",
+      "Who goes choo choo?",
+      "The little train!",
+      "Wave hello",
+      "Bus lights blink",
+      "One and two",
+      "Beep beep bus",
+      "I see you!",
+      "Who goes beep beep?",
+      "The yellow bus!"
+    ],
+    "lines_interpolated": [],
+    "unmatched_heard_runs": []
+  },
+  "song_start_seconds": 0,
+  "first_aligned_word_s": 2.222,
+  "last_aligned_word_s": 77.36,
+  "duration": 81.56,
+  "agent_selection": "Clear, light feminine voice and an easy sung question with a short response. Direct vocal listening confirms the opening and the second refrain. The first 10 lines matched in a separate ASR pass. Its reported extra rapid repeats at 24-30 seconds are recognition artifacts, checked against the vocals and official timestamps.",
+  "reference_check": "The vehicle call-and-response and clipped sound syllables differ from the earlier hooks. Compared extracted opening pitch contours with ep12, ep14, ep20 and recent recordings. No cover source used.",
+  "pair_pitch_correlation": -0.058
+}

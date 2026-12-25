@@ -1,0 +1,937 @@
+{
+  "audio_id": "011cf38b-c5e2-455b-8462-a48393745761",
+  "status": "complete",
+  "words": [
+    {
+      "word": "버",
+      "start_s": 0.939,
+      "end_s": 1.278,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 1.278,
+      "end_s": 1.595,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 1.595,
+      "end_s": 1.812,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 빵",
+      "start_s": 1.98,
+      "end_s": 2.06,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 2.364,
+      "end_s": 2.647,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n기",
+      "start_s": 2.833,
+      "end_s": 3.096,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차",
+      "start_s": 3.096,
+      "end_s": 3.398,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 3.566,
+      "end_s": 3.662,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 칙",
+      "start_s": 3.863,
+      "end_s": 3.943,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 4.097,
+      "end_s": 4.32,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 4.354,
+      "end_s": 4.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 4.603,
+      "end_s": 4.766,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n빵",
+      "start_s": 4.945,
+      "end_s": 5.025,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 5.326,
+      "end_s": 5.601,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 칙",
+      "start_s": 5.788,
+      "end_s": 5.868,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 6.091,
+      "end_s": 6.32,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 6.35,
+      "end_s": 6.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 6.596,
+      "end_s": 6.8,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n같",
+      "start_s": 6.85,
+      "end_s": 7.04,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이",
+      "start_s": 7.065,
+      "end_s": 7.236,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 타",
+      "start_s": 7.625,
+      "end_s": 7.84,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "자",
+      "start_s": 7.85,
+      "end_s": 7.988,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n노",
+      "start_s": 8.849,
+      "end_s": 9.04,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "란",
+      "start_s": 9.104,
+      "end_s": 9.391,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 버",
+      "start_s": 9.586,
+      "end_s": 9.666,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 9.934,
+      "end_s": 10.317,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n불",
+      "start_s": 10.801,
+      "end_s": 10.881,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이",
+      "start_s": 11.091,
+      "end_s": 11.344,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 반",
+      "start_s": 11.591,
+      "end_s": 11.671,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "짝",
+      "start_s": 11.986,
+      "end_s": 12.376,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n버",
+      "start_s": 12.795,
+      "end_s": 12.875,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 13.113,
+      "end_s": 13.52,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 13.531,
+      "end_s": 13.68,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 빵",
+      "start_s": 13.76,
+      "end_s": 13.829,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 13.829,
+      "end_s": 13.869,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n나도 빵",
+      "start_s": 13.869,
+      "end_s": 14.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 14.278,
+      "end_s": 14.564,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n버",
+      "start_s": 14.746,
+      "end_s": 15.217,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 15.36,
+      "end_s": 15.44,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 15.44,
+      "end_s": 15.511,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 빵",
+      "start_s": 15.511,
+      "end_s": 15.591,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 15.96,
+      "end_s": 16.304,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n버",
+      "start_s": 16.789,
+      "end_s": 16.869,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 17.112,
+      "end_s": 17.44,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 17.459,
+      "end_s": 17.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 빵",
+      "start_s": 17.76,
+      "end_s": 17.822,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 17.822,
+      "end_s": 17.872,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n나도 빵",
+      "start_s": 17.872,
+      "end_s": 17.949,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 17.949,
+      "end_s": 18.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n버스야 빵",
+      "start_s": 18.278,
+      "end_s": 18.343,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 18.343,
+      "end_s": 18.64,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n기",
+      "start_s": 18.675,
+      "end_s": 18.938,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차",
+      "start_s": 18.938,
+      "end_s": 19.44,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 19.485,
+      "end_s": 19.6,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 칙",
+      "start_s": 19.68,
+      "end_s": 19.706,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 19.706,
+      "end_s": 19.786,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 19.94,
+      "end_s": 20.24,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 20.274,
+      "end_s": 20.4,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n버",
+      "start_s": 20.448,
+      "end_s": 20.64,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 20.72,
+      "end_s": 20.791,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야 빵",
+      "start_s": 20.791,
+      "end_s": 20.837,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 20.837,
+      "end_s": 21.2,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n기",
+      "start_s": 21.239,
+      "end_s": 21.52,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차야 칙",
+      "start_s": 21.6,
+      "end_s": 21.613,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 21.613,
+      "end_s": 21.649,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭폭\n빵빵 칙",
+      "start_s": 21.649,
+      "end_s": 21.951,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 21.951,
+      "end_s": 22.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 22.208,
+      "end_s": 22.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 22.454,
+      "end_s": 22.733,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n같",
+      "start_s": 22.755,
+      "end_s": 22.973,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이",
+      "start_s": 22.995,
+      "end_s": 23.148,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 타",
+      "start_s": 23.477,
+      "end_s": 23.693,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "자",
+      "start_s": 23.705,
+      "end_s": 23.851,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n빨",
+      "start_s": 24.717,
+      "end_s": 24.797,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "간",
+      "start_s": 25.224,
+      "end_s": 25.561,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 기",
+      "start_s": 25.637,
+      "end_s": 25.92,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차",
+      "start_s": 25.92,
+      "end_s": 26.18,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n하",
+      "start_s": 26.429,
+      "end_s": 26.893,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "얀",
+      "start_s": 26.935,
+      "end_s": 27.066,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 김",
+      "start_s": 27.188,
+      "end_s": 27.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "이",
+      "start_s": 27.413,
+      "end_s": 27.557,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 퐁\n기",
+      "start_s": 28.604,
+      "end_s": 28.861,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차",
+      "start_s": 28.861,
+      "end_s": 29.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 29.169,
+      "end_s": 29.301,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 칙",
+      "start_s": 29.567,
+      "end_s": 29.647,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 29.86,
+      "end_s": 30.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 30.125,
+      "end_s": 30.333,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 30.374,
+      "end_s": 30.586,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n오",
+      "start_s": 30.713,
+      "end_s": 30.893,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "리",
+      "start_s": 30.935,
+      "end_s": 31.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "도",
+      "start_s": 31.171,
+      "end_s": 31.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 쏙",
+      "start_s": 31.493,
+      "end_s": 31.958,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n손을",
+      "start_s": 32.572,
+      "end_s": 32.996,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 흔들",
+      "start_s": 33.062,
+      "end_s": 33.569,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "어",
+      "start_s": 33.569,
+      "end_s": 33.831,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n안",
+      "start_s": 34.539,
+      "end_s": 34.619,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 34.826,
+      "end_s": 35.053,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 35.056,
+      "end_s": 35.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 35.331,
+      "end_s": 35.622,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n한",
+      "start_s": 35.738,
+      "end_s": 36.014,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 번",
+      "start_s": 36.062,
+      "end_s": 36.444,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 더",
+      "start_s": 36.53,
+      "end_s": 36.61,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n버",
+      "start_s": 40.492,
+      "end_s": 40.572,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 40.897,
+      "end_s": 41.189,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 41.189,
+      "end_s": 41.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 빵",
+      "start_s": 41.588,
+      "end_s": 41.668,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 41.977,
+      "end_s": 42.367,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n기",
+      "start_s": 42.446,
+      "end_s": 42.704,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차",
+      "start_s": 42.704,
+      "end_s": 43.133,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 43.169,
+      "end_s": 43.3,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 칙",
+      "start_s": 43.437,
+      "end_s": 43.517,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 43.7,
+      "end_s": 43.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 43.969,
+      "end_s": 44.174,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 44.213,
+      "end_s": 44.375,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n빵",
+      "start_s": 44.559,
+      "end_s": 44.639,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "빵",
+      "start_s": 44.938,
+      "end_s": 45.243,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 칙",
+      "start_s": 45.397,
+      "end_s": 45.477,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "칙",
+      "start_s": 45.696,
+      "end_s": 45.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 45.962,
+      "end_s": 46.174,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "폭",
+      "start_s": 46.212,
+      "end_s": 46.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n같이",
+      "start_s": 46.473,
+      "end_s": 46.898,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 타",
+      "start_s": 47.165,
+      "end_s": 47.357,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "자",
+      "start_s": 47.357,
+      "end_s": 47.592,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n\n버",
+      "start_s": 68.158,
+      "end_s": 68.238,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "스",
+      "start_s": 68.569,
+      "end_s": 68.87,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 68.87,
+      "end_s": 69.068,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 69.164,
+      "end_s": 69.244,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕",
+      "start_s": 69.607,
+      "end_s": 69.978,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\n기",
+      "start_s": 72.088,
+      "end_s": 72.168,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "차",
+      "start_s": 72.457,
+      "end_s": 72.813,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "야",
+      "start_s": 72.846,
+      "end_s": 72.981,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " 안",
+      "start_s": 73.086,
+      "end_s": 73.166,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "녕\n\n",
+      "start_s": 73.53,
+      "end_s": 73.862,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}
